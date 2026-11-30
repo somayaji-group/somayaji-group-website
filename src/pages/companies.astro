@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import companies from '../data/companies.json';
+---
+<Base title="Our Companies" description="The companies that make up Somayaji Group.">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Our Companies</h1>
+      <p>Focused businesses that share one set of values.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid grid-2">
+      {companies.map((c) => (
+        <div class="card card-accent">
+          <span class="tag">{c.sector}</span>
+          <h3>{c.name}</h3>
+          <p>{c.summary}</p>
+          {c.url && <p><a href={c.url} rel="noopener">Visit {c.name} &rarr;</a></p>}
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>

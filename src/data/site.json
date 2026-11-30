@@ -1,0 +1,56 @@
+{
+  "siteKey": "group",
+  "name": "Somayaji Group",
+  "legalName": "Somayaji Group [PLACEHOLDER: legal entity name, e.g. Somayaji Group Pvt. Ltd.]",
+  "tagline": "Building trusted businesses for a growing India",
+  "description": "Somayaji Group is a diversified business group focused on technology, financial services and enterprise solutions.",
+  "founded": "20XX",
+  "cin": "[PLACEHOLDER: CIN]",
+  "contact": {
+    "email": "info@somayaji-group.com",
+    "phone": "+91 XXXXX XXXXX",
+    "addressLines": [
+      "[PLACEHOLDER] Office address line 1",
+      "Address line 2",
+      "City, State – PIN"
+    ],
+    "hours": "Monday – Saturday, 9:30 AM – 6:30 PM IST"
+  },
+  "social": {
+    "linkedin": "",
+    "twitter": ""
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Our Companies", "href": "/companies/" },
+    { "label": "Leadership", "href": "/leadership/" },
+    { "label": "Careers", "href": "/careers/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "home": {
+    "heroTitle": "Building trusted businesses for a growing India",
+    "heroText": "Somayaji Group brings together companies in technology and financial services, united by a commitment to integrity, security and long-term value for our customers.",
+    "stats": [
+      { "value": "XX+", "label": "Years of experience" },
+      { "value": "XX+", "label": "Clients served" },
+      { "value": "XX", "label": "Group companies" },
+      { "value": "XX+", "label": "Team members" }
+    ],
+    "values": [
+      { "title": "Integrity", "text": "We do business transparently and keep our commitments to customers, partners and regulators." },
+      { "title": "Security first", "text": "Every product we build follows recognised security and data-protection standards." },
+      { "title": "Customer focus", "text": "We build long-term relationships by solving real problems for the people we serve." }
+    ]
+  },
+  "about": {
+    "intro": "[PLACEHOLDER] Somayaji Group was founded with a simple belief: that well-run, technology-led businesses can create lasting value for India. Replace this paragraph with the group's real story.",
+    "mission": "[PLACEHOLDER] To build and grow trusted businesses that deliver secure, reliable and affordable solutions.",
+    "vision": "[PLACEHOLDER] To be a respected Indian business group known for integrity, innovation and customer trust.",
+    "milestones": [
+      { "year": "20XX", "text": "[PLACEHOLDER] Group founded." },
+      { "year": "20XX", "text": "[PLACEHOLDER] Somayaji Fintech established." },
+      { "year": "20XX", "text": "[PLACEHOLDER] Major milestone." }
+    ]
+  }
+}
