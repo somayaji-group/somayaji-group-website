@@ -26,6 +26,7 @@
     { "label": "Our Companies", "href": "/companies/" },
     { "label": "Leadership", "href": "/leadership/" },
     { "label": "Careers", "href": "/careers/" },
+    { "label": "Media", "href": "/media/" },
     { "label": "Contact", "href": "/contact/" }
   ],
   "home": {
