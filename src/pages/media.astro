@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+---
+<Base title="Media" description={`News, press releases and media contacts for ${site.name}.`}>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Media</h1>
+      <p>News, press releases and media resources from {site.name}.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h2>Press releases</h2>
+      <p>[PLACEHOLDER] Press releases and news will be listed here.</p>
+      <h2>Media enquiries</h2>
+      <p>For media enquiries, please email <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.</p>
+    </div>
+  </section>
+</Base>
