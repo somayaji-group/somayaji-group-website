@@ -20,11 +20,19 @@ const cols = (n: number) => (n % 3 === 0 ? 3 : Math.min(n, 4));
 <div class="lt">
 <PageHero crumb="Services" eyebrow={p.eyebrow} title={p.title} line2={p.line2} sub={p.sub}
   buttons={[{ label: p.cta.button, href: p.cta.href }]}>
-  <div class="by-card">
-    <p class="lbl">Delivered by</p>
-    <p class="who">{p.deliveredByUrl ? <a href={p.deliveredByUrl} rel="noopener">{p.deliveredBy} ↗</a> : p.deliveredBy}</p>
-    {p.platform && <p class="on">on <span class="brand">Orange<b>{p.platform.replace('Orange', '')}</b></span></p>}
-  </div>
+  {p.deliveredByUrl ? (
+    <a class="by-card" href={p.deliveredByUrl} rel="noopener">
+      <p class="lbl">Delivered by</p>
+      <p class="who">{p.deliveredBy} ↗</p>
+      {p.platform && <p class="on">on <span class="brand">{p.platform}</span></p>}
+    </a>
+  ) : (
+    <div class="by-card">
+      <p class="lbl">Delivered by</p>
+      <p class="who">{p.deliveredBy}</p>
+      {p.platform && <p class="on">on <span class="brand">{p.platform}</span></p>}
+    </div>
+  )}
 </PageHero>
 
 <section class="s-white" id="who">

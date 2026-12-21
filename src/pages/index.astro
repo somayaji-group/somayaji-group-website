@@ -6,11 +6,13 @@ import OrbitSvg from '../components/OrbitSvg.astro';
 import FormHidden from '../components/FormHidden.astro';
 import site from '../data/site.json';
 import companies from '../data/companies.json';
+// Where each company card on the home page leads: its own website, or our page about its work.
+const coLink = (c: any) => c.url || (c.role === 'Branding' ? '/services/branding/' : c.role === 'Consulting' ? '/services/consulting/' : '/about/companies/');
 const h = site.home;
 // Version tag so browsers fetch the latest home page stylesheet after each change.
 const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
-const title = 'SOMAYAJI Group | Enterprise platforms for banks & financial institutions';
-const description = 'SOMAYAJI Group brings technology platforms, services, branding and consulting together for banks, NBFCs and financial institutions, backed by 30+ years of BFS leadership.';
+const title = 'SOMAYAJI Group | Technology, branding and consulting since 2013';
+const description = 'SOMAYAJI Group, founded in 2013 in Bengaluru, brings together SOMAYAJI FinTECH, Creatives, RegTECH and TechSERV: banking technology, branding, consulting and services for 100+ clients.';
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization',
   name: site.name, url: 'https://somayaji-group.com/',
@@ -35,22 +37,22 @@ const org = {
         <h1 id="hero-title">{h.heroTitle} <span class="line2">{h.heroTitleLine2}</span></h1>
         <p class="sub">{h.heroText}</p>
         <div class="hero-ctas">
-          <a class="btn btn-orange" href="#cta">Talk to us</a>
-          <a class="btn btn-ghost-light" href="#platform">Explore solutions</a>
+          <a class="btn btn-orange" href="#companies">Explore our companies</a>
+          <a class="btn btn-ghost-light" href="#story">Our story</a>
         </div>
       </div>
       <div class="orbit-wrap">
         <div class="orbit">
           <OrbitSvg />
-          <div class="core"><strong>360°</strong><span>One view of your institution</span></div>
-          <button class="node n1" data-node="0" aria-pressed="true">Orange<b>ONE</b></button>
-          <button class="node n2" data-node="1" aria-pressed="false">Orange<b>CREDOS</b></button>
-          <button class="node n3" data-node="2" aria-pressed="false">Orange<b>FINNEX</b></button>
+          <div class="core"><strong>One</strong><span>group, since 2013</span></div>
+          <button class="node n1" data-node="0" aria-pressed="true">Tech<b>nology</b></button>
+          <button class="node n2" data-node="1" aria-pressed="false">Brand<b>ing</b></button>
+          <button class="node n3" data-node="2" aria-pressed="false">Consult<b>ing</b></button>
         </div>
-        <div class="sol-tiles" role="group" aria-label="OrangeSUITE solutions">
-          <button class="sol" data-node="0" aria-pressed="true"><span class="brand">Orange<b>ONE</b></span><em>Runs the institution</em><i class="sol-bar"></i></button>
-          <button class="sol" data-node="1" aria-pressed="false"><span class="brand">Orange<b>CREDOS</b></span><em>Powers lending, end to end</em><i class="sol-bar"></i></button>
-          <button class="sol" data-node="2" aria-pressed="false"><span class="brand">Orange<b>FINNEX</b></span><em>Connects the credit market</em><i class="sol-bar"></i></button>
+        <div class="sol-tiles" role="group" aria-label="What the group does">
+          <button class="sol" data-node="0" aria-pressed="true"><span class="brand">Tech<b>nology</b></span><em>FinTECH &amp; TechSERV</em><i class="sol-bar"></i></button>
+          <button class="sol" data-node="1" aria-pressed="false"><span class="brand">Brand<b>ing</b></span><em>SOMAYAJI Creatives</em><i class="sol-bar"></i></button>
+          <button class="sol" data-node="2" aria-pressed="false"><span class="brand">Consult<b>ing</b></span><em>SOMAYAJI RegTECH</em><i class="sol-bar"></i></button>
         </div>
       </div>
     </div>
@@ -62,183 +64,113 @@ const org = {
   </div>
 </section>
 
-<!-- WHAT BRINGS YOU HERE -->
-<section class="insights" aria-labelledby="intent-title">
+<!-- WHO WE ARE -->
+<section class="integrate" aria-labelledby="who-title">
   <div class="wrap">
-    <div class="explore-head flush">
-      <div><p class="kicker">Start here</p><h2 class="h2" id="intent-title">What brings you here?</h2></div>
-    </div>
-    <div class="ins-grid">
-      <a class="ins brochure" href="/solutions/"><div><span>Banks, NBFCs and FIs</span><h3>Run the institution and its lending on one platform.</h3></div><span class="link">OrangeONE &amp; OrangeCREDOS</span></a>
-      <a class="ins" href="/services/digital-marketplace/"><div><span>Lenders, DSAs and merchants</span><h3>Join a multi-lender marketplace for credit.</h3></div><span class="link">OrangeFINNEX</span></a>
-      <a class="ins" href="/services/branding/"><div><span>Brand and communication</span><h3>Transform your institution's brand and story.</h3></div><span class="link">Branding</span></a>
-      <a class="ins" href="/services/consulting/"><div><span>Boards and leadership</span><h3>Get regulatory and strategic advice for BFS.</h3></div><span class="link">Consulting</span></a>
+    <div class="g-intro">
+      <div>
+        <p class="kicker">Who we are</p>
+        <h2 class="h2" id="who-title">A group built on <em class="x-serif-em">trust</em>, not trends.</h2>
+        <p class="lede">SOMAYAJI Group was founded in Bengaluru in 2013. What began as a banking technology company is today a group of specialist companies working in technology, branding, consulting and philanthropy.</p>
+        <p class="lede">Our leaders bring more than 30 years of experience in banking and financial services. That depth shows in everything we build: software that bankers find easy to use, brands that earn trust, and advice that holds up in front of a regulator.</p>
+        <div class="hero-ctas"><a class="btn btn-orange" href="/about/">More about the group</a><a class="link" href="/about/leadership/">Meet our leaders</a></div>
+      </div>
+      <div class="g-stats">
+        <div><strong>13+</strong><span>years since we started in 2013</span></div>
+        <div><strong>100+</strong><span>clients served across India and beyond</span></div>
+        <div><strong>500+</strong><span>projects delivered across our companies</span></div>
+        <div><strong>15+</strong><span>awards, honours and media features</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- BELIEF -->
+<!-- OUR COMPANIES -->
+<section class="serve" id="companies" aria-labelledby="co-title">
+  <div class="wrap">
+    <p class="kicker">Our companies</p>
+    <h2 class="h2" id="co-title">Four companies. One purpose.</h2>
+    <p class="lede">Each company is a specialist in its field. Together they can take a client from strategy to brand to technology, with one group accountable for the result. Choose a company to see what it does.</p>
+    <div class="g-cos">
+      {companies.map((c) => (
+        <a class="g-co" href={coLink(c)} rel={c.url ? 'noopener' : undefined}>
+          <span class="tag">{c.role}</span>
+          <h3>{c.name}</h3>
+          <p>{c.summary}</p>
+          <ul>{c.delivers.map((d) => <li>{d}</li>)}</ul>
+          <span class="go">{c.url ? <>Visit the {c.name} website <span>↗</span></> : <>See what {c.name} does <span>→</span></>}</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="why" aria-labelledby="do-title">
+  <div class="wrap">
+    <p class="kicker">What we do</p>
+    <h2 class="h2" id="do-title">Four kinds of work, one standard.</h2>
+    <div class="g-what">
+      <div><span class="n">01</span><h3>Technology</h3><p>Core banking, digital banking, lending and enterprise platforms for banks, co-operative banks, NBFCs and other financial institutions, built on our own OrangeSUITE.</p><a class="link" href="/solutions/">Our solutions</a></div>
+      <div><span class="n">02</span><h3>Branding</h3><p>Brand strategy, identity, communication and films that help institutions and enterprises tell their story with clarity and warmth.</p><a class="link" href="/services/branding/">Branding</a></div>
+      <div><span class="n">03</span><h3>Consulting</h3><p>Advice on digital transformation, regulation, risk and governance for boards and leadership teams in banking and financial services.</p><a class="link" href="/services/consulting/">Consulting</a></div>
+      <div><span class="n">04</span><h3>Philanthropy</h3><p>Through the SOMAYAJI Foundation, we support health and education for underprivileged children and young people.</p><a class="link" href="/about/#foundation">Giving back</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALITY -->
 <section class="belief" aria-labelledby="belief-title">
   <div class="wrap">
     <div class="belief-grid">
       <div>
-        <p class="kicker">The belief</p>
-        <h2 class="big" id="belief-title">Every institution is its people.</h2>
-        <p class="lede">An institution exists to serve them. Most still serve them through dozens of disconnected systems.</p>
+        <p class="kicker">Our speciality</p>
+        <h2 class="big" id="belief-title">We understand banking from the inside.</h2>
+        <p class="lede">Most technology firms learn banking from their clients. Our founders came from it. That is the difference our clients notice first.</p>
       </div>
       <ul class="pains">
-        <li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="11" height="11" rx="2" fill="none" stroke="#fff" stroke-width="2"/><rect x="18" y="18" width="11" height="11" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M18 8h6M8 18v6" stroke="#fd871b" stroke-width="2"/></svg><div><strong>Data in silos</strong><span>Customer, loan and staff records live in different places.</span></div></li>
-        <li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M4 12h24M4 20h24M12 4v24" stroke="#fff" stroke-width="2"/><path d="M20 24l4-4" stroke="#fd871b" stroke-width="2"/></svg><div><strong>Decisions on spreadsheets</strong><span>Approvals travel by email and chat, with no audit trail.</span></div></li>
-        <li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 4a12 12 0 0 1 12 12H16z" fill="#fd871b"/></svg><div><strong>No complete view</strong><span>Leadership waits for reports instead of seeing the numbers live.</span></div></li>
+        <li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 16l4 4 8-8" fill="none" stroke="#fd871b" stroke-width="2.4"/></svg><div><strong>Domain first</strong><span>We start from your policies, approvals and regulators, then fit the technology to them.</span></div></li>
+        <li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M4 12h24M12 12v16" stroke="#fd871b" stroke-width="2"/></svg><div><strong>Our own platforms</strong><span>OrangeSUITE is designed, built and supported by our own teams, not resold.</span></div></li>
+        <li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 5v8c0 7-5 11-11 13C10 27 5 23 5 16V8z" fill="none" stroke="#fff" stroke-width="2"/><path d="M11 16l4 4 6-7" fill="none" stroke="#fd871b" stroke-width="2.4"/></svg><div><strong>Certified practice</strong><span>ISO 27001, ISO 9001 and CMMI Level 3 practices across our technology work.</span></div></li>
       </ul>
     </div>
     <div class="answer">
-      <p><b>Our belief:</b> one platform that sees every stakeholder, every process and every transaction in a single 360° view.</p>
-      <a class="btn btn-orange" href="#platform">See the platform</a>
+      <p><b>One group, one point of contact:</b> strategy, brand and technology from people who answer for all three.</p>
+      <a class="btn btn-orange" href="#companies">Find the right company</a>
     </div>
   </div>
 </section>
 
-<!-- PLATFORM -->
-<section id="platform" aria-labelledby="platform-title">
+<!-- SUCCESS STORY -->
+<section class="integrate" id="story" aria-labelledby="story-title">
   <div class="wrap">
-    <div class="explore-head">
-      <div>
-        <p class="kicker">The platform: OrangeSUITE</p>
-        <h2 class="h2" id="platform-title">Three solutions. One foundation.</h2>
-      </div>
-      <div class="tabs" role="tablist" aria-label="OrangeSUITE solutions">
-        <button class="tab" role="tab" id="t-one" aria-controls="p-one" aria-selected="true">Orange<b>ONE</b></button>
-        <button class="tab" role="tab" id="t-credos" aria-controls="p-credos" aria-selected="false" tabindex="-1">Orange<b>CREDOS</b></button>
-        <button class="tab" role="tab" id="t-finnex" aria-controls="p-finnex" aria-selected="false" tabindex="-1">Orange<b>FINNEX</b></button>
-      </div>
-    </div>
-
-    <div class="panel" id="p-one" role="tabpanel" aria-labelledby="t-one">
-      <div>
-        <p class="tag">Runs the institution</p>
-        <h3>The operating system for your institution.</h3>
-        <p class="desc">Workflow, CRM, HR, finance, legal, helpdesk, tasks, e-Office and BI &amp; analytics. Every process through one gateway.</p>
-        <ul class="caps"><li>Workflow &amp; approvals</li><li>Maker-checker</li><li>HR &amp; workforce</li><li>Finance &amp; accounts</li><li>Legal &amp; compliance</li><li>Helpdesk</li><li>e-Office</li><li>BI &amp; analytics</li></ul>
-        <a class="btn btn-white" href="/solutions/orangeone/">Know more about OrangeONE</a>
-      </div>
-      <div class="window" aria-hidden="true">
-        <div class="win-bar"><strong>Approvals inbox</strong><span>Head office</span></div>
-        <div class="rows">
-          <div class="row"><div><strong>Branch renovation budget</strong><span>Finance · raised by Branch 014</span></div><span class="pill o">Awaiting checker</span></div>
-          <div class="row"><div><strong>Staff transfer order</strong><span>HR · Regional office</span></div><span class="pill k">Approved</span></div>
-          <div class="row"><div><strong>Regulatory return, quarterly</strong><span>Compliance · due in 5 days</span></div><span class="pill g">Tracked</span></div>
-        </div>
-        <p class="illus">Illustrative screen</p>
-      </div>
-    </div>
-
-    <div class="panel" id="p-credos" role="tabpanel" aria-labelledby="t-credos" hidden>
-      <div>
-        <p class="tag">Powers lending, end to end</p>
-        <h3>Lending, as it should be.</h3>
-        <p class="desc">Leads, onboarding, eKYC, CKYC, bank statement analysis, underwriting, loan origination, disbursement, collections and legal recovery, in one journey.</p>
-        <ul class="caps"><li>Lead management</li><li>eKYC &amp; CKYC</li><li>Bank statement analysis</li><li>Underwriting</li><li>Disbursement</li><li>Collections</li><li>Legal recovery</li></ul>
-        <a class="btn btn-white" href="/solutions/orangecredos/">Know more about OrangeCREDOS</a>
-      </div>
-      <div class="window" aria-hidden="true">
-        <div class="win-bar"><strong>Loan pipeline</strong><span>This week</span></div>
-        <div class="bars"><i class="h92"></i><i class="h78"></i><i class="hl h64"></i><i class="h52"></i><i class="h46"></i><i class="h22"></i><i class="h10"></i></div>
-        <div class="rows rows-gap">
-          <div class="row"><div><strong>MSME term loan</strong><span>Bureau and bank statement checks complete</span></div><span class="pill o">Decide</span></div>
-          <div class="row"><div><strong>Agri crop loan</strong><span>eKYC verified through Aadhaar</span></div><span class="pill k">Onboard</span></div>
-        </div>
-        <p class="illus">Illustrative screen</p>
-      </div>
-    </div>
-
-    <div class="panel" id="p-finnex" role="tabpanel" aria-labelledby="t-finnex" hidden>
-      <div>
-        <p class="tag">Connects the credit marketplace</p>
-        <h3>The marketplace for credit.</h3>
-        <p class="desc">Merchant onboarding, partner network, lead hub, eKYC and digital disbursement for banks, NBFCs, fintechs, DSAs and borrowers, in one multi-lender marketplace. Operated by SOMAYAJI TechSERV.</p>
-        <ul class="caps"><li>Merchant onboarding</li><li>Partner network</li><li>Lead hub</li><li>eKYC &amp; consent</li><li>Digital disbursement</li></ul>
-        <a class="btn btn-white" href="https://www.somayaji-techserv.com/" rel="noopener">Visit OrangeFINNEX ↗</a>
-      </div>
-      <div class="window" aria-hidden="true">
-        <div class="win-bar"><strong>Lender matching</strong><span>One application</span></div>
-        <div class="rows">
-          <div class="row"><div><strong>Bank</strong><span>New customers, no new branches</span></div><span class="pill o">Offer</span></div>
-          <div class="row"><div><strong>NBFC</strong><span>Wider distribution</span></div><span class="pill o">Offer</span></div>
-          <div class="row"><div><strong>Fintech lender</strong><span>Plugged in through APIs</span></div><span class="pill g">Reviewing</span></div>
-        </div>
-        <p class="illus">Illustrative screen. OrangeFINNEX is a technology platform only; lending decisions stay with participating institutions.</p>
-      </div>
-    </div>
-
-    <div class="foundation">
-      <strong>Shared foundation</strong>
-      <ul><li>Document management (ECM)</li><li>AI</li><li>API-first</li><li>Secure</li><li>Cloud-ready</li><li>BI &amp; analytics</li></ul>
-    </div>
-    <p class="serves">Serves <b>customers · employees · partners · vendors</b>. Connects to core banking, payment systems and 100+ API integrations.</p>
+    <p class="kicker">Our success story</p>
+    <h2 class="h2" id="story-title">From one idea to a <em class="x-serif-em">group</em>.</h2>
+    <p class="lede">We started with a simple aim: give financial institutions technology that fits how they really work. Over more than a decade, that aim grew into a group.</p>
+    <ol class="g-time">
+      <li><span class="yr">2013</span><h3>Founded in Bengaluru</h3><p>SOMAYAJI starts as a banking technology company, led by people with decades in the industry.</p></li>
+      <li><span class="yr">Banking</span><h3>Trusted by institutions</h3><p>Core banking, digital banking, core lending and digital lending solutions go live at financial institutions across India.</p></li>
+      <li><span class="yr">Platform</span><h3>OrangeSUITE is born</h3><p>Our own AI-enabled platform brings onboarding, lending, operations and compliance together.</p></li>
+      <li><span class="yr">Group</span><h3>Beyond technology</h3><p>Creatives, RegTECH and TechSERV join FinTECH, adding branding, consulting and the OrangeFINNEX marketplace.</p></li>
+      <li><span class="yr">Today</span><h3>100+ clients, 500+ projects</h3><p>Certified practices, 15+ awards and honours, and the SOMAYAJI Foundation giving back.</p></li>
+    </ol>
   </div>
 </section>
 
-<!-- SERVICES -->
-<section class="serve" aria-labelledby="svc-title">
+<!-- AWARDS AND RECOGNITION -->
+<section class="g-band" aria-labelledby="awards-title">
   <div class="wrap">
-    <p class="kicker">Services</p>
-    <h2 class="h2" id="svc-title">Specialist teams across the group.</h2>
-    <p class="lede">We help you lend, grow, communicate and comply.</p>
-    <div class="svc-grid">
-      <a class="svc" href="/services/digital-lending/"><span class="n">01</span><h3>Digital lending</h3><p>Launch and scale digital loan products, end to end.</p><span class="by">SOMAYAJI FinTECH</span></a>
-      <a class="svc" href="/services/digital-marketplace/"><span class="n">02</span><h3>Digital marketplace</h3><p>Distribute credit through partners, merchants and DSAs.</p><span class="by">SOMAYAJI TechSERV</span></a>
-      <a class="svc" href="/services/branding/"><span class="n">03</span><h3>Branding</h3><p>Build an institutional brand that earns trust.</p><span class="by">SOMAYAJI Creatives</span></a>
-      <a class="svc" href="/services/consulting/"><span class="n">04</span><h3>Consulting</h3><p>Navigate regulation and transformation with expert guidance.</p><span class="by">SOMAYAJI RegTECH</span></a>
+    <p class="kicker">Awards and recognition</p>
+    <h2 class="h2" id="awards-title">Recognised for what we build.</h2>
+    <p class="lede">Our work has been honoured by leaders, industry bodies and the media. A few highlights:</p>
+    <div class="g-awards">
+      {site.about.recognition.map((r, i) => <div><span class="ic" aria-hidden="true">{['★', '▶', '◆'][i % 3]}</span><h3>{r.title}</h3><p>{r.text}</p></div>)}
     </div>
-  </div>
-</section>
-
-<!-- WHY -->
-<section class="why" aria-labelledby="why-title">
-  <div class="wrap">
-    <p class="kicker">Why SOMAYAJI?</p>
-    <h2 class="h2" id="why-title">Three decades. One focus: financial services.</h2>
-    <div class="why-grid">
-      <div class="why-item"><strong>30 yrs</strong><h3>Three decades</h3><p>of banking technology leadership, focused only on financial services.</p></div>
-      <div class="why-item"><strong>AI</strong><h3>Secure and AI-enabled</h3><p>Cloud-ready and API-first, designed to work alongside your existing systems.</p></div>
-      <div class="why-item"><strong>ISO</strong><h3>Certified</h3><p>ISO 9001:2015, ISO 27001:2022 and CMMI Level 3.</p></div>
+    <div class="g-certs" aria-label="Certifications">
+      {site.certifications.map((c) => <span>{c.name}</span>)}
+      <span>Startup India recognised</span>
     </div>
-    <div class="cert-band"><p class="cert-title">Certified for quality, information security and process maturity</p><div class="certs" aria-label="Certifications">
-      {site.certifications.map((x, i) => <div class="cert"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2l11 4v8c0 7-5 12-11 14C9 26 4 21 4 14V6z" fill={i === 0 ? "#fd871b" : "#fff"}/><path d="M10 15l4 4 7-8" fill="none" stroke={i === 0 ? "#fff" : "#000"} stroke-width="2.4"/></svg><div><strong>{x.name}</strong><span>{x.text}</span></div></div>)}
-    </div></div>
-  </div>
-</section>
-
-<!-- OUR COMPANIES: text from src/data/companies.json -->
-<section class="group" id="group" aria-labelledby="group-title">
-  <div class="wrap group-grid">
-    <div class="group-intro">
-      <p class="kicker">Our companies</p>
-      <h2 class="h2" id="group-title">Four companies. One purpose.</h2>
-      <p class="lede">Technology, services, branding and consulting, each run by a specialist company and united by the same values.</p>
-      <p class="x-47c857"><a class="btn btn-orange" href="/about/companies/">Meet our companies</a></p>
-    </div>
-    <ul class="companies">
-      {companies.map((g) => g.url ? (
-        <li class="co">
-          <a href={g.url} target="_blank" rel="noopener">
-            <span class="co-role">{g.role}</span>
-            <h3>{g.name}</h3>
-            <p>{g.summary}</p>
-            <span class="co-link">Visit site ↗</span>
-          </a>
-        </li>
-      ) : (
-        <li class="co co-static">
-          <div class="co-body">
-            <span class="co-role">{g.role}</span>
-            <h3>{g.name}</h3>
-            <p>{g.summary}</p>
-          </div>
-        </li>
-      ))}
-    </ul>
+    <p class="note x-mt24"><a class="link" href="/media/news-events/">See news and events</a></p>
   </div>
 </section>
 
@@ -247,8 +179,8 @@ const org = {
   <div class="wrap"><div class="cta-panel"><div class="cta-form-grid">
     <div>
       <div class="cta-globe"><img class="globe-still" src="/images/globe.png" alt="" width="363" height="353" /></div>
-      <h2 id="cta-title">Let's build the institution of the <em>future.</em></h2>
-      <p>Tell us where your institution is headed. Our leadership team responds personally.</p>
+      <h2 id="cta-title">Let's build something that <em>lasts.</em></h2>
+      <p>Tell us what you need: a platform, a brand, advice or a partnership. We will point you to the right company in the group, and our leadership team responds personally.</p>
       <ul class="cta-contact">
         <li><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></li>
         <li><a href={`tel:${site.contact.phoneLink}`}>{site.contact.phone}</a></li>
@@ -268,7 +200,7 @@ const org = {
       <label>I'm interested in<select data-label="I'm interested in" name="interest"><option value="">Select</option><option>OrangeONE</option><option>OrangeCREDOS</option><option>OrangeFINNEX</option><option>Branding</option><option>Consulting</option><option>Something else</option></select></label>
       <label>Message <span class="opt">(optional)</span><textarea data-label="Message" name="message"></textarea></label>
       <label class="chk"><input name="consent" required="" type="checkbox" value="1" /><span>I agree that SOMAYAJI Group may contact me about my enquiry, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label>
-      <button class="btn btn-orange" type="submit">Request engagement</button>
+      <button class="btn btn-orange" type="submit">Send enquiry</button>
       <p class="msg f-ok" hidden="" role="status">Thank you. A member of our team will contact you.</p>
       <p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p>
     </form>

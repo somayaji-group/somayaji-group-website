@@ -1,0 +1,60 @@
+---
+// Media > Blogs. Articles written on this site are listed in src/data/blogs.json, with their text in
+// src/pages/media/blogs/<slug>.astro. "more" below lists related articles on other group websites.
+import Base from '../../../layouts/Base.astro';
+import FormHidden from '../../../components/FormHidden.astro';
+import posts from '../../../data/blogs.json';
+const title = 'Blogs: Banking, Lending and Branding Insights | SOMAYAJI Group';
+const description = 'Easy-to-read articles on digital lending, KYC, core banking, branding and transformation for banks, co-operative banks and NBFCs.';
+const topics = [...new Set(posts.map((p) => p.topic))];
+const more = [
+  { topic: 'Digital lending', title: 'LOS vs LMS: what each system does in the loan journey', href: 'https://www.somayaji-fintech.com/media/blogs/los-vs-lms/' },
+  { topic: 'Regulation', title: 'What is CKYC, and how does it speed up onboarding?', href: 'https://www.somayaji-fintech.com/media/blogs/what-is-ckyc/' },
+  { topic: 'Banking operations', title: 'Maker-checker in banking: two sets of eyes on every critical action', href: 'https://www.somayaji-fintech.com/media/blogs/maker-checker/' },
+];
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+  <div class="wrap">
+    <p class="crumbs">Media / Blogs</p>
+    <p class="hero-eyebrow on-dark">Blogs</p>
+    <h1>Insights for <span class="line2">financial institutions.</span></h1>
+    <p class="sub">Plain-English articles on lending, onboarding, banking operations, branding and transformation, from teams across the group.</p>
+  </div>
+</section>
+<section class="s-white">
+  <div class="wrap">
+    <div aria-label="Filter by topic" class="filters" data-filter="" role="group">
+      <button aria-pressed="true" type="button">All</button>
+      {topics.map((t) => <button aria-pressed="false" type="button">{t}</button>)}
+    </div>
+    <div class="post-list">
+      {posts.map((p, i) => <a class={i === 0 ? 'post feat' : 'post'} data-topic={p.topic} href={`/media/blogs/${p.slug}/`}><span class="meta">{p.topic} · {p.minutes} min read</span><h3>{p.title}</h3><p>{p.summary}</p><span class="go">Read article →</span></a>)}
+    </div>
+    <p class="filter-empty" hidden>No articles on this topic yet.</p>
+  </div>
+</section>
+<section class="s-grey">
+  <div class="wrap">
+    <p class="kicker">More from SOMAYAJI FinTECH</p>
+    <div class="post-list">
+      {more.map((p) => <a class="post" href={p.href} rel="noopener"><span class="meta">{p.topic}</span><h3>{p.title}</h3><span class="go">Read on SOMAYAJI FinTECH ↗</span></a>)}
+    </div>
+  </div>
+</section>
+</div>
+<section class="s-white-band">
+  <div class="wrap newsl">
+    <div><p class="kicker">SOMAYAJI Nivedika</p><h2 class="h2 h2-sm">Get our corporate newsletter.</h2></div>
+    <form action="/api/contact" data-form="newsletter" data-subject="Newsletter" data-message="Please add me to SOMAYAJI Nivedika, the SOMAYAJI Group newsletter." method="post" novalidate="">
+      <FormHidden />
+      <label class="sr" for="nl-email">Work email</label>
+      <input id="nl-email" name="email" placeholder="Your work email" required="" type="email" />
+      <button class="btn btn-orange" type="submit">Subscribe</button>
+      <p class="nl-msg" hidden role="status"></p>
+    </form>
+  </div>
+</section>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

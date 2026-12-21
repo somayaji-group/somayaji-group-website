@@ -2,32 +2,48 @@
   {
     "name": "Krishna Somayaji",
     "role": "Founder & CMD",
-    "bio": "",
-    "focus": ["Strategy", "Banking relationships", "Group leadership"],
+    "bio": "Krishna founded SOMAYAJI in Bengaluru in 2013, after a long career in banking and financial services. He sets the direction of the group and stays close to its clients, from the first conversation to go-live. His work was recognised with the \"Innovative Entrepreneurship in IT\" award, presented by the Hon. Chief Minister, Shri Devendra Fadnavis.",
+    "focus": [
+      "Strategy",
+      "Banking relationships",
+      "Group leadership"
+    ],
     "photo": "",
-    "linkedin": ""
+    "linkedin": "",
+    "quote": "Institutions are not built for short-term gains, but for long-term impact."
   },
   {
     "name": "Subhadra K",
     "role": "Chairperson Emeritus",
-    "bio": "",
-    "focus": ["Founding vision", "Governance"],
+    "bio": "As Chairperson Emeritus, Subhadra guides the values the group was founded on. She advises the leadership on governance and on the group's commitment to giving back through the SOMAYAJI Foundation.",
+    "focus": [
+      "Founding vision",
+      "Governance"
+    ],
     "photo": "",
     "linkedin": ""
   },
   {
     "name": "Naveen Mandapati",
     "role": "Director & Chief Technology Officer",
-    "bio": "",
-    "focus": ["Architecture", "Security", "Product engineering"],
+    "bio": "Naveen leads technology across the group. He is responsible for the architecture, security and engineering of OrangeSUITE, and for the certified practices that keep client systems safe and reliable.",
+    "focus": [
+      "Architecture",
+      "Security",
+      "Product engineering"
+    ],
     "photo": "",
     "linkedin": ""
   },
   {
     "name": "Ganesh CH",
     "role": "Head, Client Support",
-    "bio": "",
-    "focus": ["Client support", "Service levels", "Training"],
+    "bio": "Ganesh leads client support. His teams keep institutions running every day: they resolve issues, manage service levels and train client staff after go-live.",
+    "focus": [
+      "Client support",
+      "Service levels",
+      "Training"
+    ],
     "photo": "",
     "linkedin": ""
   }

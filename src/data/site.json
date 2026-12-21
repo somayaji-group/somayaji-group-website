@@ -21,39 +21,102 @@
     "youtube": ""
   },
   "certifications": [
-    { "name": "ISO 27001:2022", "text": "Information security" },
-    { "name": "ISO 9001:2015", "text": "Quality management" },
-    { "name": "CMMI Level 3", "text": "Process maturity" }
+    {
+      "name": "ISO 27001:2022",
+      "text": "Information security"
+    },
+    {
+      "name": "ISO 9001:2015",
+      "text": "Quality management"
+    },
+    {
+      "name": "CMMI Level 3",
+      "text": "Process maturity"
+    }
   ],
   "stats": [
-    { "value": "30+ years", "label": "of banking and financial services leadership" },
-    { "value": "100+", "label": "financial institutions served" },
-    { "value": "500+", "label": "institutional deployments" },
-    { "value": "15+", "label": "enterprise platforms built" }
+    {
+      "value": "30+ years",
+      "label": "of banking and financial services leadership"
+    },
+    {
+      "value": "100+",
+      "label": "financial institutions served"
+    },
+    {
+      "value": "500+",
+      "label": "institutional deployments"
+    },
+    {
+      "value": "15+",
+      "label": "enterprise platforms built"
+    }
   ],
   "nav": [
-    { "label": "Home", "href": "/" },
+    {
+      "label": "Home",
+      "href": "/"
+    },
     {
       "label": "About",
       "title": "Built for long-term impact.",
       "text": "A banking and financial services group of four specialist companies.",
       "links": [
-        { "label": "Who we are", "desc": "Our story, vision and values", "href": "/about/" },
-        { "label": "Leadership", "desc": "Led by domain experts", "href": "/about/leadership/" },
-        { "label": "Our companies", "desc": "Four companies, one purpose", "href": "/about/companies/" },
-        { "label": "Career", "desc": "Build what institutions run on", "href": "/about/career/" }
+        {
+          "label": "Who we are",
+          "desc": "Our story, vision and values",
+          "href": "/about/"
+        },
+        {
+          "label": "Leadership",
+          "desc": "Led by domain experts",
+          "href": "/about/leadership/"
+        },
+        {
+          "label": "Our companies",
+          "desc": "Four companies, one purpose",
+          "href": "/about/companies/"
+        },
+        {
+          "label": "Career",
+          "desc": "Build what institutions run on",
+          "href": "/about/career/"
+        }
       ]
     },
     {
       "label": "Solutions",
       "title": "Three solutions. One foundation.",
       "text": "OrangeSUITE runs your institution, digitises your lending and connects you to the credit market.",
-      "button": { "label": "Request a demo", "href": "/contact/" },
+      "button": {
+        "label": "Request a demo",
+        "href": "/contact/"
+      },
       "links": [
-        { "label": "Overview", "desc": "How OrangeSUITE fits together", "href": "/solutions/" },
-        { "label": "OrangeONE", "brand": true, "desc": "Runs the institution", "href": "/solutions/orangeone/" },
-        { "label": "OrangeCREDOS", "brand": true, "desc": "Powers lending, end to end", "href": "/solutions/orangecredos/" },
-        { "label": "OrangeFINNEX", "brand": true, "external": true, "desc": "Connects the credit marketplace", "href": "https://www.somayaji-techserv.com/" }
+        {
+          "label": "Overview",
+          "desc": "How OrangeSUITE fits together",
+          "href": "/solutions/"
+        },
+        {
+          "label": "OrangeONE",
+          "brand": true,
+          "desc": "Runs the institution",
+          "href": "/solutions/orangeone/"
+        },
+        {
+          "label": "OrangeCREDOS",
+          "brand": true,
+          "desc": "Powers lending, end to end",
+          "href": "/solutions/orangecredos/"
+        },
+        {
+          "label": "OrangeFINNEX",
+          "brand": true,
+          "external": true,
+          "desc": "Connects the credit marketplace",
+          "href": "https://www.somayaji-techserv.com/"
+        }
       ]
     },
     {
@@ -61,10 +124,26 @@
       "title": "Specialist teams across the group.",
       "text": "We help you lend, grow, communicate and comply.",
       "links": [
-        { "label": "Digital lending", "desc": "Launch and scale digital loans", "href": "/services/digital-lending/" },
-        { "label": "Digital marketplace", "desc": "Credit through partners and merchants", "href": "/services/digital-marketplace/" },
-        { "label": "Branding", "desc": "An institutional brand that earns trust", "href": "/services/branding/" },
-        { "label": "Consulting", "desc": "Regulation and transformation advice", "href": "/services/consulting/" }
+        {
+          "label": "Digital lending",
+          "desc": "Launch and scale digital loans",
+          "href": "/services/digital-lending/"
+        },
+        {
+          "label": "Digital marketplace",
+          "desc": "Credit through partners and merchants",
+          "href": "/services/digital-marketplace/"
+        },
+        {
+          "label": "Branding",
+          "desc": "An institutional brand that earns trust",
+          "href": "/services/branding/"
+        },
+        {
+          "label": "Consulting",
+          "desc": "Regulation and transformation advice",
+          "href": "/services/consulting/"
+        }
       ]
     },
     {
@@ -72,10 +151,26 @@
       "title": "Ideas, news and evidence.",
       "text": "Results, insights and news from across the group.",
       "links": [
-        { "label": "Case studies", "desc": "Results from institutions like yours", "href": "/media/case-studies/" },
-        { "label": "Blogs", "desc": "Insights for financial institutions", "href": "/media/blogs/" },
-        { "label": "e-Brochure", "desc": "OrangeSUITE in four pages", "href": "/media/e-brochure/" },
-        { "label": "News & events", "desc": "Awards, features and Nivedika", "href": "/media/news-events/" }
+        {
+          "label": "Case studies",
+          "desc": "Results from institutions like yours",
+          "href": "/media/case-studies/"
+        },
+        {
+          "label": "Blogs",
+          "desc": "Insights for financial institutions",
+          "href": "/media/blogs/"
+        },
+        {
+          "label": "e-Brochure",
+          "desc": "OrangeSUITE in four pages",
+          "href": "/media/e-brochure/"
+        },
+        {
+          "label": "News & events",
+          "desc": "Awards, features and Nivedika",
+          "href": "/media/news-events/"
+        }
       ]
     },
     {
@@ -83,37 +178,82 @@
       "title": "Let's build the institution of the future.",
       "text": "Our leadership team responds personally.",
       "links": [
-        { "label": "Contact us", "desc": "Enquiries and demos", "href": "/contact/" },
-        { "label": "Become a partner", "desc": "Join the OrangeFINNEX network", "href": "/contact/become-a-partner/" },
-        { "label": "White-label", "desc": "Our platform, your brand", "href": "/contact/white-label/" }
+        {
+          "label": "Contact us",
+          "desc": "Enquiries and demos",
+          "href": "/contact/"
+        },
+        {
+          "label": "Become a partner",
+          "desc": "Join the OrangeFINNEX network",
+          "href": "/contact/become-a-partner/"
+        },
+        {
+          "label": "White-label",
+          "desc": "Our platform, your brand",
+          "href": "/contact/white-label/"
+        }
       ]
     }
   ],
   "home": {
-    "heroEyebrow": "A banking and financial services group",
-    "heroTitle": "Built for",
-    "heroTitleLine2": "long-term impact.",
-    "heroText": "SOMAYAJI Group brings together four specialist companies that give banks and financial institutions the platforms, services, branding and advice to transform with confidence.",
+    "heroEyebrow": "SOMAYAJI Group · Bengaluru · Since 2013",
+    "heroTitle": "Technology, brands and advice",
+    "heroTitleLine2": "built for long-term impact.",
+    "heroText": "SOMAYAJI Group is a family of specialist companies. We build banking technology, craft brands, advise leaders and give back through the SOMAYAJI Foundation. One group, one standard of care.",
     "trust": [
-      { "value": "30+ years", "label": "in banking technology" },
-      { "value": "100+", "label": "financial institutions served" },
-      { "value": "ISO 27001", "label": "certified information security" },
-      { "value": "CMMI L3", "label": "process maturity" }
+      {
+        "value": "2013",
+        "label": "founded in Bengaluru"
+      },
+      {
+        "value": "100+",
+        "label": "clients across India"
+      },
+      {
+        "value": "500+",
+        "label": "projects delivered"
+      },
+      {
+        "value": "15+",
+        "label": "awards and honours"
+      }
     ]
   },
   "about": {
     "vision": "To be a globally respected financial services group, uniting technology, advisory and creative excellence in one ecosystem.",
     "mission": "To build enterprise-grade platforms that help financial institutions transform with confidence, delivered with discipline, sound governance and partnerships built on trust.",
     "values": [
-      { "title": "Institutional discipline", "text": "We follow process, governance and controls, because institutions depend on it." },
-      { "title": "Innovation with purpose", "text": "We build technology that solves real problems for real institutions." },
-      { "title": "Accountability", "text": "We own outcomes, not just deliverables." },
-      { "title": "Long-term thinking", "text": "We design for decades, not quarters." }
+      {
+        "title": "Institutional discipline",
+        "text": "We follow process, governance and controls, because institutions depend on it."
+      },
+      {
+        "title": "Innovation with purpose",
+        "text": "We build technology that solves real problems for real institutions."
+      },
+      {
+        "title": "Accountability",
+        "text": "We own outcomes, not just deliverables."
+      },
+      {
+        "title": "Long-term thinking",
+        "text": "We design for decades, not quarters."
+      }
     ],
     "recognition": [
-      { "title": "\"Innovative Entrepreneurship in IT\" award", "text": "Presented to our Managing Director by the Hon. Chief Minister, Shri Devendra Fadnavis." },
-      { "title": "\"Safar Kamiyabi Ka\"", "text": "Featured in the 30-episode series by News World India and CSR Journal." },
-      { "title": "IEA Awards, Thailand", "text": "SOMAYAJI Creatives served as the gifting partner." }
+      {
+        "title": "\"Innovative Entrepreneurship in IT\" award",
+        "text": "Presented to our Managing Director by the Hon. Chief Minister, Shri Devendra Fadnavis."
+      },
+      {
+        "title": "\"Safar Kamiyabi Ka\"",
+        "text": "Featured in the 30-episode series by News World India and CSR Journal."
+      },
+      {
+        "title": "IEA Awards, Thailand",
+        "text": "SOMAYAJI Creatives served as the gifting partner."
+      }
     ]
   }
 }
