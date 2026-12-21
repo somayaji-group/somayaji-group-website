@@ -1,0 +1,40 @@
+---
+// Contact > White-label.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+const title = 'White-label Lending & Banking Platform | SOMAYAJI Group';
+const description = 'Offer proven lending and operations technology to your customers under your own brand, on the secure, AI-enabled, API-first foundation of OrangeSUITE.';
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero crumb="Contact" crumbHref="/contact/" eyebrow="White-label" title="Our platform." line2="Your brand."
+  sub="Offer proven lending and operations technology to your customers, under your own name."
+  buttons={[{ label: 'Discuss a white-label partnership', href: '/contact/#white-label' }, { label: 'See the solutions', href: '/solutions/' }]} />
+
+<section class="s-white" id="who">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">Who it is for</p><h2 class="h2">Launch fast, without building from scratch.</h2></div>
+      <div><p class="body">Fintechs, technology partners, system integrators and lender networks that want to launch fast without building from scratch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grad" id="get">
+  <div class="wrap">
+    <p class="kicker">What you get</p>
+    <h2 class="h2">Everything you need to launch, under your name.</h2>
+    <div class="lc x-be8386">
+      <div><h3>Your brand</h3><p>Your branding on the customer and partner journeys.</p></div>
+      <div><h3>A proven foundation</h3><p>The same secure, AI-enabled, API-first foundation that powers OrangeSUITE.</p></div>
+      <div><h3>Configured for you</h3><p>Set up for your products and policies.</p></div>
+      <div><h3>Backed by our team</h3><p>Implementation and support from people who know banking technology.</p></div>
+    </div>
+  </div>
+</section>
+
+<Cta title="Launch under your" em="own name." text="Tell us what you want to offer and to whom. We'll scope it with you."
+  buttons={[{ label: 'Discuss a white-label partnership', href: '/contact/#white-label' }, { label: 'Become a partner', href: '/contact/become-a-partner/' }]} />
+</div>
+</Base>

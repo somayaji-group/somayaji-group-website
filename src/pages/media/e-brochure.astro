@@ -1,0 +1,58 @@
+---
+// Media > e-Brochure. The form sends the request to the team, who email the brochure.
+import Base from '../../layouts/Base.astro';
+import FormHidden from '../../components/FormHidden.astro';
+import Cta from '../../components/Cta.astro';
+const title = 'OrangeSUITE e-Brochure | SOMAYAJI Group';
+const description = 'Four pages on how OrangeSUITE runs your institution, digitises lending and connects you to the credit market.';
+---
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+  <div class="wrap">
+    <div class="formwrap">
+      <div>
+        <p class="crumbs">Media / e-Brochure</p>
+        <p class="hero-eyebrow">e-Brochure</p>
+        <h1>OrangeSUITE for banks and <span class="line2">financial institutions.</span></h1>
+        <p class="sub">Four pages on how one platform runs your institution, digitises lending and connects you to the credit market.</p>
+        <div aria-hidden="true" class="bro bro-sm">
+          <div class="cover"><small>SOMAYAJI</small>Orange<br />SUITE</div>
+          <div><i class="o"></i><i></i><i></i><i class="w"></i><i></i><i class="w"></i></div>
+          <div><i class="o"></i><i></i><i class="w"></i><i></i><i></i><i class="w"></i></div>
+          <div><i class="o"></i><i class="w"></i><i></i><i></i><i class="w"></i><i></i></div>
+        </div>
+      </div>
+      <form action="/api/contact" class="fc" data-form="brochure" data-subject="e-Brochure request" method="post" novalidate="">
+        <h2>Get the e-Brochure</h2>
+        <FormHidden />
+        <label>Name<input autocomplete="name" name="name" required="" type="text" /></label>
+        <label>Institution<input data-label="Institution" name="institution" required="" type="text" /></label>
+        <div class="row2">
+          <label>Work email<input autocomplete="email" name="email" required="" type="email" /></label>
+          <label>Phone<input autocomplete="tel" name="phone" required="" type="tel" /></label>
+        </div>
+        <label class="chk"><input name="consent" required="" type="checkbox" value="1" /><span>I agree that SOMAYAJI Group may send me the brochure and relevant updates, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label>
+        <button class="btn btn-orange" type="submit">Request the e-Brochure</button>
+        <p class="msg f-ok" hidden="" role="status">Thank you. We'll email the e-Brochure to you shortly.</p>
+        <p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p>
+        <p class="micro">We'll only use your details to send the brochure and relevant updates.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <p class="kicker">Page by page</p>
+    <h2 class="h2">What each page covers.</h2>
+    <ol class="nsteps x-7ed04b">
+      <li><span class="n">1</span><h3>The belief</h3><p>Every institution is its people, and why disconnected systems fail them.</p></li>
+      <li><span class="n">2</span><h3>The platform</h3><p>Three solutions on one foundation, and the people each one serves.</p></li>
+      <li><span class="n">3</span><h3>The solutions</h3><p>OrangeONE, OrangeCREDOS and OrangeFINNEX, including the lending journey.</p></li>
+      <li><span class="n">4</span><h3>Why SOMAYAJI</h3><p>Experience, speed to go-live, security and certifications.</p></li>
+    </ol>
+  </div>
+</section>
+<Cta dark title="Rather see it" em="live?" text="Book a demo tailored to your institution's own processes."
+  buttons={[{ label: 'Request a demo', href: '/contact/' }, { label: 'Explore solutions', href: '/solutions/' }]} />
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

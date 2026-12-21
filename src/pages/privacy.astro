@@ -4,18 +4,19 @@ import site from '../data/site.json';
 const updated = '[PLACEHOLDER: date]';
 ---
 <Base title="Privacy Policy" description={`How ${site.name} collects and protects personal data.`}>
-  <section class="page-hero">
-    <div class="wrap"><h1>Privacy Policy</h1><p>Last updated: {updated}</p></div>
+<div class="lt">
+  <section class="lhero x-d73530">
+    <div class="wrap"><p class="crumbs">Legal</p><h1 class="x-1099d2">Privacy policy</h1><p class="sub">Last updated: {updated}</p></div>
   </section>
-  <section class="section">
-    <div class="wrap prose">
-      <div class="notice">Template text. Have this policy reviewed by your legal or compliance team before the site goes live on the main domain.</div>
+  <section class="x-4332a6">
+    <div class="wrap"><div class="prose-wrap"><article class="prose">
+      <div class="draftbar">Template text. Have this policy reviewed by your legal or compliance team before the site goes live on the main domain.</div>
 
       <p>{site.legalName} ("we", "us") respects your privacy. This policy explains what personal data we collect through this website, why we collect it, and your rights under the Digital Personal Data Protection Act, 2023 (DPDP Act) and other applicable Indian law.</p>
 
       <h2>1. Data we collect</h2>
       <ul>
-        <li><strong>Enquiry form:</strong> your name, email address, phone number (optional), subject and message.</li>
+        <li><strong>Website forms</strong> (enquiry, partner application, e-Brochure request and newsletter): the details you enter, such as your name, designation, institution or organisation, work email, phone number and message.</li>
         <li><strong>Technical data:</strong> your IP address and browser details, kept briefly in server security logs to protect the website from misuse.</li>
       </ul>
       <p>We do not use advertising or tracking cookies, and we do not sell your data.</p>
@@ -40,6 +41,7 @@ const updated = '[PLACEHOLDER: date]';
 
       <h2>7. Contact</h2>
       <p>{site.legalName}<br />{site.contact.addressLines.map((l) => <>{l}<br /></>)}Email: <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></p>
-    </div>
+    </article></div></div>
   </section>
+</div>
 </Base>

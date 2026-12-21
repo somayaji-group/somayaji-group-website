@@ -1,0 +1,74 @@
+---
+// Solutions > Overview (OrangeSUITE).
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+const title = 'OrangeSUITE | Enterprise platform for banks & financial institutions';
+const description = 'Run operations, digitise lending and reach new borrowers with OrangeSUITE: one secure, AI-enabled, API-first platform for financial institutions.';
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero crumb="Solutions" eyebrow="OrangeSUITE" title="Three solutions." line2="One foundation."
+  sub="An AI-enabled enterprise platform that runs your institution, digitises your lending and connects you to the wider credit market."
+  buttons={[{ label: 'Request a demo', href: '/contact/' }, { label: 'Download the e-Brochure', href: '/media/e-brochure/' }]} />
+
+<section class="s-white" id="map">
+  <div class="wrap">
+    <p class="kicker">Inside and outside the institution</p>
+    <h2 class="h2">One platform for how you run, lend and grow.</h2>
+    <div class="lc x-3a388e">
+      <a class="bar" href="/solutions/orangeone/"><p class="sm">Inside · runs daily operations</p><h3><span class="brand">Orange<b>ONE</b></span></h3><p>Workflow, CRM, HR, finance, legal, helpdesk, tasks, e-Office and BI &amp; analytics. Every process through one gateway.</p><span class="more"><span>Explore OrangeONE</span></span></a>
+      <a class="bar" href="/solutions/orangecredos/"><p class="sm">Inside · runs lending</p><h3><span class="brand">Orange<b>CREDOS</b></span></h3><p>Leads, onboarding, eKYC, CKYC, underwriting, disbursement, collections and legal recovery, in one journey.</p><span class="more"><span>Explore OrangeCREDOS</span></span></a>
+      <a class="dark" href="https://www.somayaji-techserv.com/" rel="noopener"><p class="sm x-b7ebac">Outside · connects the market</p><h3><span class="brand">Orange<b>FINNEX</b></span></h3><p>Connects you to merchants, DSAs, borrowers and other lenders in one multi-lender marketplace.</p><span class="more"><span>Visit OrangeFINNEX ↗</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="s-grad" id="foundation">
+  <div class="wrap">
+    <p class="kicker">The shared foundation</p>
+    <h2 class="h2">Built once. Shared by every solution.</h2>
+    <div class="lc c3">
+      <div><h3>Document management (ECM)</h3><p>Every document secure and findable.</p></div>
+      <div><h3>AI</h3><p>Smarter decisions and automation across modules.</p></div>
+      <div><h3>API-first</h3><p>Connect any system, old or new.</p></div>
+      <div><h3>Bank-grade security</h3><p>Role-based access, maker-checker and a full audit trail.</p></div>
+      <div><h3>Cloud-ready</h3><p>Deployed the way your institution needs.</p></div>
+      <div><h3>BI &amp; analytics</h3><p>Live dashboards for every level.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="fit">
+  <div class="wrap">
+    <div class="cols2 x-53896a">
+      <div>
+        <p class="kicker">Works with what you have</p>
+        <h3>Nothing you rely on has to be ripped out.</h3>
+        <p>OrangeSUITE connects to core banking, payment systems and 100+ API integrations, including Aadhaar, PAN, GST, credit bureaus, CKYC, ULI and JanSamarth.</p>
+      </div>
+      <div>
+        <p class="kicker">Designed for everyone you serve</p>
+        <h3>One platform, four groups of people.</h3>
+        <ul class="chips"><li>Customers</li><li>Employees</li><li>Partners</li><li>Vendors</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="how">
+  <div class="wrap">
+    <p class="kicker">How we get you live</p>
+    <h2 class="h2">Three steps, measured in months.</h2>
+    <ol class="seq n3">
+      <li><h3>Discover</h3><p>We map your processes and priorities.</p><span class="when">Weeks</span></li>
+      <li><h3>Configure</h3><p>Requirements are signed off in days and the platform is set up to your policies.</p><span class="when">Days to sign-off</span></li>
+      <li><h3>Go live</h3><p>A structured roll-out across head office and branches.</p><span class="when">Months, not years</span></li>
+    </ol>
+  </div>
+</section>
+
+<Cta title="See OrangeSUITE" em="in action." text="Book a demo tailored to your institution's own processes."
+  buttons={[{ label: 'Request a demo', href: '/contact/' }, { label: 'Full details on SOMAYAJI FinTECH ↗', href: 'https://www.somayaji-fintech.com/platform/' }]} />
+</div>
+</Base>

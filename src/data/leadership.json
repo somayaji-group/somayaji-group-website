@@ -1,20 +1,34 @@
 [
   {
-    "name": "[PLACEHOLDER] Full Name",
-    "role": "Founder & Chairman",
-    "bio": "[PLACEHOLDER] Two or three lines about experience and background.",
-    "photo": ""
+    "name": "Krishna Somayaji",
+    "role": "Founder & CMD",
+    "bio": "",
+    "focus": ["Strategy", "Banking relationships", "Group leadership"],
+    "photo": "",
+    "linkedin": ""
   },
   {
-    "name": "[PLACEHOLDER] Full Name",
-    "role": "Managing Director",
-    "bio": "[PLACEHOLDER] Two or three lines about experience and background.",
-    "photo": ""
+    "name": "Subhadra K",
+    "role": "Chairperson Emeritus",
+    "bio": "",
+    "focus": ["Founding vision", "Governance"],
+    "photo": "",
+    "linkedin": ""
   },
   {
-    "name": "[PLACEHOLDER] Full Name",
-    "role": "Director",
-    "bio": "[PLACEHOLDER] Two or three lines about experience and background.",
-    "photo": ""
+    "name": "Naveen Mandapati",
+    "role": "Director & Chief Technology Officer",
+    "bio": "",
+    "focus": ["Architecture", "Security", "Product engineering"],
+    "photo": "",
+    "linkedin": ""
+  },
+  {
+    "name": "Ganesh CH",
+    "role": "Head, Client Support",
+    "bio": "",
+    "focus": ["Client support", "Service levels", "Training"],
+    "photo": "",
+    "linkedin": ""
   }
 ]

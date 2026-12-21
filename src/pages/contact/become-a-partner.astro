@@ -1,0 +1,70 @@
+---
+// Contact > Become a partner (OrangeFINNEX network).
+// Do not change the form's action or the name, email, phone and consent field names.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import FormHidden from '../../components/FormHidden.astro';
+const title = 'Become a Partner | SOMAYAJI Group';
+const description = 'Banks, NBFCs, fintech lenders, DSAs and merchants: join the OrangeFINNEX credit marketplace network.';
+const orgTypes = ['Bank', 'NBFC', 'Fintech lender', 'DSA or partner', 'Merchant', 'Other'];
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero crumb="Contact" crumbHref="/contact/" eyebrow="Become a partner" title="Join the" line2="OrangeFINNEX network."
+  sub="A multi-lender marketplace that brings lenders, DSAs, merchants and borrowers together, so credit reaches people the moment they need it." />
+
+<section class="s-white" id="gain">
+  <div class="wrap">
+    <p class="kicker">What partners gain</p>
+    <h2 class="h2">Growth for every side of the network.</h2>
+    <div class="lc x-3a388e">
+      <div class="bar"><h3>Banks, NBFCs and fintech lenders</h3><p>New customers and wider distribution, without new branches.</p></div>
+      <div class="bar"><h3>DSAs and partners</h3><p>A platform to grow your lending business.</p></div>
+      <div class="bar"><h3>Merchants</h3><p>Credit for your customers at checkout, instantly.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="apply">
+  <div class="wrap">
+    <div class="formwrap">
+      <div>
+        <p class="kicker">Apply</p>
+        <h2 class="h2">Three steps to partnership.</h2>
+        <ol class="chal x-47c857">
+          <li><span><b>Apply.</b> Fill in the short form.</span></li>
+          <li><span><b>Talk.</b> We assess fit and agree the partnership model with you.</span></li>
+          <li><span><b>Onboard.</b> We set you up and go live.</span></li>
+        </ol>
+        <p class="note">OrangeFINNEX is a technology platform only, operated by SOMAYAJI TechSERV. Lending decisions, underwriting, capital and collections stay with the participating institutions.</p>
+      </div>
+      <form action="/api/contact" class="fc x-eeb223" data-form="partner" data-subject="Partnership" method="post" novalidate="">
+        <h2>Partner application</h2>
+        <FormHidden />
+        <div class="x-be2540"><span class="x-2e5190">Organisation type</span>
+          <div class="pills">
+            {orgTypes.map((t, i) => <label><input data-label="Organisation type" data-text={t} name="organisation_type" required={i === 0} type="radio" value={t} /><span>{t}</span></label>)}
+          </div>
+        </div>
+        <div class="row2">
+          <label>Organisation name<input data-label="Organisation name" name="organisation_name" required="" type="text" /></label>
+          <label>City<input data-label="City" name="city" required="" type="text" /></label>
+        </div>
+        <label>Your name<input autocomplete="name" name="name" required="" type="text" /></label>
+        <div class="row2">
+          <label>Work email<input autocomplete="email" name="email" required="" type="email" /></label>
+          <label>Phone<input autocomplete="tel" name="phone" required="" type="tel" /></label>
+        </div>
+        <label>Monthly volume <span class="opt">(optional)</span><input data-label="Monthly volume" name="monthly_volume" type="text" /></label>
+        <label>Message <span class="opt">(optional)</span><textarea data-label="Message" name="message"></textarea></label>
+        <label class="chk"><input name="consent" required="" type="checkbox" value="1" /><span>I agree that SOMAYAJI Group may contact me about this application, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label>
+        <button class="btn btn-orange" type="submit">Apply to partner</button>
+        <p class="msg f-ok" hidden="" role="status">Thank you. Your application is with our partnerships team, and we'll be in touch.</p>
+        <p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</div>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

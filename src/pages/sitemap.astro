@@ -1,0 +1,23 @@
+---
+// A list of every page, built from the menu in src/data/site.json.
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+const groups = site.nav.filter((n: any) => n.links);
+---
+<Base fullTitle="Sitemap | SOMAYAJI Group" description="Every page on the SOMAYAJI Group website.">
+<div class="lt">
+  <section class="lhero x-d73530">
+    <div class="wrap"><h1>Sitemap</h1><p class="sub">Every page on the SOMAYAJI Group website.</p></div>
+  </section>
+  <section class="x-4332a6">
+    <div class="wrap">
+      <div class="smap smap-6">
+        <div><h3>Home</h3><ul><li><a href="/">Home</a></li></ul><h3>Legal</h3><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li></ul></div>
+        {groups.map((g: any) => (
+          <div><h3>{g.label}</h3><ul>{g.links.map((l: any) => <li><a href={l.href} rel={l.external ? 'noopener' : undefined}>{l.label}{l.external && ' ↗'}</a></li>)}</ul></div>
+        ))}
+      </div>
+    </div>
+  </section>
+</div>
+</Base>

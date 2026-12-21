@@ -1,0 +1,25 @@
+---
+// Top banner of an inner page: breadcrumb, small label, big heading and one line of text.
+// line2 is shown in orange italics on its own line. Buttons are optional.
+interface Btn { label: string; href: string; }
+interface Props { crumb?: string; crumbHref?: string; eyebrow: string; title: string; line2?: string; sub?: string; buttons?: Btn[]; }
+const { crumb, crumbHref, eyebrow, title, line2, sub, buttons = [] } = Astro.props;
+---
+<section class="lhero">
+  <div class="wrap">
+    <div class="lhero-grid">
+      <div>
+        {crumb && <p class="crumbs">{crumbHref ? <a href={crumbHref}>{crumb}</a> : crumb} / {eyebrow}</p>}
+        <p class="hero-eyebrow on-dark">{eyebrow}</p>
+        <h1>{title}{line2 && <> <span class="line2">{line2}</span></>}</h1>
+        {sub && <p class="sub">{sub}</p>}
+        {buttons.length > 0 && (
+          <div class="hero-ctas">
+            {buttons.map((b, i) => <a class={i === 0 ? 'btn btn-orange' : 'btn btn-ghost-light'} href={b.href} rel={b.href.startsWith('http') ? 'noopener' : undefined}>{b.label}</a>)}
+          </div>
+        )}
+      </div>
+      <slot />
+    </div>
+  </div>
+</section>

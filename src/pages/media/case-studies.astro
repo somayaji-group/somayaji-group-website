@@ -1,0 +1,38 @@
+---
+// Media > Case studies. Add a case study only with the client's written permission.
+import Base from '../../layouts/Base.astro';
+import Cta from '../../components/Cta.astro';
+const title = 'Case Studies | SOMAYAJI Group';
+const description = 'Results from banks, NBFCs and financial institutions working with SOMAYAJI Group companies.';
+---
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+  <div class="wrap">
+    <p class="crumbs">Media / Case studies</p>
+    <p class="hero-eyebrow">Case studies</p>
+    <h1>Results from institutions <span class="line2">like yours.</span></h1>
+    <p class="sub">The institution, the challenge, what was implemented, how long it took and what changed.</p>
+  </div>
+</section>
+<section class="x-364b34">
+  <div class="wrap">
+    <div class="empty">
+      <h3>Our first case studies are on their way.</h3>
+      <p>We're working with our clients to share their results. Meanwhile, we're happy to connect you with an institution already working with us.</p>
+      <a class="btn btn-orange" href="/contact/">Ask for a reference</a>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <p class="kicker">How each case study reads</p>
+    <h2 class="h2">The same structure, every time.</h2>
+    <div class="cs-tpl">
+      <div class="card"><h3>At a glance</h3><ul><li>The institution</li><li>Solution or service used</li><li>Go-live timeline</li></ul></div>
+      <div class="card"><p class="x-012cb5">The story</p><h3 class="x-24f753">Coming soon</h3><ul><li>The challenge: what wasn't working before</li><li>What was implemented</li><li>Results in numbers</li><li>A quote from the client</li></ul></div>
+    </div>
+  </div>
+</section>
+<Cta dark title="Rather see it" em="live?" text="Book a demo tailored to your institution's own processes."
+  buttons={[{ label: 'Request a demo', href: '/contact/' }, { label: 'Download the e-Brochure', href: '/media/e-brochure/' }]} />
+</Base>
