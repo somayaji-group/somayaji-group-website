@@ -3,12 +3,13 @@ import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
 ---
 <Base title="Terms of Use" description={`Terms of use for the ${site.name} website.`}>
-  <section class="page-hero">
-    <div class="wrap"><h1>Terms of Use</h1></div>
+<div class="lt">
+  <section class="lhero x-d73530">
+    <div class="wrap"><p class="crumbs">Legal</p><h1 class="x-1099d2">Terms of use</h1></div>
   </section>
-  <section class="section">
-    <div class="wrap prose">
-      <div class="notice">Template text. Have these terms reviewed by your legal team before the site goes live on the main domain.</div>
+  <section class="x-4332a6">
+    <div class="wrap"><div class="prose-wrap"><article class="prose">
+      <div class="draftbar">Template text. Have these terms reviewed by your legal team before the site goes live on the main domain.</div>
       <h2>1. Use of this website</h2>
       <p>This website provides general information about {site.name} and its companies. By using it you agree to these terms.</p>
       <h2>2. Information only</h2>
@@ -20,7 +21,8 @@ import site from '../data/site.json';
       <h2>5. Limitation of liability</h2>
       <p>We take care to keep this website accurate and secure, but we do not guarantee it is always error-free or available.</p>
       <h2>6. Governing law</h2>
-      <p>These terms are governed by the laws of India. Courts at [PLACEHOLDER: city] have exclusive jurisdiction.</p>
-    </div>
+      <p>These terms are governed by the laws of India. Courts at Bengaluru have exclusive jurisdiction.</p>
+    </article></div></div>
   </section>
+</div>
 </Base>

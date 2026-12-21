@@ -1,0 +1,85 @@
+---
+// About > Leadership. People come from src/data/leadership.json (the first person is shown large).
+// Without a photo, the person's initials are shown. Add a photo by setting "photo": "/images/name.jpg".
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+import leadership from '../../data/leadership.json';
+import site from '../../data/site.json';
+const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join('');
+const [lead, ...team] = leadership as any[];
+const title = 'Leadership | SOMAYAJI Group';
+const description = 'Meet the leaders of SOMAYAJI Group: the founder, directors and heads who bring decades of banking, technology and governance experience.';
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero crumb="About" crumbHref="/about/" eyebrow="Leadership" title="Led by" line2="domain experts."
+  sub="Decades of banking, technology and governance experience stand behind every company in the group. Our leaders work directly with clients, not from a distance." />
+
+<section class="s-white" id="founder">
+  <div class="wrap">
+    <p class="kicker">Founder</p>
+    <article class="ldr-feat">
+      <div class="ldr-pic">{lead.photo ? <img src={lead.photo} alt={lead.name} /> : <span aria-hidden="true">{initials(lead.name)}</span>}</div>
+      <div>
+        <p class="role">{lead.role}</p>
+        <h3>{lead.name}</h3>
+        {lead.bio && <p class="bio">{lead.bio}</p>}
+        {lead.quote && <p class="quote">“{lead.quote}”</p>}
+        {lead.focus.length > 0 && <ul class="chips x-mt24">{lead.focus.map((f: string) => <li>{f}</li>)}</ul>}
+        {lead.linkedin && <p class="x-mt24"><a class="li link" href={lead.linkedin} rel="noopener">LinkedIn ↗</a></p>}
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="s-grey" id="team">
+  <div class="wrap">
+    <p class="kicker">Leadership team</p>
+    <h2 class="h2">The people who guide the group.</h2>
+    <div class="ldr-grid">
+      {team.map((p) => (
+        <article class="ldr">
+          <div class="ldr-pic">{p.photo ? <img src={p.photo} alt={p.name} loading="lazy" /> : <span aria-hidden="true">{initials(p.name)}</span>}</div>
+          <p class="role">{p.role}</p>
+          <h3>{p.name}</h3>
+          {p.bio && <p>{p.bio}</p>}
+          {p.focus.length > 0 && <ul class="chips">{p.focus.map((f: string) => <li>{f}</li>)}</ul>}
+          {p.linkedin && <a class="li link" href={p.linkedin} rel="noopener">LinkedIn ↗</a>}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="approach">
+  <div class="wrap">
+    <p class="kicker">How we lead</p>
+    <h2 class="h2">Three commitments our leaders make.</h2>
+    <div class="lc c3">
+      <div class="bar"><h3>Leaders in the room</h3><p>A senior leader takes part in the key decisions of every engagement, so promises are made by people who can keep them.</p></div>
+      <div class="bar"><h3>Domain before technology</h3><p>We start from how your institution works: its policies, approvals and regulators. The solution is shaped to fit, not the other way round.</p></div>
+      <div class="bar"><h3>Open escalation</h3><p>Every client knows whom to call when something matters. Issues reach the right leader quickly, with a clear owner and a clear answer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grad" id="governance">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Governance</p>
+        <h2 class="h2">Accountable by design.</h2>
+      </div>
+      <div>
+        <p class="body">Each company in the group has its own leadership and its own specialist teams, and all of them answer to the same group values: integrity, client focus, quality and long-term thinking.</p>
+        <p class="body">Our technology work follows certified practices: {site.certifications.map((c) => c.name).join(', ')}. These are audited, not just stated.</p>
+        <p class="x-mt24"><a class="btn btn-black" href="/about/companies/">See our companies</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<Cta title="Talk to our" em="leadership." text="Tell us where your institution is headed. A member of our leadership team will respond personally." />
+</div>
+</Base>

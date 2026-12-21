@@ -1,0 +1,48 @@
+---
+// Media > News & events. Add a new item at the top of "items" below.
+import Base from '../../layouts/Base.astro';
+import FormHidden from '../../components/FormHidden.astro';
+const title = 'News & Events | SOMAYAJI Group';
+const description = 'Awards, press features, events and SOMAYAJI Nivedika, the corporate newsletter of SOMAYAJI Group.';
+const items = [
+  { type: 'Award', title: '"Innovative Entrepreneurship in IT" award', text: 'Our Managing Director received the "Innovative Entrepreneurship in IT" award from the Hon. Chief Minister, Shri Devendra Fadnavis.' },
+  { type: 'Press feature', title: 'Featured in "Safar Kamiyabi Ka"', text: 'SOMAYAJI was featured in "Safar Kamiyabi Ka", a 30-episode series by News World India and CSR Journal.' },
+  { type: 'Event', title: 'Gifting partner, IEA Awards, Thailand', text: 'SOMAYAJI Creatives served as the gifting partner for the IEA Awards in Thailand.' },
+];
+---
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+  <div class="wrap">
+    <p class="crumbs">Media / News &amp; events</p>
+    <p class="hero-eyebrow">News &amp; events</p>
+    <h1>News from <span class="line2">the group.</span></h1>
+    <p class="sub">Awards, press features, webinars and seminars, and SOMAYAJI Nivedika, our corporate newsletter.</p>
+  </div>
+</section>
+<section class="x-364b34">
+  <div class="wrap">
+    <div class="news">
+      {items.map((n, i) => (
+        <article class={i === 0 ? 'news-item hl' : 'news-item'}>
+          <p class="tag">{n.type}</p>
+          <h2>{n.title}</h2>
+          <p>{n.text}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+<section class="s-white-band" id="nivedika">
+  <div class="wrap newsl">
+    <div><p class="kicker">SOMAYAJI Nivedika</p><h2 class="h2 h2-sm">Subscribe to our corporate newsletter.</h2></div>
+    <form action="/api/contact" data-form="newsletter" data-subject="Newsletter" data-message="Please add me to SOMAYAJI Nivedika, the SOMAYAJI Group newsletter." method="post" novalidate="">
+      <FormHidden />
+      <label class="sr" for="nl-email">Work email</label>
+      <input id="nl-email" name="email" placeholder="Your work email" required="" type="email" />
+      <button class="btn btn-orange" type="submit">Subscribe</button>
+      <p class="nl-msg" hidden role="status"></p>
+    </form>
+  </div>
+</section>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

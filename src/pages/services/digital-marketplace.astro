@@ -1,0 +1,37 @@
+---
+// Services > Digital marketplace. Keep the OrangeFINNEX disclaimer on this page.
+import ServicePage from '../../components/ServicePage.astro';
+---
+<ServicePage
+  seoTitle="Digital credit marketplace for lenders, DSAs & merchants | SOMAYAJI"
+  seoDescription="OrangeFINNEX connects banks, NBFCs and fintech lenders with merchants, DSAs and borrowers through one multi-lender marketplace."
+  eyebrow="Digital marketplace"
+  title="Put credit where your customers"
+  line2="already are."
+  sub="A multi-lender marketplace that connects lenders with merchants, DSAs and borrowers, so credit reaches people the moment they need it."
+  deliveredBy="SOMAYAJI TechSERV"
+  deliveredByUrl="https://www.somayaji-techserv.com/"
+  platform="OrangeFINNEX"
+  whoFor="Banks, NBFCs and fintech lenders looking for new borrowers, and the merchants, DSAs and partners who bring credit to their customers."
+  deliverTitle="How it helps each side."
+  deliver={[
+    { title: 'Banks', text: 'New customers without new branches.' },
+    { title: 'NBFCs', text: 'Wider distribution.' },
+    { title: 'Fintech lenders', text: 'Plug in through APIs.' },
+    { title: 'Merchants', text: 'Offer credit at checkout, instantly.' },
+    { title: 'DSAs and partners', text: 'Grow a lending business.' },
+    { title: 'Borrowers', text: 'One place, many lenders, a faster yes.' },
+  ]}
+  stepsTitle="From onboarding to disbursement, in six steps."
+  steps={[
+    { title: 'Merchant onboarding', text: 'Merchants and partners join the network.' },
+    { title: 'Lead hub', text: 'Every credit request is captured in one place.' },
+    { title: 'eKYC and consent', text: 'The borrower is verified and gives consent digitally.' },
+    { title: 'Lender matching', text: 'The application reaches suitable lenders.' },
+    { title: 'Approval', text: 'Each lender decides under its own policy.' },
+    { title: 'Digital disbursement', text: 'Funds are disbursed digitally, with every document managed throughout.' },
+  ]}
+  cta={{ title: 'Join the', em: 'network.', text: 'Lenders, DSAs and merchants can apply to join OrangeFINNEX.', button: 'Become a partner', href: '/contact/become-a-partner/' }}
+>
+  <p class="note disclaimer" slot="after-deliver">OrangeFINNEX is a technology platform only. Lending decisions, underwriting, capital and collections stay with the participating institutions.</p>
+</ServicePage>

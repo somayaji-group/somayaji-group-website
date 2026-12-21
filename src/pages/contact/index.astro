@@ -1,0 +1,76 @@
+---
+// Contact. Contact details come from src/data/site.json.
+// Do not change the form's action or field names: the forms API on the server depends on them.
+import Base from '../../layouts/Base.astro';
+import FormHidden from '../../components/FormHidden.astro';
+import site from '../../data/site.json';
+const c = site.contact;
+const title = 'Contact Us | SOMAYAJI Group';
+const description = 'Talk to SOMAYAJI Group about platforms, services, branding or consulting for your bank, NBFC or financial institution.';
+const interests = [
+  { value: 'orangeone', text: 'OrangeONE', subject: 'Request a demo' },
+  { value: 'orangecredos', text: 'OrangeCREDOS', subject: 'Request a demo' },
+  { value: 'orangefinnex', text: 'OrangeFINNEX, as a lender or partner', subject: 'Partnership' },
+  { value: 'branding', text: 'Branding', subject: 'Branding enquiry' },
+  { value: 'consulting', text: 'Consulting', subject: 'Consulting enquiry' },
+  { value: 'white-label', text: 'White-label', subject: 'Partnership' },
+  { value: 'other', text: 'Something else', subject: 'General enquiry' },
+];
+---
+<Base fullTitle={title} description={description}>
+<section class="phero">
+  <div class="wrap">
+    <div class="formwrap">
+      <div class="side">
+        <p class="hero-eyebrow">Contact</p>
+        <h1>Let's build the institution of the <span class="x-d44033">future.</span></h1>
+        <p class="sub">Tell us where your institution is headed. Our leadership team responds personally.</p>
+        <h3>Write or call</h3>
+        <p class="bigline"><a class="x-116e33" href={`mailto:${c.email}`}>{c.email}</a></p>
+        <p class="bigline"><a class="x-116e33" href={`tel:${c.phoneLink}`}>{c.phone}</a></p>
+        <h3>Visit us</h3>
+        <p>{site.name}<br />{c.addressLines.map((l) => <>{l}<br /></>)}</p>
+        <h3>Working hours</h3>
+        <p>{c.hours}</p>
+        {(site.social.linkedin || site.social.youtube) && <>
+          <h3>Follow us</h3>
+          <p>{site.social.linkedin && <a href={site.social.linkedin} rel="noopener">LinkedIn</a>}{site.social.linkedin && site.social.youtube && ' · '}{site.social.youtube && <a href={site.social.youtube} rel="noopener">YouTube</a>}</p>
+        </>}
+      </div>
+      <form action="/api/contact" class="fc" data-form="contact" data-subject="General enquiry" method="post" novalidate="">
+        <h2>Request engagement</h2>
+        <FormHidden />
+        <div class="row2">
+          <label>Name<input autocomplete="name" name="name" required="" type="text" /></label>
+          <label>Designation <span class="opt">(optional)</span><input data-label="Designation" name="designation" type="text" /></label>
+        </div>
+        <label>Institution<input data-label="Institution" name="institution_name" required="" type="text" /></label>
+        <div class="row2">
+          <label>Work email<input autocomplete="email" name="email" required="" type="email" /></label>
+          <label>Phone<input autocomplete="tel" name="phone" required="" type="tel" /></label>
+        </div>
+        <div class="x-be2540"><span class="x-2e5190">I'm interested in</span>
+          <div class="pills">
+            {interests.map((i) => <label><input data-label="I'm interested in" data-subject={i.subject} data-text={i.text} name="i_m_interested_in" type="radio" value={i.value} /><span>{i.text}</span></label>)}
+          </div>
+        </div>
+        <label>Message <span class="opt">(optional)</span><textarea data-label="Message" name="message"></textarea></label>
+        <label class="chk"><input name="consent" required="" type="checkbox" value="1" /><span>I agree that SOMAYAJI Group may contact me about my enquiry, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label>
+        <button class="btn btn-orange" type="submit">Request engagement</button>
+        <p class="msg f-ok" hidden="" role="status">Thank you. A member of our team will contact you.</p>
+        <p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="x-742359">
+  <div class="wrap">
+    <div class="cards">
+      <a class="card" href="/contact/become-a-partner/"><h3>Become a partner</h3><p>Join the OrangeFINNEX network as a lender, DSA or merchant.</p><span class="link"><span>Apply</span></span></a>
+      <a class="card" href="/contact/white-label/"><h3>White-label</h3><p>Our platform, under your brand.</p><span class="link"><span>Find out more</span></span></a>
+      <a class="card" href="/about/career/"><h3>Careers</h3><p>Build what financial institutions run on.</p><span class="link"><span>See roles</span></span></a>
+    </div>
+  </div>
+</section>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

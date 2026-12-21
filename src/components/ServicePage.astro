@@ -1,0 +1,73 @@
+---
+// Layout shared by the four Services pages. Each page in src/pages/services/ passes its own text.
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import Cta from './Cta.astro';
+interface Item { title: string; text: string; }
+interface Props {
+  seoTitle: string; seoDescription: string;
+  eyebrow: string; title: string; line2?: string; sub: string;
+  deliveredBy: string; deliveredByUrl?: string; platform?: string;
+  whoFor: string; deliverTitle: string; deliver: Item[];
+  stepsTitle: string; steps: Item[];
+  cta: { title: string; em: string; text: string; button: string; href: string };
+}
+const p = Astro.props;
+// Cards per row: 6 items show as two rows of 3, otherwise up to 4 in a row.
+const cols = (n: number) => (n % 3 === 0 ? 3 : Math.min(n, 4));
+---
+<Base fullTitle={p.seoTitle} description={p.seoDescription}>
+<div class="lt">
+<PageHero crumb="Services" eyebrow={p.eyebrow} title={p.title} line2={p.line2} sub={p.sub}
+  buttons={[{ label: p.cta.button, href: p.cta.href }]}>
+  {p.deliveredByUrl ? (
+    <a class="by-card" href={p.deliveredByUrl} rel="noopener">
+      <p class="lbl">Delivered by</p>
+      <p class="who">{p.deliveredBy} ↗</p>
+      {p.platform && <p class="on">on <span class="brand">{p.platform}</span></p>}
+    </a>
+  ) : (
+    <div class="by-card">
+      <p class="lbl">Delivered by</p>
+      <p class="who">{p.deliveredBy}</p>
+      {p.platform && <p class="on">on <span class="brand">{p.platform}</span></p>}
+    </div>
+  )}
+</PageHero>
+
+<section class="s-white" id="who">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">Who it is for</p><h2 class="h2">Built for financial institutions.</h2></div>
+      <div><p class="body">{p.whoFor}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="deliver">
+  <div class="wrap">
+    <p class="kicker">What we deliver</p>
+    <h2 class="h2">{p.deliverTitle}</h2>
+    <div class={`lc c${cols(p.deliver.length)}`}>
+      {p.deliver.map((d) => <div class="bar"><h3>{d.title}</h3><p>{d.text}</p></div>)}
+    </div>
+    <slot name="after-deliver" />
+  </div>
+</section>
+
+<section class="s-grad" id="how">
+  <div class="wrap">
+    <p class="kicker">How an engagement works</p>
+    <h2 class="h2">{p.stepsTitle}</h2>
+    <ol class={`seq n${cols(p.steps.length)}`}>
+      {p.steps.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}
+    </ol>
+  </div>
+</section>
+
+<slot />
+
+<Cta title={p.cta.title} em={p.cta.em} text={p.cta.text} buttons={[{ label: p.cta.button, href: p.cta.href }]} />
+</div>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

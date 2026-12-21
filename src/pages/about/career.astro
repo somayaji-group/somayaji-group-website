@@ -1,0 +1,63 @@
+---
+// About > Career. Job openings and the careers email come from src/data/jobs.json.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import jobs from '../../data/jobs.json';
+const title = 'Careers | SOMAYAJI Group';
+const description = 'Build what financial institutions run on. Careers across technology, services, branding and consulting at SOMAYAJI Group.';
+const mail = (subject: string) => `mailto:${jobs.applyEmail}?subject=${encodeURIComponent(subject)}`;
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero crumb="About" crumbHref="/about/" eyebrow="Career" title="Build what financial institutions run on."
+  sub={jobs.intro}
+  buttons={[{ label: 'See open roles', href: '#roles' }, { label: 'Send your CV', href: mail('CV: general application') }]} />
+
+<section class="s-white" id="why">
+  <div class="wrap">
+    <p class="kicker">Why work here</p>
+    <h2 class="h2">Work that matters, with people who know the domain.</h2>
+    <div class="lc x-3a388e">
+      <div class="bar"><h3>Real impact</h3><p>What you build goes live inside banks and financial institutions that millions of people depend on.</p></div>
+      <div class="bar"><h3>Deep expertise</h3><p>Learn from people who have spent decades in banking technology.</p></div>
+      <div class="bar"><h3>Room to grow</h3><p>Four companies and platforms that are still growing fast.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="roles">
+  <div class="wrap">
+    <p class="kicker">Open roles</p>
+    <h2 class="h2">Current openings.</h2>
+    {jobs.openings.length > 0 ? (
+      <div class="roles roles-lt">
+        {jobs.openings.map((j: any) => (
+          <div class="role">
+            <strong>{j.title}</strong><span>{j.location}</span><span>{j.experience}</span><span>{j.type}</span>
+            <a class="btn btn-black" href={mail('Application: ' + j.title)}>Apply</a>
+          </div>
+        ))}
+      </div>
+    ) : (
+      <div class="empty empty-lt">
+        <h3>No open roles right now.</h3>
+        <p>We are always glad to hear from people who want to build what financial institutions run on.</p>
+        <a class="btn btn-orange" href={mail('CV: general application')}>Send your CV</a>
+      </div>
+    )}
+  </div>
+</section>
+
+<section class="lcta" id="cv">
+  <div class="wrap">
+    <div class="panel2">
+      <div>
+        <h2>Think you can <em>contribute?</em></h2>
+        <p>Send your CV to <a class="x-4eb23a" href={mail('CV: general application')}>{jobs.applyEmail}</a> with the role you're interested in.</p>
+      </div>
+      <div class="b"><a class="btn btn-orange" href={mail('CV: general application')}>Send your CV</a></div>
+    </div>
+  </div>
+</section>
+</div>
+</Base>

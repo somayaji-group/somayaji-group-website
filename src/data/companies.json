@@ -1,20 +1,34 @@
 [
   {
-    "name": "Somayaji Fintech",
-    "sector": "Financial Technology",
-    "summary": "Secure, compliant technology solutions for banks and financial institutions.",
-    "url": "https://somayaji-fintech.com"
+    "name": "SOMAYAJI FinTECH",
+    "legalName": "SOMAYAJI FinTECH India Pvt. Ltd.",
+    "role": "Technology",
+    "summary": "The technology innovation arm of the group. Builds OrangeSUITE, the AI-enabled enterprise platform powering digital lending and banking transformation.",
+    "delivers": ["OrangeONE", "OrangeCREDOS", "Digital lending"],
+    "url": "https://www.somayaji-fintech.com/"
   },
   {
-    "name": "[PLACEHOLDER] Company Two",
-    "sector": "Enterprise Software",
-    "summary": "[PLACEHOLDER] One-line description of what this company does.",
+    "name": "SOMAYAJI Creatives",
+    "legalName": "SOMAYAJI Creatives India Pvt. Ltd.",
+    "role": "Branding",
+    "summary": "Institutional branding, strategic communication and cinematic storytelling for purpose-driven enterprises.",
+    "delivers": ["Branding", "Communication", "Brand films"],
     "url": ""
   },
   {
-    "name": "[PLACEHOLDER] Company Three",
-    "sector": "Services",
-    "summary": "[PLACEHOLDER] One-line description of what this company does.",
+    "name": "SOMAYAJI RegTECH",
+    "legalName": "SOMAYAJI RegTECH",
+    "role": "Consulting",
+    "summary": "Strategic advisory and digital transformation consulting for banking and financial services institutions.",
+    "delivers": ["Regulatory advisory", "Transformation strategy", "Risk and governance"],
     "url": ""
+  },
+  {
+    "name": "SOMAYAJI TechSERV",
+    "legalName": "SOMAYAJI TechSERV",
+    "role": "Services",
+    "summary": "The services arm of the group, and home of OrangeFINNEX, the multi-lender credit marketplace.",
+    "delivers": ["OrangeFINNEX", "Digital marketplace", "Partner network"],
+    "url": "https://www.somayaji-techserv.com/"
   }
 ]

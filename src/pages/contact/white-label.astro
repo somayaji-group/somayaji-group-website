@@ -1,0 +1,109 @@
+---
+// Contact > White-label.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+const title = 'White-label Lending & Banking Platform | SOMAYAJI Group';
+const description = 'Offer proven lending and operations technology to your customers under your own brand, on the secure, AI-enabled, API-first foundation of OrangeSUITE.';
+const faqs = [
+  { q: 'Will our customers see the SOMAYAJI name?', a: 'No, unless you want them to. Customer and partner screens, emails, documents and domains carry your brand.' },
+  { q: 'Can we offer only part of the platform?', a: 'Yes. You can offer a complete solution such as OrangeCREDOS or OrangeONE, or individual modules such as onboarding, loan origination, loan management or helpdesk.' },
+  { q: 'Who supports our customers?', a: 'You handle first-line contact with your customers. Our team supports you on the platform, configuration, releases and any technical issues, under an agreed service level.' },
+  { q: 'Where is the platform hosted?', a: 'It can run on our managed cloud, on your cloud, or on premises for your customers, depending on their policies. We agree this during scoping.' },
+  { q: 'How long does a launch take?', a: 'It depends on scope. A focused launch with standard modules takes much less time than a fully customised one. We give you a clear plan with dates after the scoping workshop.' },
+];
+const schema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base fullTitle={title} description={description}>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<div class="lt">
+<PageHero crumb="Contact" crumbHref="/contact/" eyebrow="White-label" title="Our platform." line2="Your brand."
+  sub="Offer proven lending and operations technology to your customers under your own name, without spending years building it."
+  buttons={[{ label: 'Discuss a white-label partnership', href: '/contact/#white-label' }, { label: 'See the solutions', href: '/solutions/' }]} />
+
+<section class="s-white" id="what">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">What white-label means</p><h2 class="h2">Launch fast, without building from scratch.</h2></div>
+      <div>
+        <p class="body">White-label means you offer our technology as your own product. Your customers see your brand, your pricing and your service. Behind the scenes, the platform runs on OrangeSUITE, built and maintained by SOMAYAJI FinTECH.</p>
+        <p class="body">Building a lending or banking platform from scratch takes years and a large team. With white-label, you can go to market in a fraction of that time and focus on what you do best: your customers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grad" id="get">
+  <div class="wrap">
+    <p class="kicker">What you get</p>
+    <h2 class="h2">Everything you need to launch, under your name.</h2>
+    <div class="lc c2-4">
+      <div class="bar"><h3>Your brand</h3><p>Your logo, colours, domain and wording on every customer and partner screen, email and document.</p></div>
+      <div class="bar"><h3>A proven foundation</h3><p>The same secure, AI-enabled, API-first foundation that powers OrangeSUITE at financial institutions across India.</p></div>
+      <div class="bar"><h3>Configured for you</h3><p>Products, workflows, approval rules and reports set up for your market and your customers' policies.</p></div>
+      <div class="bar"><h3>Backed by our team</h3><p>Implementation, training, releases and support from people who know banking technology.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="offer">
+  <div class="wrap">
+    <p class="kicker">What you can offer</p>
+    <h2 class="h2">Choose the scope that fits your market.</h2>
+    <div class="lc c3">
+      <div class="bar"><h3>OrangeCREDOS</h3><p>A complete digital lending journey: lead, onboarding and KYC, assessment, decision, disbursement, servicing and collections.</p></div>
+      <div class="bar"><h3>OrangeONE</h3><p>One platform to run an institution's operations: workflow, approvals, HR, helpdesk, documents, assets and analytics.</p></div>
+      <div class="bar"><h3>Individual modules</h3><p>Only what your customers need, such as onboarding and eKYC, loan origination, loan management, helpdesk or document management.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="who">
+  <div class="wrap">
+    <p class="kicker">Who it is for</p>
+    <h2 class="h2">Built for partners who serve financial institutions.</h2>
+    <div class="lc c3">
+      <div class="bar"><h3>Fintechs</h3><p>Launch a lending or onboarding product under your brand, on infrastructure that is already proven in production.</p></div>
+      <div class="bar"><h3>Technology firms and system integrators</h3><p>Add a banking platform to your portfolio and deliver it to your clients with your own services around it.</p></div>
+      <div class="bar"><h3>Lender networks and federations</h3><p>Give member institutions a shared, modern platform under the network's own name.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="roles">
+  <div class="wrap">
+    <p class="kicker">Who does what</p>
+    <h2 class="h2">Clear roles from day one.</h2>
+    <div class="resp">
+      <div><h3>You</h3><ul><li>Your brand and customer relationships</li><li>Sales and pricing to your customers</li><li>First-line customer contact</li><li>Your product roadmap and market</li></ul></div>
+      <div><h3>SOMAYAJI</h3><ul><li>The platform, hosting options and security</li><li>Configuration and implementation</li><li>Releases, upgrades and technical support</li><li>Certified practices: ISO 27001, ISO 9001 and CMMI Level 3</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grad" id="how">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2 class="h2">Four steps to your launch.</h2>
+    <ol class="seq n4">
+      <li><h3>Scope</h3><p>A workshop to agree your market, products, modules, hosting and commercial model.</p></li>
+      <li><h3>Brand and configure</h3><p>We apply your brand and configure products, workflows and rules.</p></li>
+      <li><h3>Test</h3><p>Your team tests every journey with real scenarios before anything goes live.</p></li>
+      <li><h3>Launch</h3><p>You go live with training, documentation and our support behind you.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="s-white" id="faq">
+  <div class="wrap lfaq">
+    <div><p class="kicker">Questions</p><h2 class="h2">Questions partners ask.</h2></div>
+    <div>
+      {faqs.map((f) => <details><summary>{f.q}<span aria-hidden="true" class="pm">+</span></summary><p>{f.a}</p></details>)}
+    </div>
+  </div>
+</section>
+
+<Cta title="Launch under your" em="own name." text="Tell us what you want to offer and to whom. We'll scope it with you."
+  buttons={[{ label: 'Discuss a white-label partnership', href: '/contact/#white-label' }, { label: 'Become a partner', href: '/contact/become-a-partner/' }]} />
+</div>
+</Base>

@@ -1,0 +1,113 @@
+---
+// About > Who we are. Vision, mission, values, figures and recognition come from src/data/site.json.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+import site from '../../data/site.json';
+import companies from '../../data/companies.json';
+const a = site.about;
+const title = 'About SOMAYAJI Group | Banking & Financial Services Group';
+const description = 'SOMAYAJI Group is a banking and financial services group. Four specialist companies deliver technology platforms, consulting, branding and services for financial institutions.';
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero eyebrow="Who we are" title="Built for" line2="long-term impact."
+  sub="Shaping future-ready financial institutions through technology, strategy and innovation."
+  buttons={[{ label: 'Talk to us', href: '/contact/' }, { label: 'Meet our leadership', href: '/about/leadership/' }]} />
+
+<section class="s-grad x-c35888">
+  <div class="wrap">
+    <div class="nums">
+      {site.stats.map((s) => <div><strong>{s.value}</strong><span>{s.label}</span></div>)}
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="story">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Who we are</p>
+        <h2 class="h2">A group built around financial institutions.</h2>
+      </div>
+      <div>
+        <p class="body">SOMAYAJI Group was founded in Bengaluru in 2013. Through four specialist companies, we deliver technology platforms, consulting, branding and services across the financial ecosystem, and we give back through the SOMAYAJI Foundation.</p>
+        <p class="body">Our leaders bring more than 30 years of experience in banking and financial services, and our companies have delivered 500+ projects for 100+ clients. Today the group brings that experience together, so an institution can find the platform, the advice and the brand support it needs in one place.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-dark" id="belief">
+  <div class="wrap">
+    <p class="statement-l">Institutions are not built for short-term gains, but for <span class="x-11d296">long-term impact.</span></p>
+    <p class="lede">We don't build products alone. We build systems, frameworks and enduring enterprise architecture.</p>
+  </div>
+</section>
+
+<section class="s-grey" id="purpose">
+  <div class="wrap">
+    <p class="kicker">Vision and mission</p>
+    <h2 class="h2">Why we exist, and how we work toward it.</h2>
+    <div class="vm">
+      <div class="panelw"><p class="lbl">Our vision</p><p class="big">{a.vision}</p></div>
+      <div class="panelw o"><p class="lbl x-4eb23a">Our mission</p><p class="big">{a.mission}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="values">
+  <div class="wrap">
+    <p class="kicker">Core values</p>
+    <h2 class="h2">What we hold ourselves to.</h2>
+    <div class="lc x-be8386">
+      {a.values.map((x) => <div class="bar"><h3>{x.title}</h3><p>{x.text}</p></div>)}
+    </div>
+  </div>
+</section>
+
+<section class="s-grad" id="recognition">
+  <div class="wrap">
+    <p class="kicker">Recognition</p>
+    <h2 class="h2">Recognised for what we build.</h2>
+    <div class="lc x-3a388e">
+      {a.recognition.map((r) => <div><h3>{r.title}</h3><p>{r.text}</p></div>)}
+    </div>
+    <p class="x-47c857"><a class="btn btn-white" href="/media/news-events/">See news &amp; events</a></p>
+  </div>
+</section>
+
+<section class="s-grey" id="companies">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Our companies</p>
+        <h2 class="h2">Four companies. One purpose.</h2>
+        <p class="lede">Each company focuses on one area of what financial institutions need, and shares the same values.</p>
+        <p class="x-47c857"><a class="btn btn-black" href="/about/companies/">Meet our companies</a></p>
+      </div>
+      <div class="lc x-c7a9f9">
+        {companies.map((c) => <div class="bar"><p class="sm x-64ec0c">{c.role}</p><h3>{c.name}</h3><p>{c.summary}</p></div>)}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="foundation">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Giving back</p>
+        <h2 class="h2">The SOMAYAJI Foundation.</h2>
+      </div>
+      <div>
+        <p class="body">The SOMAYAJI Foundation is the group's philanthropic arm. Its focus is health and education for underprivileged children and young people, because good health and a good education help every child grow into a confident, responsible citizen.</p>
+        <p class="body">The founders' families have a long tradition of giving. The Foundation carries that tradition forward in a structured way, through health initiatives, educational outreach, empowerment workshops and scholarships.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<Cta />
+</div>
+</Base>

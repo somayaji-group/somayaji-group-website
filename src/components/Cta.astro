@@ -1,0 +1,26 @@
+---
+// Closing call to action at the bottom of a page.
+// The word(s) in "em" are shown in orange at the end of the heading.
+interface Btn { label: string; href: string; }
+interface Props { title?: string; em?: string; text?: string; buttons?: Btn[]; dark?: boolean; }
+const {
+  title = "Let's build the institution of the",
+  em = 'future.',
+  text = 'Tell us where your institution is headed. Our leadership team responds personally.',
+  buttons = [{ label: 'Talk to us', href: '/contact/' }],
+  dark = false,
+} = Astro.props;
+---
+<section class={dark ? 'lcta dk' : 'lcta'}>
+  <div class="wrap">
+    <div class="panel2">
+      <div>
+        <h2>{title} <em>{em}</em></h2>
+        <p>{text}</p>
+      </div>
+      <div class="b">
+        {buttons.map((b, i) => <a class={i === 0 ? 'btn btn-orange' : 'btn btn-white'} href={b.href} rel={b.href.startsWith('http') ? 'noopener' : undefined}>{b.label}</a>)}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,125 @@
+---
+// Contact > Become a partner (OrangeFINNEX network).
+// Do not change the form's action or the name, email, phone and consent field names.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import FormHidden from '../../components/FormHidden.astro';
+const title = 'Become a Partner | SOMAYAJI Group';
+const description = 'Banks, NBFCs, fintech lenders, DSAs and merchants: join the OrangeFINNEX credit marketplace network.';
+const orgTypes = ['Bank', 'NBFC', 'Fintech lender', 'DSA or partner', 'Merchant', 'Other'];
+const faqs = [
+  { q: 'Who can become a partner?', a: 'Regulated lenders such as banks, co-operative banks and NBFCs; DSAs and loan agents; merchants and dealers; and technology firms that want to integrate with or resell our platforms.' },
+  { q: 'Does OrangeFINNEX lend money?', a: 'No. OrangeFINNEX is a technology platform only. Lending decisions, underwriting, capital and collections stay with the participating regulated institutions.' },
+  { q: 'Is there a fee to apply?', a: 'No. Applying is free. Commercial terms depend on your partnership model and are agreed with you before onboarding.' },
+  { q: 'How long does onboarding take?', a: 'It depends on the partnership model and the checks needed. Our partnerships team gives you a clear plan after the first conversation.' },
+  { q: 'Can we partner in more than one way?', a: 'Yes. For example, a technology firm can integrate with OrangeSUITE and also offer it under its own brand through our white-label programme.' },
+];
+const schema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base fullTitle={title} description={description}>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<div class="lt">
+<PageHero crumb="Contact" crumbHref="/contact/" eyebrow="Become a partner" title="Join the" line2="OrangeFINNEX network."
+  sub="A multi-lender marketplace that brings lenders, DSAs, merchants and borrowers together, so credit reaches people the moment they need it." />
+
+<section class="s-white" id="why">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">Why partner with us</p><h2 class="h2">Grow with a group that knows lending.</h2></div>
+      <div>
+        <p class="body">SOMAYAJI has built banking and lending technology since 2013, for 100+ clients across India. Our partner network brings that experience to everyone who helps credit reach people: lenders, agents, merchants and technology firms.</p>
+        <p class="body">Partners get a proven platform, clear commercial terms and a team that answers the phone. We grow when our partners grow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="gain">
+  <div class="wrap">
+    <p class="kicker">What partners gain</p>
+    <h2 class="h2">Growth for every side of the network.</h2>
+    <div class="lc c2-4">
+      <div class="bar"><h3>Banks, NBFCs and fintech lenders</h3><p>New borrowers and wider distribution without new branches. Applications arrive complete, with consent, in a standard format.</p></div>
+      <div class="bar"><h3>DSAs and loan agents</h3><p>One application reaches several lenders. Track every case in one place and get faster answers for your customers.</p></div>
+      <div class="bar"><h3>Merchants and dealers</h3><p>Offer finance at the point of sale, so customers can buy today and pay over time.</p></div>
+      <div class="bar"><h3>Technology firms</h3><p>Integrate with OrangeSUITE through APIs, or offer it under your own brand through our <a href="/contact/white-label/">white-label programme</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="models">
+  <div class="wrap">
+    <p class="kicker">Ways to partner</p>
+    <h2 class="h2">Choose the model that suits you.</h2>
+    <div class="lc c3">
+      <div class="bar"><h3>Marketplace partner</h3><p>Join the OrangeFINNEX network as a lender, DSA or merchant and start receiving or sourcing applications.</p></div>
+      <div class="bar"><h3>Technology partner</h3><p>Connect your product to OrangeSUITE, or bring our platforms to your clients as part of your solution.</p></div>
+      <div class="bar"><h3>White-label partner</h3><p>Offer our lending and operations platforms under your own brand. <a href="/contact/white-label/">Learn more</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grad" id="apply">
+  <div class="wrap">
+    <div class="formwrap">
+      <div>
+        <p class="kicker">Apply</p>
+        <h2 class="h2">Three steps to partnership.</h2>
+        <ol class="chal x-47c857">
+          <li><span><b>Apply.</b> Fill in the short form.</span></li>
+          <li><span><b>Talk.</b> We assess fit and agree the partnership model with you.</span></li>
+          <li><span><b>Onboard.</b> We set you up and go live.</span></li>
+        </ol>
+        <p class="note">OrangeFINNEX is a technology platform only, operated by SOMAYAJI TechSERV. Lending decisions, underwriting, capital and collections stay with the participating institutions.</p>
+      </div>
+      <form action="/api/contact" class="fc x-eeb223" data-form="partner" data-subject="Partnership" method="post" novalidate="">
+        <h2>Partner application</h2>
+        <FormHidden />
+        <div class="x-be2540"><span class="x-2e5190">Organisation type</span>
+          <div class="pills">
+            {orgTypes.map((t, i) => <label><input data-label="Organisation type" data-text={t} name="organisation_type" required={i === 0} type="radio" value={t} /><span>{t}</span></label>)}
+          </div>
+        </div>
+        <div class="row2">
+          <label>Organisation name<input data-label="Organisation name" name="organisation_name" required="" type="text" /></label>
+          <label>City<input data-label="City" name="city" required="" type="text" /></label>
+        </div>
+        <label>Your name<input autocomplete="name" name="name" required="" type="text" /></label>
+        <div class="row2">
+          <label>Work email<input autocomplete="email" name="email" required="" type="email" /></label>
+          <label>Phone<input autocomplete="tel" name="phone" required="" type="tel" /></label>
+        </div>
+        <label>Monthly volume <span class="opt">(optional)</span><input data-label="Monthly volume" name="monthly_volume" type="text" /></label>
+        <label>Message <span class="opt">(optional)</span><textarea data-label="Message" name="message"></textarea></label>
+        <label class="chk"><input name="consent" required="" type="checkbox" value="1" /><span>I agree that SOMAYAJI Group may contact me about this application, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label>
+        <button class="btn btn-orange" type="submit">Apply to partner</button>
+        <p class="msg f-ok" hidden="" role="status">Thank you. Your application is with our partnerships team, and we'll be in touch.</p>
+        <p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="s-grey" id="next">
+  <div class="wrap">
+    <p class="kicker">What happens next</p>
+    <h2 class="h2">From application to go-live.</h2>
+    <ol class="seq n4">
+      <li><h3>Acknowledgement</h3><p>We confirm your application, usually the same working day.</p></li>
+      <li><h3>First conversation</h3><p>Our partnerships team learns about your business and goals.</p></li>
+      <li><h3>Proposal</h3><p>We agree the partnership model, commercial terms and the checks needed.</p></li>
+      <li><h3>Onboarding</h3><p>Access, documentation, training and your first live cases.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="s-white" id="faq">
+  <div class="wrap lfaq">
+    <div><p class="kicker">Questions</p><h2 class="h2">Questions people ask.</h2></div>
+    <div>
+      {faqs.map((f) => <details><summary>{f.q}<span aria-hidden="true" class="pm">+</span></summary><p>{f.a}</p></details>)}
+    </div>
+  </div>
+</section>
+</div>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

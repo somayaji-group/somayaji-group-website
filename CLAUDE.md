@@ -43,22 +43,28 @@ company staff, usually **not developers**. They write requests in plain English
 
 | What | File |
 |---|---|
-| Company name, tagline, phone, email, address, hours, CIN, menu, home page text, About page text | `src/data/site.json` |
-| Group companies (Our Companies page and home page) | `src/data/companies.json` |
-| Leadership team | `src/data/leadership.json` |
+| Company name, tagline, phone, email, address, hours, CIN, certifications, figures (30+ years, 100+ institutions...), menu, home page hero, About page vision, mission, values and recognition | `src/data/site.json` |
+| Group companies (Our companies page, home page, About page, footer) | `src/data/companies.json` |
+| Leadership team (name, role, short bio, focus areas, photo, LinkedIn) | `src/data/leadership.json` |
 | Job openings and careers email | `src/data/jobs.json` |
+| Home page sections other than the hero | `src/pages/index.astro` |
+| About pages | `src/pages/about/` (`index.astro` is Who we are) |
+| Solutions pages (OrangeSUITE, OrangeONE, OrangeCREDOS) | `src/pages/solutions/` |
+| Services pages (Digital lending, Digital marketplace, Branding, Consulting) | `src/pages/services/` |
+| Blog list, news items, case studies, e-Brochure | `src/pages/media/` (blog articles and news items are lists at the top of `blogs.astro` and `news-events.astro`) |
+| Contact, Become a partner, White-label | `src/pages/contact/` |
 | Privacy Policy text | `src/pages/privacy.astro` |
 | Terms of Use text | `src/pages/terms.astro` |
-| Colours | the first lines of `public/styles.css` (`--brand`, `--accent`) |
-| Logo | put the file in `public/images/`, then set `logo` in `src/components/Header.astro` |
+| Colours | the first lines of `public/styles.css` (`--brand`, `--accent`). The design matches the SOMAYAJI FinTECH website: keep the two sites in step. |
+| Logo | `public/images/logo.png` (used in the header and footer) |
 | Photos (for example leadership) | put them in `public/images/`, then set `"photo": "/images/name.jpg"` |
 
 Anything still marked `[PLACEHOLDER]` is waiting for real content. When someone gives the real text, replace it.
 
 ## Adding a new page
 
-Create `src/pages/<name>.astro` using `src/pages/about.astro` as the pattern (wrap it in `<Base title="...">`),
-and add it to `nav` in `src/data/site.json` if it should appear in the menu. The sitemap updates automatically.
+Create `src/pages/<name>.astro` using `src/pages/about/index.astro` as the pattern (wrap it in `<Base fullTitle="...">`),
+and add it to the right menu group's `links` in `nav` in `src/data/site.json` if it should appear in the menu. The sitemap updates automatically.
 
 ## Never do these
 
@@ -68,7 +74,9 @@ and add it to `nav` in `src/data/site.json` if it should appear in the menu. The
 - **No third-party scripts, trackers, analytics, chat widgets, fonts or iframes** (Google Analytics,
   Facebook pixel, Google Fonts, YouTube embeds and so on) unless the person confirms that management has
   approved it. Explain that it also needs a security-policy change on the server.
-- Do not change the contact form's field names or its `action="/api/contact"`. The form API on the server depends on them.
+- Do not change the forms' `action="/api/contact"`, the hidden fields in `src/components/FormHidden.astro`, or the
+  `name`, `email`, `phone`, `message` and `consent` field names. The form API on the server depends on them.
+- Keep the OrangeFINNEX disclaimer ("technology platform only...") wherever OrangeFINNEX is described as a marketplace.
 - Do not add personal data about customers, or any passwords, API keys or secrets, to this repository.
 - Do not edit `astro.config.mjs` or `package.json` unless the request is technical and the person confirms it.
 - Keep the one-accent design: one main colour (`--brand`) and one accent (`--accent`). Don't add new colours for single items.

@@ -1,39 +1,37 @@
 ---
+// Site footer. Contact details, certifications and group companies come from src/data/*.json.
+// Keep the Privacy policy and Terms of use links.
 import site from '../data/site.json';
+import companies from '../data/companies.json';
 const year = new Date().getFullYear();
+const c = site.contact;
+const ownerName = site.legalName.includes('PLACEHOLDER') ? site.name : site.legalName.replace(/\.$/, '');
+const showCin = !site.cin.includes('PLACEHOLDER');
 ---
-<footer class="site-footer">
+<footer class="foot foot-group">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="foot-top">
       <div>
-        <h4>{site.name}</h4>
-        <p>{site.description}</p>
+        <span class="foot-logo"><img src="/images/logo.png" alt={site.name} width="230" height="46" /></span>
+        <p class="foot-brief">{site.footerBrief}</p>
+        <div class="foot-certs">{site.certifications.map((x) => <span>{x.name}</span>)}</div>
       </div>
-      <div>
-        <h4>Explore</h4>
-        <ul class="footer-links">
-          {site.nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul class="footer-links">
-          <li><a href="/privacy/">Privacy Policy</a></li>
-          <li><a href="/terms/">Terms of Use</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul class="footer-links">
-          <li><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></li>
-          <li><a href={`tel:${site.contact.phone.replace(/[^+\d]/g, '')}`}>{site.contact.phone}</a></li>
-          {site.contact.addressLines.map((l) => <li>{l}</li>)}
-        </ul>
-      </div>
+      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/leadership/">Leadership</a></li><li><a href="/about/companies/">Our companies</a></li><li><a href="/about/career/">Career</a></li></ul></div>
+      <div><h4>Solutions</h4><ul><li><a href="/solutions/">OrangeSUITE</a></li><li><a href="/solutions/orangeone/">OrangeONE</a></li><li><a href="/solutions/orangecredos/">OrangeCREDOS</a></li><li><a href="https://www.somayaji-techserv.com/" rel="noopener">OrangeFINNEX ↗</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="/services/digital-lending/">Digital lending</a></li><li><a href="/services/digital-marketplace/">Digital marketplace</a></li><li><a href="/services/branding/">Branding</a></li><li><a href="/services/consulting/">Consulting</a></li></ul></div>
+      <div><h4>Companies</h4><ul>
+        {companies.map((g) => <li>{g.url ? <a href={g.url} rel="noopener">{g.name} ↗</a> : <span class="muted">{g.name}</span>}</li>)}
+      </ul></div>
+      <div><h4>Contact</h4><ul><li><a href="/contact/">Contact us</a></li><li><a href="/contact/become-a-partner/">Become a partner</a></li><li><a href="/contact/white-label/">White-label</a></li><li><a href="/media/news-events/">News &amp; events</a></li></ul></div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; {year} {site.legalName}. All rights reserved.</span>
-      <span>CIN: {site.cin}</span>
+    <div class="foot-mid">
+      <div><h4>Visit us</h4><p>{c.addressLines.map((l, i) => <>{l}{i < c.addressLines.length - 1 && <>,<br /></>}</>)}</p></div>
+      <div><h4>Write or call</h4><p><a href={`mailto:${c.email}`}>{c.email}</a><br /><a href={`tel:${c.phoneLink}`}>{c.phone}</a></p></div>
+      <div><h4>Working hours</h4><p>{c.hours}</p></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© {year} {ownerName}. All rights reserved.{showCin && <> CIN: {site.cin}</>}</span>
+      <nav class="foot-legal" aria-label="Legal"><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/sitemap/">Sitemap</a></nav>
     </div>
   </div>
 </footer>

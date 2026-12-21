@@ -1,0 +1,48 @@
+---
+// Layout for one blog article. The title, date, topic and summary come from src/data/blogs.json
+// (matched by "slug"); the article text is written in the page file in src/pages/media/blogs/.
+import Base from '../layouts/Base.astro';
+import Cta from './Cta.astro';
+import posts from '../data/blogs.json';
+interface Props { slug: string; }
+const post = posts.find((p) => p.slug === Astro.props.slug)!;
+const more = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
+const schema = {
+  '@context': 'https://schema.org', '@type': 'BlogPosting',
+  headline: post.title, description: post.summary,
+  author: { '@type': 'Organization', name: 'SOMAYAJI Group' },
+  publisher: { '@type': 'Organization', name: 'SOMAYAJI Group', logo: { '@type': 'ImageObject', url: 'https://somayaji-group.com/favicon-192.png' } },
+  mainEntityOfPage: `https://somayaji-group.com/media/blogs/${post.slug}/`,
+};
+---
+<Base fullTitle={`${post.title} | SOMAYAJI Group`} description={post.summary}>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<div class="lt">
+<section class="lhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="/media/blogs/">Blogs</a> / {post.topic}</p>
+    <p class="hero-eyebrow on-dark">{post.topic} · {post.minutes} min read</p>
+    <h1 class="x-h1-post">{post.title}</h1>
+    <p class="sub">{post.summary}</p>
+  </div>
+</section>
+<section class="s-white">
+  <div class="wrap">
+    <article class="article">
+      <p class="meta">By SOMAYAJI Group · {post.date}</p>
+      <slot />
+      <a class="back link" href="/media/blogs/">← All articles</a>
+    </article>
+  </div>
+</section>
+<section class="s-grey">
+  <div class="wrap">
+    <p class="kicker">Keep reading</p>
+    <div class="post-list">
+      {more.map((p) => <a class="post" href={`/media/blogs/${p.slug}/`}><span class="meta">{p.topic}</span><h3>{p.title}</h3><p>{p.summary}</p><span class="go">Read article →</span></a>)}
+    </div>
+  </div>
+</section>
+<Cta title="Have a question about" em="your institution?" text="Our teams are happy to talk it through. No sales pitch, just a straight answer." />
+</div>
+</Base>

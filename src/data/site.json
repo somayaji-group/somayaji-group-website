@@ -1,57 +1,259 @@
 {
   "siteKey": "group",
-  "name": "Somayaji Group",
-  "legalName": "Somayaji Group [PLACEHOLDER: legal entity name, e.g. Somayaji Group Pvt. Ltd.]",
-  "tagline": "Building trusted businesses for a growing India",
-  "description": "Somayaji Group is a diversified business group focused on technology, financial services and enterprise solutions.",
-  "founded": "20XX",
+  "name": "SOMAYAJI Group",
+  "legalName": "[PLACEHOLDER: legal entity name, e.g. SOMAYAJI Group Pvt. Ltd.]",
+  "tagline": "Built for long-term impact",
+  "description": "SOMAYAJI Group is a banking and financial services group. Four specialist companies deliver technology platforms, services, branding and consulting for financial institutions.",
+  "footerBrief": "SOMAYAJI Group is a banking and financial services group. Through four specialist companies, we help financial institutions transform with confidence.",
   "cin": "[PLACEHOLDER: CIN]",
   "contact": {
-    "email": "info@somayaji-group.com",
-    "phone": "+91 XXXXX XXXXX",
+    "email": "cbt@somayaji-group.com",
+    "phone": "+91 73497 45581–85",
+    "phoneLink": "+917349745581",
     "addressLines": [
-      "[PLACEHOLDER] Office address line 1",
-      "Address line 2",
-      "City, State – PIN"
+      "#401, Eden Park, 20, Vittal Mallya Road",
+      "Bengaluru 560 001, India"
     ],
     "hours": "Monday – Saturday, 9:30 AM – 6:30 PM IST"
   },
   "social": {
     "linkedin": "",
-    "twitter": ""
+    "youtube": ""
   },
+  "certifications": [
+    {
+      "name": "ISO 27001:2022",
+      "text": "Information security"
+    },
+    {
+      "name": "ISO 9001:2015",
+      "text": "Quality management"
+    },
+    {
+      "name": "CMMI Level 3",
+      "text": "Process maturity"
+    }
+  ],
+  "stats": [
+    {
+      "value": "30+ years",
+      "label": "of banking and financial services leadership"
+    },
+    {
+      "value": "100+",
+      "label": "financial institutions served"
+    },
+    {
+      "value": "500+",
+      "label": "institutional deployments"
+    },
+    {
+      "value": "15+",
+      "label": "enterprise platforms built"
+    }
+  ],
   "nav": [
-    { "label": "Home", "href": "/" },
-    { "label": "About", "href": "/about/" },
-    { "label": "Our Companies", "href": "/companies/" },
-    { "label": "Leadership", "href": "/leadership/" },
-    { "label": "Careers", "href": "/careers/" },
-    { "label": "Contact", "href": "/contact/" }
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "title": "Built for long-term impact.",
+      "text": "A banking and financial services group of four specialist companies.",
+      "links": [
+        {
+          "label": "Who we are",
+          "desc": "Our story, vision and values",
+          "href": "/about/"
+        },
+        {
+          "label": "Leadership",
+          "desc": "Led by domain experts",
+          "href": "/about/leadership/"
+        },
+        {
+          "label": "Our companies",
+          "desc": "Four companies, one purpose",
+          "href": "/about/companies/"
+        },
+        {
+          "label": "Career",
+          "desc": "Build what institutions run on",
+          "href": "/about/career/"
+        }
+      ]
+    },
+    {
+      "label": "Solutions",
+      "title": "Three solutions. One foundation.",
+      "text": "OrangeSUITE runs your institution, digitises your lending and connects you to the credit market.",
+      "button": {
+        "label": "Request a demo",
+        "href": "/contact/"
+      },
+      "links": [
+        {
+          "label": "Overview",
+          "desc": "How OrangeSUITE fits together",
+          "href": "/solutions/"
+        },
+        {
+          "label": "OrangeONE",
+          "brand": true,
+          "desc": "Runs the institution",
+          "href": "/solutions/orangeone/"
+        },
+        {
+          "label": "OrangeCREDOS",
+          "brand": true,
+          "desc": "Powers lending, end to end",
+          "href": "/solutions/orangecredos/"
+        },
+        {
+          "label": "OrangeFINNEX",
+          "brand": true,
+          "external": true,
+          "desc": "Connects the credit marketplace",
+          "href": "https://www.somayaji-techserv.com/"
+        }
+      ]
+    },
+    {
+      "label": "Services",
+      "title": "Specialist teams across the group.",
+      "text": "We help you lend, grow, communicate and comply.",
+      "links": [
+        {
+          "label": "Digital lending",
+          "desc": "Launch and scale digital loans",
+          "href": "/services/digital-lending/"
+        },
+        {
+          "label": "Digital marketplace",
+          "desc": "Credit through partners and merchants",
+          "href": "/services/digital-marketplace/"
+        },
+        {
+          "label": "Branding",
+          "desc": "An institutional brand that earns trust",
+          "href": "/services/branding/"
+        },
+        {
+          "label": "Consulting",
+          "desc": "Regulation and transformation advice",
+          "href": "/services/consulting/"
+        }
+      ]
+    },
+    {
+      "label": "Media",
+      "title": "Ideas, news and evidence.",
+      "text": "Results, insights and news from across the group.",
+      "links": [
+        {
+          "label": "Case studies",
+          "desc": "Results from institutions like yours",
+          "href": "/media/case-studies/"
+        },
+        {
+          "label": "Blogs",
+          "desc": "Insights for financial institutions",
+          "href": "/media/blogs/"
+        },
+        {
+          "label": "e-Brochure",
+          "desc": "OrangeSUITE in four pages",
+          "href": "/media/e-brochure/"
+        },
+        {
+          "label": "News & events",
+          "desc": "Awards, features and Nivedika",
+          "href": "/media/news-events/"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "title": "Let's build the institution of the future.",
+      "text": "Our leadership team responds personally.",
+      "links": [
+        {
+          "label": "Contact us",
+          "desc": "Enquiries and demos",
+          "href": "/contact/"
+        },
+        {
+          "label": "Become a partner",
+          "desc": "Join the OrangeFINNEX network",
+          "href": "/contact/become-a-partner/"
+        },
+        {
+          "label": "White-label",
+          "desc": "Our platform, your brand",
+          "href": "/contact/white-label/"
+        }
+      ]
+    }
   ],
   "home": {
-    "heroTitle": "Building trusted businesses for a growing India",
-    "heroText": "Somayaji Group brings together companies in technology and financial services, united by a commitment to integrity, security and long-term value for our customers.",
-    "stats": [
-      { "value": "XX+", "label": "Years of experience" },
-      { "value": "XX+", "label": "Clients served" },
-      { "value": "XX", "label": "Group companies" },
-      { "value": "XX+", "label": "Team members" }
-    ],
-    "values": [
-      { "title": "Integrity", "text": "We do business transparently and keep our commitments to customers, partners and regulators." },
-      { "title": "Security first", "text": "Every product we build follows recognised security and data-protection standards." },
-      { "title": "Customer focus", "text": "We build long-term relationships by solving real problems for the people we serve." }
+    "heroEyebrow": "SOMAYAJI Group · Bengaluru · Since 2013",
+    "heroTitle": "Technology, brands and advice",
+    "heroTitleLine2": "built for long-term impact.",
+    "heroText": "SOMAYAJI Group is a family of specialist companies. We build banking technology, craft brands, advise leaders and give back through the SOMAYAJI Foundation. One group, one standard of care.",
+    "trust": [
+      {
+        "value": "2013",
+        "label": "founded in Bengaluru"
+      },
+      {
+        "value": "100+",
+        "label": "clients across India"
+      },
+      {
+        "value": "500+",
+        "label": "projects delivered"
+      },
+      {
+        "value": "15+",
+        "label": "awards and honours"
+      }
     ]
   },
   "about": {
-    "tagline": "Test change – please ignore",
-    "intro": "[PLACEHOLDER] Somayaji Group was founded with a simple belief: that well-run, technology-led businesses can create lasting value for India. Replace this paragraph with the group's real story.",
-    "mission": "[PLACEHOLDER] To build and grow trusted businesses that deliver secure, reliable and affordable solutions.",
-    "vision": "[PLACEHOLDER] To be a respected Indian business group known for integrity, innovation and customer trust.",
-    "milestones": [
-      { "year": "20XX", "text": "[PLACEHOLDER] Group founded." },
-      { "year": "20XX", "text": "[PLACEHOLDER] Somayaji Fintech established." },
-      { "year": "20XX", "text": "[PLACEHOLDER] Major milestone." }
+    "vision": "To be a globally respected financial services group, uniting technology, advisory and creative excellence in one ecosystem.",
+    "mission": "To build enterprise-grade platforms that help financial institutions transform with confidence, delivered with discipline, sound governance and partnerships built on trust.",
+    "values": [
+      {
+        "title": "Institutional discipline",
+        "text": "We follow process, governance and controls, because institutions depend on it."
+      },
+      {
+        "title": "Innovation with purpose",
+        "text": "We build technology that solves real problems for real institutions."
+      },
+      {
+        "title": "Accountability",
+        "text": "We own outcomes, not just deliverables."
+      },
+      {
+        "title": "Long-term thinking",
+        "text": "We design for decades, not quarters."
+      }
+    ],
+    "recognition": [
+      {
+        "title": "\"Innovative Entrepreneurship in IT\" award",
+        "text": "Presented to our Managing Director by the Hon. Chief Minister, Shri Devendra Fadnavis."
+      },
+      {
+        "title": "\"Safar Kamiyabi Ka\"",
+        "text": "Featured in the 30-episode series by News World India and CSR Journal."
+      },
+      {
+        "title": "IEA Awards, Thailand",
+        "text": "SOMAYAJI Creatives served as the gifting partner."
+      }
     ]
   }
 }
