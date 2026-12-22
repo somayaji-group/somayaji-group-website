@@ -1,0 +1,64 @@
+---
+// Layout for one company page. All text comes from that company's entry in src/data/companies.json
+// (matched by "slug"). Extra sections can be added inside <CompanyPage> in the page file.
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import Cta from './Cta.astro';
+import companies from '../data/companies.json';
+interface Props { slug: string; contactHash?: string; }
+const c = companies.find((x) => x.slug === Astro.props.slug) as any;
+const bySlug = Object.fromEntries(companies.map((x) => [x.slug, x]));
+const idx = companies.indexOf(c);
+const short = (n: string) => n.replace('SOMAYAJI ', '');
+const btns = [{ label: `Talk to ${short(c.name)}`, href: `/contact/${Astro.props.contactHash ?? ''}` }];
+if (c.url) btns.push({ label: `Visit the ${short(c.name)} website ↗`, href: c.url });
+const cols = (n: number) => (n % 3 === 0 ? 3 : Math.min(n, 4));
+---
+<Base fullTitle={`${c.name}: ${c.role} | SOMAYAJI Group`} description={c.summary}>
+<div class="lt">
+<PageHero crumb="Our companies" crumbHref="/about/companies/" eyebrow={c.role} title={c.name} line2={c.tagline} sub={c.summary} buttons={btns}>
+  <div class="cp-hero-art">
+    <div class="cp-step"><span>Link {String(idx + 1).padStart(2, '0')} of the SOMAYAJI loop</span><strong>{c.step}</strong><p>{c.legalName}</p></div>
+  </div>
+</PageHero>
+
+<section class="s-white" id="about">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">About {short(c.name)}</p><h2 class="h2">{c.tagline}</h2></div>
+      <div>{c.intro.map((p: string) => <p class="body">{p}</p>)}</div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="offer">
+  <div class="wrap">
+    <p class="kicker">What we do</p>
+    <h2 class="h2">What {short(c.name)} offers.</h2>
+    <div class={`lc c${cols(c.offerings.length)}`}>
+      {c.offerings.map((o: any) => <div class="bar"><h3>{o.title}</h3><p>{o.text}</p></div>)}
+    </div>
+    {c.disclaimer && <p class="note disclaimer x-mt24">{c.disclaimer}</p>}
+  </div>
+</section>
+
+<slot />
+
+<section class="s-grad" id="linked">
+  <div class="wrap">
+    <p class="kicker">Part of one group</p>
+    <h2 class="h2">How {short(c.name)} links to the rest of the group.</h2>
+    <ol class="cp-chain" aria-label="The SOMAYAJI loop">
+      {companies.map((x) => <li class={x.slug === c.slug ? 'on' : undefined}>{x.slug === c.slug ? <span>{x.step}: {short(x.name)}</span> : <a href={x.page}>{x.step}: {short(x.name)}</a>}</li>)}
+      <li><a href="/about/foundation/">Give back: Foundation</a></li>
+    </ol>
+    <div class="cp-links">
+      {c.links.map((l: any) => <a href={bySlug[l.to].page}><span class="k">{bySlug[l.to].step}</span><strong>{bySlug[l.to].name}</strong><p>{l.text}</p></a>)}
+      <a href="/about/foundation/"><span class="k">Give back</span><strong>SOMAYAJI Foundation</strong><p>Part of what we earn returns to society through health and education.</p></a>
+    </div>
+  </div>
+</section>
+
+<Cta title={`Start with ${short(c.name)}.`} em="The group follows." text="Tell us what you need. We'll bring in the right people from across the group." buttons={btns} />
+</div>
+</Base>

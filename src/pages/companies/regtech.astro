@@ -1,0 +1,56 @@
+---
+// Company page. The main text is in src/data/companies.json (the entry with "slug": "regtech").
+// The extra sections below are only on the RegTECH page.
+import CompanyPage from '../../components/CompanyPage.astro';
+---
+<CompanyPage slug="regtech" contactHash="#consulting">
+<section class="s-white" id="areas">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">Two practices</p><h2 class="h2">Consulting and regulatory advisory.</h2></div>
+      <div>
+        <p class="body"><b>Consulting</b> helps leadership decide where the institution should go and how to get there: strategy, technology roadmaps, operating model, vendor selection and programme governance.</p>
+        <p class="body"><b>Regulatory advisory</b> helps the institution stay on the right side of the rules as it changes: readiness for new directions, gap assessments, policies, controls and preparation for inspections and audits.</p>
+        <p class="body">The two practices work together, so every growth plan is also a compliant one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="who">
+  <div class="wrap">
+    <p class="kicker">Who we advise</p>
+    <h2 class="h2">Built for the people accountable.</h2>
+    <div class="lc c3">
+      <div class="bar"><h3>Boards and directors</h3><p>Independent views on risk, regulation and major technology decisions, in language a board can act on.</p></div>
+      <div class="bar"><h3>CEOs and leadership teams</h3><p>Roadmaps, business cases and governance for transformation, growth and new products.</p></div>
+      <div class="bar"><h3>Compliance, risk and IT heads</h3><p>Practical help with policies, controls, audit observations and regulatory change.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="how">
+  <div class="wrap">
+    <p class="kicker">How we work</p>
+    <h2 class="h2">Assess. Recommend. Implement. Review.</h2>
+    <ol class="seq n4">
+      <li><h3>Assess</h3><p>We study your processes, systems, policies and regulatory position, and talk to the people who run them.</p></li>
+      <li><h3>Recommend</h3><p>A clear, prioritised plan with costs, timelines and risks, ready for the board.</p></li>
+      <li><h3>Implement</h3><p>We help put the plan into practice, with the group's technology and branding teams where needed.</p></li>
+      <li><h3>Review</h3><p>We measure the results against the goals and adjust the plan.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="s-grey" id="why">
+  <div class="wrap">
+    <p class="kicker">Why RegTECH</p>
+    <h2 class="h2">Advice that does not stop at a report.</h2>
+    <div class="lc c3">
+      <div class="bar"><h3>Banking experience</h3><p>Our advisers draw on more than 30 years of leadership experience in banking and financial services.</p></div>
+      <div class="bar"><h3>Independent of products</h3><p>We recommend what is right for the institution, then help evaluate any vendor fairly, including our own.</p></div>
+      <div class="bar"><h3>A group behind the advice</h3><p>When the plan calls for platforms, a marketplace or a new brand, the rest of the group is ready to deliver.</p></div>
+    </div>
+  </div>
+</section>
+</CompanyPage>

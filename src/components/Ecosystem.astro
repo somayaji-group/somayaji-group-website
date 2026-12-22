@@ -1,0 +1,44 @@
+---
+// The home page graphic: the four companies on one connected loop, around the group,
+// with the SOMAYAJI Foundation as the ring that surrounds everything.
+// Names and links come from src/data/companies.json (in loop order). Motion is in /group.css.
+import companies from '../data/companies.json';
+const pos = [[300, 112], [488, 300], [300, 488], [112, 300]];
+const ring = 'M300,38 a262,262 0 1,1 -0.1,0';
+const orbit = 'M300,112 a188,188 0 1,1 -0.1,0';
+---
+<svg class="eco" viewBox="0 0 600 600" role="img" aria-labelledby="eco-t eco-d">
+  <title id="eco-t">How the SOMAYAJI Group companies are linked</title>
+  <desc id="eco-d">SOMAYAJI RegTECH advises, SOMAYAJI FinTECH builds, SOMAYAJI TechSERV connects and SOMAYAJI Creatives brands, in one continuous loop around the group. The SOMAYAJI Foundation surrounds all of them.</desc>
+  <defs>
+    <linearGradient id="eco-ember" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb066"/><stop offset=".45" stop-color="#fd871b"/><stop offset="1" stop-color="#b84a06"/></linearGradient>
+    <radialGradient id="eco-glow"><stop offset="0" stop-color="#fd871b" stop-opacity=".35"/><stop offset="1" stop-color="#fd871b" stop-opacity="0"/></radialGradient>
+    <path id="eco-ring" d={ring} />
+    <path id="eco-orbit" d={orbit} />
+  </defs>
+  <circle cx="300" cy="300" r="230" fill="url(#eco-glow)" class="eco-breathe" />
+  <g class="eco-ring-g">
+    <circle cx="300" cy="300" r="262" fill="none" stroke="#fd871b" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 7" />
+    <text class="eco-ring-t"><textPath href="#eco-ring" startOffset="0">SOMAYAJI FOUNDATION · GIVING BACK TO SOCIETY · HEALTH · EDUCATION · EMPOWERMENT · SOMAYAJI FOUNDATION · GIVING BACK TO SOCIETY · HEALTH · EDUCATION · EMPOWERMENT ·</textPath></text>
+  </g>
+  <circle cx="300" cy="300" r="188" fill="none" stroke="#1a1a1a" stroke-opacity=".12" stroke-width="2" />
+  <circle cx="300" cy="300" r="188" fill="none" stroke="url(#eco-ember)" stroke-width="3" stroke-dasharray="14 18" class="eco-flow" />
+  {pos.map(([x, y]) => <line x1="300" y1="300" x2={x} y2={y} stroke="#fd871b" stroke-opacity=".45" stroke-width="2" stroke-dasharray="4 8" class="eco-spoke" />)}
+  <circle r="7" fill="#fd871b"><animateMotion dur="12s" repeatCount="indefinite"><mpath href="#eco-orbit" /></animateMotion></circle>
+  <circle r="5" fill="#b84a06"><animateMotion dur="12s" begin="-6s" repeatCount="indefinite"><mpath href="#eco-orbit" /></animateMotion></circle>
+  <g class="eco-core">
+    <circle cx="300" cy="300" r="82" fill="url(#eco-ember)" />
+    <circle cx="300" cy="300" r="96" fill="none" stroke="#fd871b" stroke-opacity=".4" class="eco-pulse" />
+    <text x="300" y="290" class="eco-core-a">SOMAYAJI</text>
+    <text x="300" y="318" class="eco-core-b">GROUP</text>
+    <text x="300" y="342" class="eco-core-c">Since 2013</text>
+  </g>
+  {companies.slice(0, 4).map((c, i) => (
+    <a href={c.page} class="eco-node">
+      <circle cx={pos[i][0]} cy={pos[i][1]} r="64" fill="#fff" stroke="#e9dfd2" stroke-width="2" />
+      <text x={pos[i][0]} y={pos[i][1] - 18} class="eco-step">{String(i + 1).padStart(2, '0')} · {c.step}</text>
+      <text x={pos[i][0]} y={pos[i][1] + 4} class="eco-n1">SOMAYAJI</text>
+      <text x={pos[i][0]} y={pos[i][1] + 28} class="eco-n2">{c.name.replace('SOMAYAJI ', '')}</text>
+    </a>
+  ))}
+</svg>

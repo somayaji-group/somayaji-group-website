@@ -2,9 +2,9 @@
   "siteKey": "group",
   "name": "SOMAYAJI Group",
   "legalName": "[PLACEHOLDER: legal entity name, e.g. SOMAYAJI Group Pvt. Ltd.]",
-  "tagline": "Built for long-term impact",
+  "tagline": "One group. Every link of transformation.",
   "description": "SOMAYAJI Group is a banking and financial services group. Four specialist companies deliver technology platforms, services, branding and consulting for financial institutions.",
-  "footerBrief": "SOMAYAJI Group is a banking and financial services group. Through four specialist companies, we help financial institutions transform with confidence.",
+  "footerBrief": "SOMAYAJI Group: four specialist companies that advise, build, connect and brand, and a foundation that gives back. Founded in Bengaluru in 2013.",
   "cin": "[PLACEHOLDER: CIN]",
   "contact": {
     "email": "cbt@somayaji-group.com",
@@ -59,8 +59,8 @@
     },
     {
       "label": "About",
-      "title": "Built for long-term impact.",
-      "text": "A banking and financial services group of four specialist companies.",
+      "title": "One group. Every link of transformation.",
+      "text": "Four specialist companies and a foundation, working as one system.",
       "links": [
         {
           "label": "Who we are",
@@ -74,13 +74,49 @@
         },
         {
           "label": "Our companies",
-          "desc": "Four companies, one purpose",
+          "desc": "How our four companies connect",
           "href": "/about/companies/"
+        },
+        {
+          "label": "SOMAYAJI Foundation",
+          "desc": "Our corporate social responsibility",
+          "href": "/about/foundation/"
         },
         {
           "label": "Career",
           "desc": "Build what institutions run on",
           "href": "/about/career/"
+        }
+      ]
+    },
+    {
+      "label": "Companies",
+      "title": "Four companies. One foundation.",
+      "text": "Advise, build, connect and brand: each company is one link of the SOMAYAJI loop.",
+      "button": {
+        "label": "Compare our companies",
+        "href": "/about/companies/"
+      },
+      "links": [
+        {
+          "label": "SOMAYAJI RegTECH",
+          "desc": "Consulting and regulatory advisory",
+          "href": "/companies/regtech/"
+        },
+        {
+          "label": "SOMAYAJI FinTECH",
+          "desc": "Technology and solutions",
+          "href": "/companies/fintech/"
+        },
+        {
+          "label": "SOMAYAJI TechSERV",
+          "desc": "Services and the OrangeFINNEX marketplace",
+          "href": "/companies/techserv/"
+        },
+        {
+          "label": "SOMAYAJI Creatives",
+          "desc": "Branding and films",
+          "href": "/companies/creatives/"
         }
       ]
     },

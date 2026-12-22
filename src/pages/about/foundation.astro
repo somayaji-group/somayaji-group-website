@@ -1,0 +1,59 @@
+---
+// About > SOMAYAJI Foundation: the group's corporate social responsibility (CSR) arm.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+const title = 'SOMAYAJI Foundation: Corporate Social Responsibility | SOMAYAJI Group';
+const description = 'The SOMAYAJI Foundation is the philanthropic arm of SOMAYAJI Group, supporting health and education for underprivileged children and young people.';
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero crumb="About" crumbHref="/about/" eyebrow="SOMAYAJI Foundation" title="Responsible" line2="by choice."
+  sub="The SOMAYAJI Foundation is the philanthropic arm of the group. It turns part of what the group earns into better health and education for children who need it most."
+  buttons={[{ label: 'Partner with the Foundation', href: '/contact/' }]}>
+  <div class="cp-hero-art"><div class="cp-step"><span>Link 05 of the SOMAYAJI loop</span><strong>Give back</strong><p>Health · Education · Empowerment</p></div></div>
+</PageHero>
+
+<section class="s-white" id="why">
+  <div class="wrap">
+    <div class="split">
+      <div><p class="kicker">Why we give</p><h2 class="h2">A legacy of giving, now with structure.</h2></div>
+      <div>
+        <p class="body">Good health and a good education help every child grow into a confident, responsible citizen. The SOMAYAJI Foundation exists to make sure that children from underprivileged families get that chance, and to tell them that society values them.</p>
+        <p class="body">The founders' families have a long tradition of generous giving. The Foundation carries that tradition forward through the group, in a structured, accountable and corporate way.</p>
+        <p class="body">Under India's Companies Act, 2013, companies above a certain size are expected to spend on corporate social responsibility. For SOMAYAJI, this is more than a rule. It is the last link in the way we work: what the group builds for institutions should also benefit the communities they serve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="focus">
+  <div class="wrap">
+    <p class="kicker">Our focus</p>
+    <h2 class="h2">Four ways we help.</h2>
+    <div class="lc c2-4">
+      <div class="bar"><h3>Health initiatives</h3><p>Support for health check-ups, care and awareness for children and families with limited access to healthcare.</p></div>
+      <div class="bar"><h3>Educational outreach</h3><p>Learning materials, support and mentoring that help children stay in school and do well.</p></div>
+      <div class="bar"><h3>Empowerment workshops</h3><p>Sessions that build skills, confidence and awareness among young people.</p></div>
+      <div class="bar"><h3>Legacy scholarships</h3><p>Financial help for deserving students so they can continue their education.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="how">
+  <div class="wrap">
+    <p class="kicker">How we work</p>
+    <h2 class="h2">Accountable giving.</h2>
+    <ol class="seq n4">
+      <li><h3>Identify</h3><p>We work with schools, communities and partners to find where help matters most.</p></li>
+      <li><h3>Plan</h3><p>Each initiative has a clear goal, a budget and a responsible owner.</p></li>
+      <li><h3>Deliver</h3><p>Our people volunteer alongside partner organisations to deliver the programme.</p></li>
+      <li><h3>Report</h3><p>We track what changed and report it to the group's leadership.</p></li>
+    </ol>
+  </div>
+</section>
+
+<Cta title="Join us in" em="giving back." text="Schools, NGOs and companies that share our focus on health and education are welcome to talk to us about working together."
+  buttons={[{ label: 'Contact the Foundation', href: '/contact/' }, { label: 'Our companies', href: '/about/companies/' }]} />
+</div>
+</Base>

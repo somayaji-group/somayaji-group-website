@@ -1172,3 +1172,82 @@ a.post:hover{translate:0 -4px;box-shadow:0 22px 44px rgba(0,0,0,.08);border-colo
 .x-mt24{margin-top:24px}
 .btn-dark{background:#000;color:#fff}.btn-dark:hover{background:var(--orange);color:#fff}
 .x-h1-post{font-size:clamp(36px,4.2vw,60px)!important;max-width:24ch!important}
+
+/* ==========================================================
+   SOMAYAJI Group identity (all pages). Gives the group its own look,
+   separate from SOMAYAJI FinTECH: ivory and sand grounds, editorial
+   serif headings, letter-spaced labels and ember gradients made only
+   from the brand orange and black. The home page adds /group.css.
+   ========================================================== */
+:root{--ivory:#fbf8f3;--sand:#f3ece2;--gline:#e7ddd0;--ember:linear-gradient(120deg,#ffb066 0%,#fd871b 40%,#b84a06 100%)}
+html,body{background:var(--ivory)}
+main{color:#141210}
+.site-head{background:rgba(251,248,243,.88);border-bottom:1px solid rgba(20,18,16,.06)}
+@media (min-width:1081px){
+.nav>ul{background:transparent;padding:0;gap:2px}
+.nav-btn{font-weight:700;letter-spacing:.01em}
+.nav li:hover>.nav-btn,.nav li.open>.nav-btn{background:#fff;box-shadow:0 6px 18px rgba(80,40,10,.08)}
+.nav-btn[aria-current="page"],.nav li.current>.nav-btn{color:#c45a0a}
+}
+.mega{background:var(--ivory)}
+.head-cta,.btn-orange,.btn{background:var(--ember);background-size:200% 100%;color:#fff;transition:background-position .6s,translate .3s,box-shadow .3s}
+.head-cta:hover,.btn-orange:hover,.btn:hover{background:var(--ember);background-size:200% 100%;background-position:100% 0;color:#fff;translate:0 -2px;box-shadow:0 14px 32px rgba(253,135,27,.35)}
+.btn-ghost-light,.btn-outline{background:transparent;color:#141210;border:1.5px solid rgba(20,18,16,.25)}
+.btn-ghost-light:hover,.btn-outline:hover{background:transparent;color:#c45a0a;border-color:#fd871b;box-shadow:none}
+.btn-white,.btn-black,.btn-dark{background:#141210;color:#fff}
+.btn-white:hover,.btn-black:hover,.btn-dark:hover{background:var(--ember);color:#fff}
+
+/* Inner pages */
+.lt{background:var(--ivory)}
+.lhero,.phero{background:radial-gradient(55% 80% at 88% 20%,rgba(253,135,27,.22),transparent 70%),radial-gradient(40% 60% at 0% 100%,rgba(184,74,6,.08),transparent 70%),linear-gradient(170deg,#fffdf9 0%,var(--ivory) 60%,var(--sand) 100%);border-bottom:1px solid var(--gline)}
+.lhero h1,.phero h1{font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.02em;color:#141210}
+.lhero h1 .line2,.phero h1 .line2{font-style:italic;background:var(--ember);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-eyebrow,.lt .kicker,.kicker{font-size:12.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#7a6e62}
+.hero-eyebrow::before,.kicker::before{width:34px;height:2px;border-radius:0;background:var(--ember)}
+.lt .h2,.h2{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;color:#141210}
+.lt .lede,.lt p.body{color:#4a4239}
+.s-white{background:#fff}
+.s-grey,.s-dark,.journey.s-dark{background:var(--sand)}
+.s-grad,.s-grad2{background:radial-gradient(55% 80% at 100% 100%,rgba(253,135,27,.2),transparent 70%),var(--ivory)}
+.lt .lc>*,.s-dark .lc>*,.s-grad .lc>*{background:#fff;border:1px solid var(--gline);border-radius:26px;transition:translate .35s,box-shadow .35s,border-color .35s}
+.lt .lc>*:hover{translate:0 -4px;box-shadow:0 22px 44px rgba(80,40,10,.09);border-color:#f5c79c}
+.lt .lc>* h3{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15}
+.lt .lc>*.bar::before,.lt .lc .bar{border-top-color:#fd871b}
+.lt .seq>li,.s-grad .seq>li,.s-dark .seq>li{background:#fff;border:1px solid var(--gline);border-radius:26px}
+.lt .seq h3{font-family:var(--serif);font-weight:400;font-size:24px}
+.statement-l{font-family:var(--serif)}
+.lcta .panel2{background:radial-gradient(60% 90% at 100% 100%,rgba(253,135,27,.55),transparent 70%),linear-gradient(140deg,#141210 0%,#2a160a 100%);color:#fff;border:0}
+.lcta{background:var(--ivory)}
+.lcta h2{color:#fff}.lcta h2 em{color:#ffc58f}
+.lcta p{color:rgba(255,255,255,.82)}
+.lcta .btn-white{background:#fff;color:#141210}.lcta .btn-white:hover{background:var(--ember);color:#fff}
+.fc{background:#fff!important;color:#141210!important;border:1px solid var(--gline)}
+.chips li{background:var(--sand)!important;color:#141210!important}
+.resp>div:first-child{background:#141210}.resp>div:last-child{background:var(--ember)}
+.mrow.h>div{background:#141210}
+.cobig{border-radius:28px}
+
+/* Scroll reveal, switched on by /js/site.js */
+.reveal-on .rv{opacity:0;translate:0 26px;transition:opacity .8s cubic-bezier(.2,.7,.2,1),translate .8s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+.reveal-on .rv.in{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){.reveal-on .rv{opacity:1;translate:none}}
+
+/* Company pages (src/pages/companies/) */
+.cp-hero-art{align-self:center;display:grid;gap:12px}
+.cp-step{border-radius:28px;padding:30px 32px;background:var(--ember);color:#fff;box-shadow:0 20px 44px rgba(253,135,27,.3)}
+.cp-step span{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+.cp-step strong{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:46px;line-height:1.05;margin-top:6px}
+.cp-step p{margin-top:8px;opacity:.92}
+.cp-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}
+.cp-links a{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:#141210;background:#fff;border:1px solid var(--gline);border-radius:24px;padding:26px;transition:translate .3s,box-shadow .3s,border-color .3s}
+.cp-links a:hover{translate:0 -4px;box-shadow:0 22px 44px rgba(80,40,10,.09);border-color:#fd871b}
+.cp-links .k{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#c45a0a}
+.cp-links strong{font-family:var(--serif);font-weight:400;font-size:26px}
+.cp-links p{color:#4a4239;font-size:15.5px}
+.cp-chain{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none;padding:0}
+.cp-chain li a,.cp-chain li span{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:10px 18px;font-weight:700;font-size:14.5px;text-decoration:none;color:#141210;background:#fff;border:1px solid var(--gline)}
+.cp-chain li.on span{background:var(--ember);color:#fff;border-color:transparent}
+.cp-chain li:not(:last-child)::after{content:"→";color:#fd871b;margin-left:10px;font-weight:800}
+.cp-chain li{display:flex;align-items:center}
+/* Phones: the menu row scrolls sideways so every menu fits */
+@media (max-width:720px){.nav{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.nav::-webkit-scrollbar{display:none}.nav>ul{width:max-content;gap:4px}.nav-btn{padding:12px 6px}}
