@@ -24,7 +24,7 @@ const description = 'Meet the leaders of SOMAYAJI Group: the founder, directors 
       <div>
         <p class="role">{lead.role}</p>
         <h3>{lead.name}</h3>
-        {lead.bio && <p class="bio">{lead.bio}</p>}
+        {lead.bio && lead.bio.split('\n\n').map((t: string) => <p class="bio">{t}</p>)}
         {lead.quote && <p class="quote">“{lead.quote}”</p>}
         {lead.focus.length > 0 && <ul class="chips x-mt24">{lead.focus.map((f: string) => <li>{f}</li>)}</ul>}
         {lead.linkedin && <p class="x-mt24"><a class="li link" href={lead.linkedin} rel="noopener">LinkedIn ↗</a></p>}

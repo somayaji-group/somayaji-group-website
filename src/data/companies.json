@@ -1,34 +1,203 @@
 [
   {
+    "slug": "fintech",
     "name": "SOMAYAJI FinTECH",
     "legalName": "SOMAYAJI FinTECH India Pvt. Ltd.",
-    "role": "Technology",
-    "summary": "The technology innovation arm of the group. Builds OrangeSUITE, the AI-enabled enterprise platform powering digital lending and banking transformation.",
-    "delivers": ["OrangeONE", "OrangeCREDOS", "Digital lending"],
-    "url": "https://www.somayaji-fintech.com/"
+    "role": "Technology & solutions",
+    "step": "Build",
+    "tagline": "The platforms institutions run on.",
+    "summary": "The technology arm of the group. Builds OrangeSUITE, the AI-enabled platform for banking operations, lending and compliance.",
+    "intro": [
+      "SOMAYAJI FinTECH is the technology and solutions company of the group. It has implemented core banking, digital banking, core lending and digital lending solutions for financial institutions across India, and also builds technology for education and healthcare.",
+      "Its own platform, OrangeSUITE, brings customer onboarding and KYC, lending, operations and compliance together. Every module is API-ready and can be used on its own or as one platform. SOMAYAJI FinTECH follows ISO 9001:2015, ISO 27001 and CMMI Level 3 practices, and is recognised under Startup India."
+    ],
+    "offerings": [
+      {
+        "title": "OrangeONE",
+        "text": "Runs the institution: workflow, approvals, HR (OrangeCREW), helpdesk (OrangeDESK), documents (OrangeECM), assets (OrangeSHELF), e-office and analytics."
+      },
+      {
+        "title": "OrangeCREDOS",
+        "text": "Powers lending end to end: leads, onboarding and eKYC, origination, loan management, collections and legal recovery."
+      },
+      {
+        "title": "Core and digital banking",
+        "text": "Core banking, internet and mobile banking, and digital service journeys for customers and staff."
+      },
+      {
+        "title": "Integrations",
+        "text": "100+ ready integrations for KYC, bureau, bank statements, payments and core systems."
+      }
+    ],
+    "links": [
+      {
+        "to": "techserv",
+        "text": "Takes institutions to new borrowers through the OrangeFINNEX marketplace."
+      },
+      {
+        "to": "regtech",
+        "text": "Works with RegTECH so technology follows a sound, compliant plan."
+      }
+    ],
+    "delivers": [
+      "OrangeSUITE",
+      "OrangeONE",
+      "OrangeCREDOS"
+    ],
+    "url": "https://www.somayaji-fintech.com/",
+    "page": "https://www.somayaji-fintech.com/"
   },
   {
-    "name": "SOMAYAJI Creatives",
-    "legalName": "SOMAYAJI Creatives India Pvt. Ltd.",
-    "role": "Branding",
-    "summary": "Institutional branding, strategic communication and cinematic storytelling for purpose-driven enterprises.",
-    "delivers": ["Branding", "Communication", "Brand films"],
-    "url": ""
+    "slug": "techserv",
+    "name": "SOMAYAJI TechSERV",
+    "legalName": "SOMAYAJI TechSERV India Pvt. Ltd.",
+    "role": "Services & marketplace",
+    "step": "Connect",
+    "tagline": "Credit, connected.",
+    "summary": "The services arm of the group, and home of OrangeFINNEX, the multi-lender credit marketplace that connects lenders, partners and borrowers.",
+    "intro": [
+      "SOMAYAJI TechSERV, formerly SOMAYAJI Technolabs India Pvt. Ltd., is the services company of the group. It runs OrangeFINNEX, a digital marketplace that brings banks, NBFCs, fintech lenders, DSAs, merchants and borrowers together on one platform.",
+      "A borrower or partner applies once; participating lenders review the application under their own policies. TechSERV onboards and supports the partner network, so credit reaches people at the moment they need it."
+    ],
+    "offerings": [
+      {
+        "title": "OrangeFINNEX marketplace",
+        "text": "One application, many lenders: a single place for lenders, partners and borrowers to meet."
+      },
+      {
+        "title": "Partner onboarding",
+        "text": "Bringing DSAs, loan agents, merchants and dealers onto the network, with training and support."
+      },
+      {
+        "title": "Lender network services",
+        "text": "Helping lenders reach new borrowers and regions without new branches."
+      },
+      {
+        "title": "Point-of-sale credit",
+        "text": "Finance options for merchants and dealers to offer their customers at checkout."
+      }
+    ],
+    "links": [
+      {
+        "to": "fintech",
+        "text": "Uses the group's lending technology and integrations."
+      },
+      {
+        "to": "creatives",
+        "text": "Builds trust in the marketplace with clear communication."
+      }
+    ],
+    "delivers": [
+      "OrangeFINNEX",
+      "Digital marketplace",
+      "Partner network"
+    ],
+    "url": "https://www.somayaji-techserv.com/",
+    "page": "https://www.somayaji-techserv.com/",
+    "disclaimer": "OrangeFINNEX is a technology platform only. It does not lend money or take credit decisions. Lending decisions, underwriting, capital and collections stay with the participating regulated institutions."
   },
   {
+    "slug": "regtech",
     "name": "SOMAYAJI RegTECH",
     "legalName": "SOMAYAJI RegTECH",
-    "role": "Consulting",
-    "summary": "Strategic advisory and digital transformation consulting for banking and financial services institutions.",
-    "delivers": ["Regulatory advisory", "Transformation strategy", "Risk and governance"],
-    "url": ""
+    "role": "Consulting & regulatory advisory",
+    "step": "Advise",
+    "tagline": "Clarity before change.",
+    "summary": "Consulting and regulatory advisory for banks, NBFCs and financial institutions: where you stand, what regulators expect, and the roadmap to get there.",
+    "intro": [
+      "SOMAYAJI RegTECH is the advisory arm of the group. It helps boards and leadership teams of banks, co-operative banks, NBFCs and other financial institutions make sound decisions about regulation, risk, technology and growth.",
+      "Rather than recommending a product, RegTECH studies how an institution really works, compares it with what regulators and the market expect, and builds a clear, prioritised roadmap. Because the group also builds technology and brands, that roadmap can be carried through to working systems and visible change."
+    ],
+    "offerings": [
+      {
+        "title": "Regulatory advisory",
+        "text": "Readiness for new directions and norms, gap assessments, and support in preparing for inspections and audits."
+      },
+      {
+        "title": "Policy and documentation",
+        "text": "Clear, practical policies for credit, KYC and AML, IT and information security, outsourcing and grievance redressal."
+      },
+      {
+        "title": "Risk and governance",
+        "text": "Risk frameworks, internal controls and board reporting that give leadership a true picture."
+      },
+      {
+        "title": "Digital transformation strategy",
+        "text": "Technology roadmaps, requirement studies, RFP preparation, vendor evaluation and programme governance."
+      },
+      {
+        "title": "Process and operating model",
+        "text": "Leaner processes, clearer roles and better controls across branches and head office."
+      },
+      {
+        "title": "Training and capacity building",
+        "text": "Workshops for boards, management and staff on regulation, risk and digital change."
+      }
+    ],
+    "links": [
+      {
+        "to": "fintech",
+        "text": "Its roadmaps are turned into working platforms by FinTECH."
+      },
+      {
+        "to": "creatives",
+        "text": "Helps the institution explain the change to its people and customers."
+      }
+    ],
+    "delivers": [
+      "Regulatory advisory",
+      "Transformation strategy",
+      "Risk and governance"
+    ],
+    "url": "",
+    "page": "/services/consulting/"
   },
   {
-    "name": "SOMAYAJI TechSERV",
-    "legalName": "SOMAYAJI TechSERV",
-    "role": "Services",
-    "summary": "The services arm of the group, and home of OrangeFINNEX, the multi-lender credit marketplace.",
-    "delivers": ["OrangeFINNEX", "Digital marketplace", "Partner network"],
-    "url": "https://www.somayaji-techserv.com/"
+    "slug": "creatives",
+    "name": "SOMAYAJI Creatives",
+    "legalName": "SOMAYAJI Creatives India Pvt. Ltd.",
+    "role": "Branding & films",
+    "step": "Brand",
+    "tagline": "Crafting stories, building brands.",
+    "summary": "Branding and filmmaking for institutions and enterprises: strategy, identity, communication and commercial films that build trust.",
+    "intro": [
+      "SOMAYAJI Creatives India Pvt. Ltd. is the creative company of the group, certified to ISO 9001:2015 and recognised under Startup India. It works in two areas: branding, and filmmaking through SOMAYAJI Films.",
+      "Its branding solution, OrangeTRANSFORM, combines market research, positioning, messaging and visual identity into one consistent brand. SOMAYAJI Films produces commercial and brand films with meaningful stories and high production quality. SOMAYAJI Creatives was the gifting partner for the IEA Awards in Thailand."
+    ],
+    "offerings": [
+      {
+        "title": "Brand strategy",
+        "text": "Research, positioning and a clear message about who you are and whom you serve."
+      },
+      {
+        "title": "Visual identity",
+        "text": "Logo, colours, typography and brand guidelines that work in branches, print and digital."
+      },
+      {
+        "title": "Communication",
+        "text": "Campaigns, websites, brochures and annual reports with one consistent voice."
+      },
+      {
+        "title": "SOMAYAJI Films",
+        "text": "Commercial films, brand films and corporate stories, from script to screen."
+      }
+    ],
+    "links": [
+      {
+        "to": "fintech",
+        "text": "Brands and launches the group's platforms."
+      },
+      {
+        "to": "regtech",
+        "text": "Communicates transformation so people understand and accept it."
+      }
+    ],
+    "delivers": [
+      "OrangeTRANSFORM",
+      "Brand identity",
+      "SOMAYAJI Films"
+    ],
+    "url": "",
+    "page": "/services/branding/"
   }
 ]

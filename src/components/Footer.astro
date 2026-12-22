@@ -16,11 +16,12 @@ const showCin = !site.cin.includes('PLACEHOLDER');
         <p class="foot-brief">{site.footerBrief}</p>
         <div class="foot-certs">{site.certifications.map((x) => <span>{x.name}</span>)}</div>
       </div>
-      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/leadership/">Leadership</a></li><li><a href="/about/companies/">Our companies</a></li><li><a href="/about/career/">Career</a></li></ul></div>
-      <div><h4>Solutions</h4><ul><li><a href="/solutions/">OrangeSUITE</a></li><li><a href="/solutions/orangeone/">OrangeONE</a></li><li><a href="/solutions/orangecredos/">OrangeCREDOS</a></li><li><a href="https://www.somayaji-techserv.com/" rel="noopener">OrangeFINNEX ↗</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/leadership/">Leadership</a></li><li><a href="/about/companies/">Our companies</a></li><li><a href="/about/foundation/">Foundation (CSR)</a></li><li><a href="/about/career/">Career</a></li></ul></div>
+      <div><h4>Solutions</h4><ul><li><a href="/solutions/">OrangeSUITE</a></li><li><a href="https://www.somayaji-fintech.com/platform/orangeone/" rel="noopener">OrangeONE ↗</a></li><li><a href="https://www.somayaji-fintech.com/platform/orangecredos/" rel="noopener">OrangeCREDOS ↗</a></li><li><a href="https://www.somayaji-techserv.com/" rel="noopener">OrangeFINNEX ↗</a></li></ul></div>
       <div><h4>Services</h4><ul><li><a href="/services/digital-lending/">Digital lending</a></li><li><a href="/services/digital-marketplace/">Digital marketplace</a></li><li><a href="/services/branding/">Branding</a></li><li><a href="/services/consulting/">Consulting</a></li></ul></div>
       <div><h4>Companies</h4><ul>
-        {companies.map((g) => <li>{g.url ? <a href={g.url} rel="noopener">{g.name} ↗</a> : <span class="muted">{g.name}</span>}</li>)}
+        {companies.map((g) => <li><a href={g.page} rel={g.url ? 'noopener' : undefined}>{g.name}{g.url && ' ↗'}</a></li>)}
+        <li><a href="/about/foundation/">SOMAYAJI Foundation</a></li>
       </ul></div>
       <div><h4>Contact</h4><ul><li><a href="/contact/">Contact us</a></li><li><a href="/contact/become-a-partner/">Become a partner</a></li><li><a href="/contact/white-label/">White-label</a></li><li><a href="/media/news-events/">News &amp; events</a></li></ul></div>
     </div>

@@ -1,10 +1,21 @@
 ---
-// Media > e-Brochure. The form sends the request to the team, who email the brochure.
+// Media > e-Brochure. Preview, download and request the OrangeSUITE brochure.
+// The PDFs are in /public/brochures/ and the preview pages in /public/images/brochure/.
+// To update the brochure, replace those files with the same names.
+// The form sends the request to the team, who also email the brochure.
 import Base from '../../layouts/Base.astro';
 import FormHidden from '../../components/FormHidden.astro';
 import Cta from '../../components/Cta.astro';
 const title = 'OrangeSUITE e-Brochure | SOMAYAJI Group';
-const description = 'Four pages on how OrangeSUITE runs your institution, digitises lending and connects you to the credit market.';
+const description = 'Download the OrangeSUITE brochure: one AI-enabled platform that runs your institution, powers lending end to end and connects you to the credit market.';
+const desktop = { pdf: '/brochures/OrangeSUITE-Brochure.pdf', pages: [1, 2, 3, 4] };
+const mobile = { pdf: '/brochures/OrangeSUITE-eBrochure-Mobile.pdf', pages: [1, 2, 3, 4, 5, 6, 7, 8, 9] };
+const reasons = [
+  ['One platform, not twenty', 'Operations, lending and the credit marketplace share one foundation, one login and one 360° view of every customer, employee, partner and vendor.'],
+  ['Lending in one journey', 'Seven stages, from the first enquiry to the final recovery, for retail, MSME and agri loans. Decisions follow your policy through configurable rules.'],
+  ['Connected from day one', 'Works with your core banking, payment systems and existing applications, with 100+ API integrations including Aadhaar, PAN, GST, bureau, ULI and JanSamarth.'],
+  ['Live in months, not years', 'Requirements signed off in days and a structured go-live in months, built by a team with three decades of banking technology leadership.'],
+];
 ---
 <Base fullTitle={title} description={description}>
 <section class="phero compact">
@@ -12,18 +23,22 @@ const description = 'Four pages on how OrangeSUITE runs your institution, digiti
     <div class="formwrap">
       <div>
         <p class="crumbs">Media / e-Brochure</p>
-        <p class="hero-eyebrow">e-Brochure</p>
-        <h1>OrangeSUITE for banks and <span class="line2">financial institutions.</span></h1>
-        <p class="sub">Four pages on how one platform runs your institution, digitises lending and connects you to the credit market.</p>
-        <div aria-hidden="true" class="bro bro-sm">
-          <div class="cover"><small>SOMAYAJI</small>Orange<br />SUITE</div>
-          <div><i class="o"></i><i></i><i></i><i class="w"></i><i></i><i class="w"></i></div>
-          <div><i class="o"></i><i></i><i class="w"></i><i></i><i></i><i class="w"></i></div>
-          <div><i class="o"></i><i class="w"></i><i></i><i></i><i class="w"></i><i></i></div>
+        <p class="hero-eyebrow">OrangeSUITE e-Brochure</p>
+        <h1>One institution. <span class="line2">One intelligent platform.</span></h1>
+        <p class="sub">See how OrangeSUITE runs your institution, powers lending from enquiry to recovery and connects you to the credit market, all on one AI-enabled platform built for banks and financial institutions.</p>
+        <div class="bro-dl">
+          <a class="btn btn-orange" href={desktop.pdf} download>Download the brochure (PDF)</a>
+          <a class="btn btn-ghost-light" href={mobile.pdf} download>Mobile version (PDF)</a>
         </div>
+        <ul class="bro-facts">
+          <li><b>3</b><span>solutions on one foundation</span></li>
+          <li><b>7</b><span>lending stages, one journey</span></li>
+          <li><b>100+</b><span>API integrations</span></li>
+        </ul>
       </div>
       <form action="/api/contact" class="fc" data-form="brochure" data-subject="e-Brochure request" method="post" novalidate="">
-        <h2>Get the e-Brochure</h2>
+        <h2>Get a copy in your inbox</h2>
+        <p class="micro">Share your details and we'll email you the brochure as a PDF.</p>
         <FormHidden />
         <label>Name<input autocomplete="name" name="name" required="" type="text" /></label>
         <label>Institution<input data-label="Institution" name="institution" required="" type="text" /></label>
@@ -32,24 +47,55 @@ const description = 'Four pages on how OrangeSUITE runs your institution, digiti
           <label>Phone<input autocomplete="tel" name="phone" required="" type="tel" /></label>
         </div>
         <label class="chk"><input name="consent" required="" type="checkbox" value="1" /><span>I agree that SOMAYAJI Group may send me the brochure and relevant updates, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label>
-        <button class="btn btn-orange" type="submit">Request the e-Brochure</button>
-        <p class="msg f-ok" hidden="" role="status">Thank you. We'll email the e-Brochure to you shortly.</p>
+        <button class="btn btn-orange" type="submit">Email me the brochure</button>
+        <p class="msg f-ok" hidden="" role="status">Thank you. The brochure is on its way to your inbox. You can also download it from this page now.</p>
         <p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p>
         <p class="micro">We'll only use your details to send the brochure and relevant updates.</p>
       </form>
     </div>
   </div>
 </section>
-<section>
+
+<section class="s-white" id="preview">
   <div class="wrap">
-    <p class="kicker">Page by page</p>
-    <h2 class="h2">What each page covers.</h2>
-    <ol class="nsteps x-7ed04b">
-      <li><span class="n">1</span><h3>The belief</h3><p>Every institution is its people, and why disconnected systems fail them.</p></li>
-      <li><span class="n">2</span><h3>The platform</h3><p>Three solutions on one foundation, and the people each one serves.</p></li>
-      <li><span class="n">3</span><h3>The solutions</h3><p>OrangeONE, OrangeCREDOS and OrangeFINNEX, including the lending journey.</p></li>
-      <li><span class="n">4</span><h3>Why SOMAYAJI</h3><p>Experience, speed to go-live, security and certifications.</p></li>
-    </ol>
+    <div class="explore-head">
+      <div>
+        <p class="kicker">Take a look inside</p>
+        <h2 class="h2">A first look. The full story is in the PDF.</h2>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Brochure version">
+        <button class="tab" role="tab" id="t-desk" aria-controls="p-desk" aria-selected="true" type="button">Desktop</button>
+        <button class="tab" role="tab" id="t-mob" aria-controls="p-mob" aria-selected="false" tabindex="-1" type="button">Mobile</button>
+      </div>
+    </div>
+    <div id="p-desk" role="tabpanel" aria-labelledby="t-desk">
+      <ul class="bro-pages bro-desk">
+        {desktop.pages.map((n) => <li><img src={`/images/brochure/desktop-${n}.jpg`} alt={`OrangeSUITE brochure, page ${n} of ${desktop.pages.length}`} loading="lazy" width="240" height="340" /></li>)}
+      </ul>
+      <p class="bro-hint"><a href={desktop.pdf} download>Download the PDF</a></p>
+    </div>
+    <div id="p-mob" role="tabpanel" aria-labelledby="t-mob" hidden>
+      <ul class="bro-pages bro-mob">
+        {mobile.pages.map((n) => <li><img src={`/images/brochure/mobile-${n}.jpg`} alt={`OrangeSUITE mobile brochure, page ${n} of ${mobile.pages.length}`} loading="lazy" width="170" height="212" /></li>)}
+      </ul>
+      <p class="bro-hint"><a href={mobile.pdf} download>Download the PDF</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey">
+  <div class="wrap">
+    <p class="kicker">Why institutions download it</p>
+    <h2 class="h2">Accelerate. Automate. Achieve.</h2>
+    <div class="lc c2-4">
+      {reasons.map(([t, d]) => <div class="bar"><h3>{t}</h3><p>{d}</p></div>)}
+    </div>
+    <div class="bro-trio">
+      <div><p class="tag">Runs the institution</p><h3>Orange<b>ONE</b></h3><p>The operating system of your institution. Every employee in one workplace, every decision approved and audited, every obligation tracked, every number system-generated.</p></div>
+      <div><p class="tag">Powers lending, end to end</p><h3>Orange<b>CREDOS</b></h3><p>Lending, as it should be. Attract, onboard, decide, disburse, manage, collect and recover, in one continuous digital journey.</p></div>
+      <div><p class="tag">Connects the credit marketplace</p><h3>Orange<b>FINNEX</b></h3><p>The marketplace for credit. Merchants, partners, borrowers and lenders together, so credit reaches people the moment they need it.</p></div>
+    </div>
+    <p class="micro x-mt24">OrangeFINNEX is a technology platform only. It does not lend money or take credit decisions. Lending decisions, underwriting, capital and collections stay with the participating regulated institutions.</p>
   </div>
 </section>
 <Cta dark title="Rather see it" em="live?" text="Book a demo tailored to your institution's own processes."

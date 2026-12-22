@@ -1,0 +1,59 @@
+---
+// The home page graphic: the group at the centre, its four companies around it, all linked.
+// The SOMAYAJI Foundation is the soft halo that surrounds everything.
+// Names, roles and links come from src/data/companies.json (in that order). Motion is in /group.css.
+import companies from '../data/companies.json';
+// Card centres: top, right, bottom, left.
+const pos = [[320, 78], [538, 280], [320, 482], [102, 280]];
+const W = 196, H = 86;
+const short = (n: string) => n.replace('SOMAYAJI ', '');
+const what: Record<string, string> = { fintech: 'Technology & solutions', techserv: 'Services & marketplace', regtech: 'Consulting & advisory', creatives: 'Branding & films' };
+---
+<svg class="eco" viewBox="0 0 640 560" role="img" aria-labelledby="eco-t eco-d">
+  <title id="eco-t">How the SOMAYAJI Group companies are linked</title>
+  <desc id="eco-d">SOMAYAJI Group at the centre, linked to SOMAYAJI FinTECH, SOMAYAJI TechSERV, SOMAYAJI RegTECH and SOMAYAJI Creatives, which are also linked to each other. The SOMAYAJI Foundation surrounds them all.</desc>
+  <defs>
+    <linearGradient id="eco-ember" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb066"/><stop offset=".45" stop-color="#fd871b"/><stop offset="1" stop-color="#b84a06"/></linearGradient>
+    <radialGradient id="eco-halo"><stop offset=".55" stop-color="#fd871b" stop-opacity="0"/><stop offset=".82" stop-color="#fd871b" stop-opacity=".12"/><stop offset="1" stop-color="#fd871b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="eco-glow"><stop offset="0" stop-color="#fd871b" stop-opacity=".28"/><stop offset="1" stop-color="#fd871b" stop-opacity="0"/></radialGradient>
+    {pos.map(([x, y], i) => <path id={`eco-sp${i}`} d={`M320,280 L${x},${y}`} />)}
+    <path id="eco-ring" d="M320,78 L538,280 L320,482 L102,280 Z" />
+  </defs>
+
+  <g class="eco-float">
+    <circle cx="320" cy="280" r="276" fill="url(#eco-halo)" class="eco-halo" />
+    <circle cx="320" cy="280" r="250" fill="none" stroke="#fd871b" stroke-opacity=".22" stroke-width="1" />
+    <circle cx="320" cy="280" r="180" fill="url(#eco-glow)" class="eco-breathe" />
+
+    <!-- links between neighbouring companies and to the centre -->
+    <path d="M320,78 L538,280 L320,482 L102,280 Z" fill="none" stroke="#e3d3c0" stroke-width="2" />
+    <path d="M320,78 L538,280 L320,482 L102,280 Z" fill="none" stroke="url(#eco-ember)" stroke-width="2.5" stroke-dasharray="10 16" class="eco-flow" />
+    {pos.map(([x, y]) => <line x1="320" y1="280" x2={x} y2={y} stroke="#fd871b" stroke-opacity=".35" stroke-width="2" />)}
+
+    <!-- light travelling from the group to each company, one after another -->
+    {pos.map((_, i) => (
+      <circle r="5" fill="#fd871b" class="eco-dot">
+        <animateMotion dur="8s" begin={`-${i * 2}s`} repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.25;1" calcMode="linear"><mpath href={`#eco-sp${i}`} /></animateMotion>
+      </circle>
+    ))}
+    <circle r="4" fill="#b84a06"><animateMotion dur="16s" repeatCount="indefinite"><mpath href="#eco-ring" /></animateMotion></circle>
+
+    <!-- the group -->
+    <circle cx="320" cy="280" r="104" fill="none" stroke="#fd871b" stroke-opacity=".35" class="eco-pulse" />
+    <circle cx="320" cy="280" r="84" fill="url(#eco-ember)" />
+    <text x="320" y="272" class="eco-core-a">SOMAYAJI</text>
+    <text x="320" y="300" class="eco-core-b">GROUP</text>
+    <text x="320" y="324" class="eco-core-c">Since 2013</text>
+
+    <!-- the companies -->
+    {companies.slice(0, 4).map((c, i) => (
+      <a href={c.page} class={`eco-node k${i}`} rel={c.url ? 'noopener' : undefined}>
+        <rect x={pos[i][0] - W / 2} y={pos[i][1] - H / 2} width={W} height={H} rx="22" class="eco-card" />
+        <text x={pos[i][0]} y={pos[i][1] - 12} class="eco-n1">SOMAYAJI</text>
+        <text x={pos[i][0]} y={pos[i][1] + 14} class="eco-n2">{short(c.name)}</text>
+        <text x={pos[i][0]} y={pos[i][1] + 33} class="eco-role">{what[c.slug] || c.role}</text>
+      </a>
+    ))}
+  </g>
+</svg>
+<p class="eco-cap"><span aria-hidden="true"></span><em>Surrounded by the <a href="/about/foundation/">SOMAYAJI Foundation</a>, our commitment to society</em></p>

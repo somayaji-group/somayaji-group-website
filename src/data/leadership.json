@@ -2,13 +2,15 @@
   {
     "name": "Krishna Somayaji",
     "role": "Founder & CMD",
-    "bio": "Krishna founded SOMAYAJI in Bengaluru in 2013, after a long career in banking and financial services. He sets the direction of the group and stays close to its clients, from the first conversation to go-live. His work was recognised with the \"Innovative Entrepreneurship in IT\" award, presented by the Hon. Chief Minister, Shri Devendra Fadnavis.",
+    "bio": "Krishna Somayaji is a management veteran with more than three decades of experience in banking, financial services and technology. He founded the SOMAYAJI Group in Bengaluru in 2013 and has built it into a group that works across technology, consulting, branding and philanthropy.\n\nHis approach joins technology with brand strategy, so that an institution changes both in how it works and in how it is seen. Under his leadership, the group built its own OrangeSUITE platform, formed global partnerships and earned ISO and CMMI certifications for quality and security. He stays close to clients, from the first conversation to go-live.\n\nHis work was recognised with the \"Innovative Entrepreneurship in IT\" award, presented by the Hon. Chief Minister, Shri Devendra Fadnavis, and his journey was featured in the series \"Safar Kamiyabi Ka\" on News World India. Beyond business, he leads the group's commitment to society through the SOMAYAJI Foundation.",
     "focus": [
       "Strategy",
       "Banking relationships",
-      "Group leadership"
+      "Technology and brand transformation",
+      "Group leadership",
+      "Philanthropy"
     ],
-    "photo": "",
+    "photo": "/images/leadership/krishna-somayaji.jpg",
     "linkedin": "",
     "quote": "Institutions are not built for short-term gains, but for long-term impact."
   },
@@ -20,7 +22,7 @@
       "Founding vision",
       "Governance"
     ],
-    "photo": "",
+    "photo": "/images/leadership/subhadra-k.jpg",
     "linkedin": ""
   },
   {
@@ -32,7 +34,7 @@
       "Security",
       "Product engineering"
     ],
-    "photo": "",
+    "photo": "/images/leadership/naveen-mandapati.jpg",
     "linkedin": ""
   },
   {
@@ -44,7 +46,7 @@
       "Service levels",
       "Training"
     ],
-    "photo": "",
+    "photo": "/images/leadership/ganesh-ch.jpg",
     "linkedin": ""
   }
 ]
