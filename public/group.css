@@ -197,5 +197,4 @@
 }
 @media (prefers-reduced-motion:reduce){
   .gx *,.gx *::before,.gx *::after{animation:none!important;transition:none!important}
-  .reveal-on .rv{opacity:1;translate:none}
 }

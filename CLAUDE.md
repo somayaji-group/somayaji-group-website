@@ -44,9 +44,7 @@ company staff, usually **not developers**. They write requests in plain English
 | What | File |
 |---|---|
 | Company name, tagline, phone, email, address, hours, CIN, certifications, figures (30+ years, 100+ institutions...), menu, home page hero, About page vision, mission, values and recognition | `src/data/site.json` |
-| Group companies: names, taglines, text, offerings and how each links to the others (company pages in `src/pages/companies/`, home page graphic, Our companies page, footer) | `src/data/companies.json` |
-| SOMAYAJI Foundation (CSR) page | `src/pages/about/foundation.astro` |
-| Blog articles (list in `src/data/blogs.json`, text in `src/pages/media/blogs/<slug>.astro`) | `src/data/blogs.json` |
+| Group companies (Our companies page, home page, About page, footer) | `src/data/companies.json` |
 | Leadership team (name, role, short bio, focus areas, photo, LinkedIn) | `src/data/leadership.json` |
 | Job openings and careers email | `src/data/jobs.json` |
 | Home page sections other than the hero | `src/pages/index.astro` |
