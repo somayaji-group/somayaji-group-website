@@ -61,7 +61,7 @@ const reasons = [
     <div class="explore-head">
       <div>
         <p class="kicker">Take a look inside</p>
-        <h2 class="h2">Leaf through it before you download.</h2>
+        <h2 class="h2">A first look. The full story is in the PDF.</h2>
       </div>
       <div class="tabs" role="tablist" aria-label="Brochure version">
         <button class="tab" role="tab" id="t-desk" aria-controls="p-desk" aria-selected="true" type="button">Desktop</button>
@@ -70,15 +70,15 @@ const reasons = [
     </div>
     <div id="p-desk" role="tabpanel" aria-labelledby="t-desk">
       <ul class="bro-pages bro-desk">
-        {desktop.pages.map((n) => <li><img src={`/images/brochure/desktop-${n}.jpg`} alt={`OrangeSUITE brochure, page ${n} of ${desktop.pages.length}`} loading="lazy" width="1100" height="1558" /></li>)}
+        {desktop.pages.map((n) => <li><img src={`/images/brochure/desktop-${n}.jpg`} alt={`OrangeSUITE brochure, page ${n} of ${desktop.pages.length}`} loading="lazy" width="240" height="340" /></li>)}
       </ul>
-      <p class="bro-hint">Scroll sideways to see every page. <a href={desktop.pdf} download>Download the PDF</a></p>
+      <p class="bro-hint"><a href={desktop.pdf} download>Download the PDF</a></p>
     </div>
     <div id="p-mob" role="tabpanel" aria-labelledby="t-mob" hidden>
       <ul class="bro-pages bro-mob">
-        {mobile.pages.map((n) => <li><img src={`/images/brochure/mobile-${n}.jpg`} alt={`OrangeSUITE mobile brochure, page ${n} of ${mobile.pages.length}`} loading="lazy" width="640" height="800" /></li>)}
+        {mobile.pages.map((n) => <li><img src={`/images/brochure/mobile-${n}.jpg`} alt={`OrangeSUITE mobile brochure, page ${n} of ${mobile.pages.length}`} loading="lazy" width="170" height="212" /></li>)}
       </ul>
-      <p class="bro-hint">Scroll sideways to see every page. <a href={mobile.pdf} download>Download the PDF</a></p>
+      <p class="bro-hint"><a href={mobile.pdf} download>Download the PDF</a></p>
     </div>
   </div>
 </section>
