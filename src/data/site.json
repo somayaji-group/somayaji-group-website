@@ -4,7 +4,7 @@
   "legalName": "[PLACEHOLDER: legal entity name, e.g. SOMAYAJI Group Pvt. Ltd.]",
   "tagline": "One group. Every link of transformation.",
   "description": "SOMAYAJI Group is a banking and financial services group. Four specialist companies deliver technology platforms, services, branding and consulting for financial institutions.",
-  "footerBrief": "SOMAYAJI Group: four specialist companies that advise, build, connect and brand, and a foundation that gives back. Founded in Bengaluru in 2013.",
+  "footerBrief": "SOMAYAJI Group: four specialist companies that build, connect, advise and brand, and a foundation that gives back. Founded in Bengaluru in 2013.",
   "cin": "[PLACEHOLDER: CIN]",
   "contact": {
     "email": "cbt@somayaji-group.com",
@@ -14,7 +14,7 @@
       "#401, Eden Park, 20, Vittal Mallya Road",
       "Bengaluru 560 001, India"
     ],
-    "hours": "Monday – Saturday, 9:30 AM – 6:30 PM IST"
+    "hours": "Monday – Saturday, 9:00 AM – 6:00 PM IST"
   },
   "social": {
     "linkedin": "",
@@ -99,24 +99,26 @@
       },
       "links": [
         {
-          "label": "SOMAYAJI RegTECH",
-          "desc": "Consulting and regulatory advisory",
-          "href": "/companies/regtech/"
-        },
-        {
           "label": "SOMAYAJI FinTECH",
           "desc": "Technology and solutions",
-          "href": "/companies/fintech/"
+          "href": "https://www.somayaji-fintech.com/",
+          "external": true
         },
         {
           "label": "SOMAYAJI TechSERV",
           "desc": "Services and the OrangeFINNEX marketplace",
-          "href": "/companies/techserv/"
+          "href": "https://www.somayaji-techserv.com/",
+          "external": true
+        },
+        {
+          "label": "SOMAYAJI RegTECH",
+          "desc": "Consulting and regulatory advisory",
+          "href": "/services/consulting/"
         },
         {
           "label": "SOMAYAJI Creatives",
           "desc": "Branding and films",
-          "href": "/companies/creatives/"
+          "href": "/services/branding/"
         }
       ]
     },
@@ -138,13 +140,15 @@
           "label": "OrangeONE",
           "brand": true,
           "desc": "Runs the institution",
-          "href": "/solutions/orangeone/"
+          "href": "https://www.somayaji-fintech.com/platform/orangeone/",
+          "external": true
         },
         {
           "label": "OrangeCREDOS",
           "brand": true,
           "desc": "Powers lending, end to end",
-          "href": "/solutions/orangecredos/"
+          "href": "https://www.somayaji-fintech.com/platform/orangecredos/",
+          "external": true
         },
         {
           "label": "OrangeFINNEX",
@@ -258,7 +262,7 @@
   },
   "about": {
     "vision": "To be a globally respected financial services group, uniting technology, advisory and creative excellence in one ecosystem.",
-    "mission": "To build enterprise-grade platforms that help financial institutions transform with confidence, delivered with discipline, sound governance and partnerships built on trust.",
+    "mission": "To build platforms, brands and advice that help institutions transform with confidence.",
     "values": [
       {
         "title": "Institutional discipline",
@@ -280,15 +284,42 @@
     "recognition": [
       {
         "title": "\"Innovative Entrepreneurship in IT\" award",
-        "text": "Presented to our Managing Director by the Hon. Chief Minister, Shri Devendra Fadnavis."
+        "text": "Presented to our Managing Director by the Hon. Chief Minister, Shri Devendra Fadnavis.",
+        "image": "/images/recognition/fadnavis.jpg",
+        "imageAlt": "Krishna Somayaji receiving the award from Shri Devendra Fadnavis"
       },
       {
         "title": "\"Safar Kamiyabi Ka\"",
-        "text": "Featured in the 30-episode series by News World India and CSR Journal."
+        "text": "Featured in the 30-episode series by News World India and CSR Journal.",
+        "image": "/images/recognition/safar.jpg",
+        "imageAlt": "Still from the Safar Kamiyabi Ka episode on News World India"
       },
       {
         "title": "IEA Awards, Thailand",
-        "text": "SOMAYAJI Creatives served as the gifting partner."
+        "text": "SOMAYAJI Creatives served as the gifting partner.",
+        "image": "/images/recognition/iea.jpg",
+        "imageAlt": "On stage at the IEA Awards, Thailand"
+      },
+      {
+        "title": "International Excellence Awards 2017",
+        "text": "Best Digital Banking Technology Solution Provider for small and medium banks.",
+        "image": "/images/recognition/ieacert.jpg",
+        "imageAlt": "International Excellence Awards certificate of excellence",
+        "imageFit": "contain"
+      },
+      {
+        "title": "CIO Review India, 2017",
+        "text": "Named among the 20 most promising finance technology solution providers.",
+        "image": "/images/recognition/cio.jpg",
+        "imageAlt": "CIO Review India roll of honour for Somayaji Group",
+        "imageFit": "contain"
+      },
+      {
+        "title": "New Age Entrepreneur",
+        "text": "Our founder's journey featured in the business press.",
+        "image": "/images/recognition/newage.jpg",
+        "imageAlt": "Magazine feature on Krishna Somayaji",
+        "imageFit": "contain"
       }
     ]
   }

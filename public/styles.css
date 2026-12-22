@@ -1255,3 +1255,20 @@ main{color:#141210}
 .cp-chain li{display:flex;align-items:center}
 /* Phones: the menu row scrolls sideways so every menu fits */
 @media (max-width:720px){.nav{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.nav::-webkit-scrollbar{display:none}.nav>ul{width:max-content;gap:4px}.nav-btn{padding:12px 6px}}
+
+/* Leadership: names and titles centred on the team cards */
+.ldr .role,.ldr h3{text-align:center}
+.ldr-feat p.bio+p.bio{margin-top:14px}
+/* Foundation: the four focus tiles in two rows of two */
+.lc.c2-4{--c:2}
+/* Header button on one line */
+.head-cta{white-space:nowrap}
+/* Contact page: side text in black on the light background */
+.side p,.side li,.side .bigline a{color:#141210}
+.side h3{color:#141210}
+/* About: vision and mission slightly smaller */
+.vm .panelw .big{font-size:clamp(22px,2vw,29px)}
+.micro{font-size:13px;color:#666}
+/* About: figure labels readable on the light background */
+main .nums span{color:#4a4239}
+main .nums div+div{border-left-color:#e7ddd0}
