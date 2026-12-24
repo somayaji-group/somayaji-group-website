@@ -5,9 +5,9 @@ import FormHidden from '../../components/FormHidden.astro';
 const title = 'News & Events | SOMAYAJI Group';
 const description = 'Awards, press features, events and SOMAYAJI Nivedika, the corporate newsletter of SOMAYAJI Group.';
 const items = [
-  { type: 'Award', title: '"Innovative Entrepreneurship in IT" award', text: 'Our Managing Director received the "Innovative Entrepreneurship in IT" award from the Hon. Chief Minister, Shri Devendra Fadnavis.' },
-  { type: 'Press feature', title: 'Featured in "Safar Kamiyabi Ka"', text: 'SOMAYAJI was featured in "Safar Kamiyabi Ka", a 30-episode series by News World India and CSR Journal.' },
-  { type: 'Event', title: 'Gifting partner, IEA Awards, Thailand', text: 'SOMAYAJI Creatives served as the gifting partner for the IEA Awards in Thailand.' },
+  { type: 'Award', title: '"Innovative Entrepreneurship in IT" award', text: 'Our Managing Director received the "Innovative Entrepreneurship in IT" award from the Hon. Chief Minister, Shri Devendra Fadnavis.', video: 'VWo6agMSU9c', thumb: '/images/videos/cm-award.jpg', watch: 'Watch the award video' },
+  { type: 'Press feature', title: 'Featured in "Safar Kamiyabi Ka"', text: 'SOMAYAJI was featured in "Safar Kamiyabi Ka", a 30-episode series by News World India and CSR Journal.', video: 'g7C2v5ZBYaI', watch: 'Watch the episode' },
+  { type: 'Event', title: 'Gifting partner, IEA Awards, Thailand', text: 'SOMAYAJI Creatives served as the gifting partner for the IEA Awards in Thailand.', video: 'WrzwgoTwVog', watch: 'Watch the Zee Business interview' },
 ];
 ---
 <Base fullTitle={title} description={description}>
@@ -24,12 +24,20 @@ const items = [
     <div class="news">
       {items.map((n, i) => (
         <article class={i === 0 ? 'news-item hl' : 'news-item'}>
+          {n.video && (
+            <a class="vid-thumb news-vid" href={`https://www.youtube.com/watch?v=${n.video}`} rel="noopener" target="_blank" aria-label={`${n.watch} on YouTube (opens in a new tab)`}>
+              <img src={n.thumb || `/images/videos/${n.video}.jpg`} alt="" loading="lazy" width="640" height="360" />
+              <span class="vid-play" aria-hidden="true"></span>
+            </a>
+          )}
           <p class="tag">{n.type}</p>
           <h2>{n.title}</h2>
           <p>{n.text}</p>
+          {n.video && <p class="news-watch"><a href={`https://www.youtube.com/watch?v=${n.video}`} rel="noopener" target="_blank">{n.watch} ↗</a></p>}
         </article>
       ))}
     </div>
+    <p class="news-more"><a class="btn btn-orange" href="/media/videos/">More in Our story on film</a></p>
   </div>
 </section>
 <section class="s-white-band" id="nivedika">

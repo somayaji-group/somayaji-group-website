@@ -1,0 +1,47 @@
+---
+// Video thumbnails that open on our YouTube channel (no embedded players: the site's security policy blocks them).
+// Videos are listed in src/data/videos.json:
+//   "home": true   shows the video on the home page
+//   "big": ["home"] or ["media"]   shows it in a large tile on that page
+// Thumbnails are in /public/images/videos/<video id>.jpg, or set "thumb" to use another picture.
+import videos from '../data/videos.json';
+interface Props { page: 'home' | 'media'; }
+const { page } = Astro.props;
+const list = (videos as any[]).filter((v) => page !== 'home' || v.home);
+const big = list.filter((v) => v.big?.includes(page));
+const rest = list.filter((v) => !v.big?.includes(page));
+const watch = (id: string) => `https://www.youtube.com/watch?v=${id}`;
+---
+{page === 'media' && big.length > 0 && (
+  <div class="vids vids-pair">
+    {big.map((v) => (
+      <article class="vid vid-wide">
+        <a class="vid-thumb" href={watch(v.id)} rel="noopener" target="_blank" aria-label={`Watch ${v.title} on YouTube (opens in a new tab)`}>
+          <img src={v.thumb || `/images/videos/${v.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
+          <span class="vid-play" aria-hidden="true"></span>
+          <span class="vid-tag">{v.tag}</span>
+        </a>
+        <div class="vid-body">
+          <h3><a href={watch(v.id)} rel="noopener" target="_blank">{v.title}</a></h3>
+          <p>{v.text}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+)}
+<div class="vids">
+  {(page === 'home' ? list : rest).map((v) => (
+    <article class={page === 'home' && v.big?.includes('home') ? 'vid vid-big' : 'vid'}>
+      <a class="vid-thumb" href={watch(v.id)} rel="noopener" target="_blank" aria-label={`Watch ${v.title} on YouTube (opens in a new tab)`}>
+        <img src={v.thumb || `/images/videos/${v.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
+        <span class="vid-play" aria-hidden="true"></span>
+        <span class="vid-tag">{v.tag}</span>
+      </a>
+      <div class="vid-body">
+        <h3><a href={watch(v.id)} rel="noopener" target="_blank">{v.title}</a></h3>
+        <p>{v.text}</p>
+        {v.alt && <p class="vid-alt"><a href={watch(v.alt)} rel="noopener" target="_blank">{v.altLabel} ↗</a></p>}
+      </div>
+    </article>
+  ))}
+</div>
