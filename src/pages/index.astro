@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import FormHidden from '../components/FormHidden.astro';
 import Ecosystem from '../components/Ecosystem.astro';
+import VideoGrid from '../components/VideoGrid.astro';
 import site from '../data/site.json';
 import companies from '../data/companies.json';
 import leadership from '../data/leadership.json';
@@ -11,7 +12,7 @@ const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
 const bySlug = Object.fromEntries(companies.map((c) => [c.slug, c]));
 const lead = leadership[0] as any;
 const title = 'SOMAYAJI Group | One group. Every link of transformation.';
-const description = 'SOMAYAJI Group, founded in 2013 in Bengaluru: consulting, technology, marketplace services, branding and films, working as one system for financial institutions, with the SOMAYAJI Foundation giving back.';
+const description = 'SOMAYAJI Group, founded in 2013 in Bengaluru: banking technology, marketplace services, regulatory and legal technology, branding and films, working as one system for financial institutions, with the SOMAYAJI Foundation giving back.';
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization',
   name: site.name, url: 'https://somayaji-group.com/', foundingDate: '2013',
@@ -20,7 +21,7 @@ const org = {
   address: { '@type': 'PostalAddress', streetAddress: site.contact.addressLines[0], addressLocality: 'Bengaluru', postalCode: '560001', addressCountry: 'IN' },
   email: site.contact.email,
 };
-const ticker = ['Since 2013', '100+ clients', '500+ projects', '15+ awards and honours', 'ISO 27001', 'ISO 9001:2015', 'CMMI Level 3', 'Startup India recognised', 'Banking · Lending · Brands · Advisory', 'Bengaluru, India'];
+const ticker = ['Since 2013', '100+ clients', '500+ projects', '15+ awards and honours', 'ISO 27001', 'ISO 9001:2015', 'CMMI Level 3', 'Startup India recognised', 'Banking · Lending · Compliance · Brands', 'Bengaluru, India'];
 const serve = [
   ['Banks', 'Core banking, digital journeys, compliance and brand renewal.'],
   ['NBFCs', 'Lending platforms, collections, regulatory readiness and reach.'],
@@ -53,7 +54,7 @@ const moments = [
     <div class="gx-hero-copy">
       <p class="gx-kicker">SOMAYAJI Group · Est. 2013 · Bengaluru</p>
       <h1 id="hero-title">One group.<br /><span class="gx-grad">Every link</span> of transformation.</h1>
-      <p class="gx-sub">We build, we connect, we advise and we tell the story, as one system. Four specialist companies and a foundation, working together so the institutions we serve change for good.</p>
+      <p class="gx-sub">We build, we connect, we govern and we tell the story, as one system. Four specialist companies and a foundation, working together so the institutions we serve change for good.</p>
       <div class="gx-ctas">
         <a class="gx-btn" href="#loop">See how it connects</a>
         <a class="gx-btn ghost" href="#companies">Our companies</a>
@@ -75,7 +76,7 @@ const moments = [
     <h2 id="phil-title" class="gx-statement rv">We don't sell parts.<br />We <em>transform the whole.</em></h2>
     <div class="gx-phil-cols">
       <p class="rv">An institution does not change because it buys new software, a new logo or a consultant's report. It changes when strategy, technology, reach and reputation move together.</p>
-      <p class="rv">That is why SOMAYAJI is built as a group. Each company is a specialist. None works alone. Platforms are built on sound advice, they open new markets, and every change is explained with a story people trust.</p>
+      <p class="rv">That is why SOMAYAJI is built as a group. Each company is a specialist. None works alone. Platforms run the institution, open new markets and keep it compliant, and every change is explained with a story people trust.</p>
     </div>
   </div>
   <div class="gx-moments" aria-label="Moments from our journey">
@@ -176,6 +177,43 @@ const moments = [
   </div>
 </section>
 
+<!-- BRAND FILM AND ANTHEM -->
+<section class="gx-sec gx-anthem" aria-labelledby="anthem-title">
+  <div class="wrap gx-anthem-grid">
+    <a class="gx-anthem-film rv" href="https://www.youtube.com/watch?v=4o8qg3IZwh0" rel="noopener" target="_blank" aria-label="Watch Incarnate the Future, our brand film, on YouTube (opens in a new tab)">
+      <img src="/images/videos/4o8qg3IZwh0.jpg" alt="" loading="lazy" width="640" height="360" />
+      <span class="vid-play" aria-hidden="true"></span>
+      <span class="gx-anthem-cap"><b>Incarnate the Future</b> Our brand film by SOMAYAJI Creatives</span>
+    </a>
+    <div class="gx-anthem-text rv">
+      <p class="gx-kicker light">Brand film and anthem</p>
+      <h2 id="anthem-title" class="gx-h2 light">Incarnate <em>the future.</em></h2>
+      <p class="gx-anthem-sub">The SOMAYAJI Anthem</p>
+      <blockquote class="gx-lyrics">
+        <p>Dreams are meant to be real,<br />a name that lives for generations.</p>
+        <p>Let's build relations that stand the test of time,<br />satisfaction is the journey, not the destination.</p>
+        <p>A new game awaits us, 'cause we have a new world to build.</p>
+        <p class="gx-lyrics-end">Incarnate the future, join hands with SOMAYAJI!</p>
+      </blockquote>
+      <div class="gx-ctas">
+        <a class="gx-btn" href="https://soundcloud.com/krishna-somayaji/somayaji-anthem" rel="noopener" target="_blank">♪ Listen to the anthem</a>
+        <a class="gx-btn ghost light" href="https://www.youtube.com/watch?v=4o8qg3IZwh0" rel="noopener" target="_blank">Watch the brand film ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="gx-sec gx-sand" aria-labelledby="vid-title">
+  <div class="wrap">
+    <div class="gx-head2">
+      <div><p class="gx-kicker rv">Films and media</p><h2 id="vid-title" class="gx-h2 rv">Watch the group <em>in motion.</em></h2></div>
+      <a class="gx-btn ghost rv" href="/media/videos/">All videos</a>
+    </div>
+    <div class="rv"><VideoGrid home /></div>
+  </div>
+</section>
+
 <!-- WHO WE SERVE -->
 <section class="gx-sec gx-ivory" aria-labelledby="serve-title">
   <div class="wrap">
@@ -246,7 +284,7 @@ const moments = [
     <div>
       <p class="gx-kicker light">Let's talk</p>
       <h2 id="cta-title" class="gx-h2 light">Start anywhere. <em>We'll connect the rest.</em></h2>
-      <p class="gx-lede light">Tell us what you need: advice, a platform, a marketplace, a brand or a partnership. We'll bring in the right company and stay with you to the result.</p>
+      <p class="gx-lede light">Tell us what you need: a platform, a marketplace, compliance technology, a brand or a partnership. We'll bring in the right company and stay with you to the result.</p>
       <ul class="gx-contact">
         <li><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></li>
         <li><a href={`tel:${site.contact.phoneLink}`}>{site.contact.phone}</a></li>
@@ -264,7 +302,7 @@ const moments = [
         <label>Work email<input autocomplete="email" name="email" required="" type="email" /></label>
         <label>Phone<input autocomplete="tel" name="phone" required="" type="tel" /></label>
       </div>
-      <label>I'm interested in<select data-label="I'm interested in" name="interest"><option value="">Select</option><option>Technology and solutions (FinTECH)</option><option>OrangeFINNEX marketplace (TechSERV)</option><option>Consulting and regulatory advisory (RegTECH)</option><option>Branding and films (Creatives)</option><option>Partnership or white-label</option><option>SOMAYAJI Foundation</option><option>Something else</option></select></label>
+      <label>I'm interested in<select data-label="I'm interested in" name="interest"><option value="">Select</option><option>Technology and solutions (FinTECH)</option><option>OrangeFINNEX marketplace (TechSERV)</option><option>Regulatory and legal technology, OrangeLEGAL (RegTECH)</option><option>Branding and films (Creatives)</option><option>Partnership or white-label</option><option>SOMAYAJI Foundation</option><option>Something else</option></select></label>
       <label>Message <span class="opt">(optional)</span><textarea data-label="Message" name="message"></textarea></label>
       <label class="chk"><input name="consent" required="" type="checkbox" value="1" /><span>I agree that SOMAYAJI Group may contact me about my enquiry, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label>
       <button class="btn btn-orange" type="submit">Send enquiry</button>

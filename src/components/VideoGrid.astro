@@ -1,0 +1,26 @@
+---
+// Video thumbnails that open on our YouTube channel (no embedded players: the site's security policy blocks them).
+// Videos are listed in src/data/videos.json. Thumbnails are in /public/images/videos/<video id>.jpg.
+import videos from '../data/videos.json';
+// home: show only the videos marked "home": true (the home page).
+interface Props { home?: boolean; }
+const { home } = Astro.props;
+const list = (videos as any[]).filter((v) => !home || v.home);
+const watch = (id: string) => `https://www.youtube.com/watch?v=${id}`;
+---
+<div class="vids">
+  {list.map((v) => (
+    <article class={v.featured ? 'vid vid-big' : 'vid'}>
+      <a class="vid-thumb" href={watch(v.id)} rel="noopener" target="_blank" aria-label={`Watch ${v.title} on YouTube (opens in a new tab)`}>
+        <img src={`/images/videos/${v.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
+        <span class="vid-play" aria-hidden="true"></span>
+        <span class="vid-tag">{v.tag}</span>
+      </a>
+      <div class="vid-body">
+        <h3><a href={watch(v.id)} rel="noopener" target="_blank">{v.title}</a></h3>
+        <p>{v.text}</p>
+        {v.alt && <p class="vid-alt"><a href={watch(v.alt)} rel="noopener" target="_blank">{v.altLabel} ↗</a></p>}
+      </div>
+    </article>
+  ))}
+</div>

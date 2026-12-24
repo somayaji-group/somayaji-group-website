@@ -1,0 +1,26 @@
+---
+// Media > Videos. The list of videos is in src/data/videos.json (newest or most important first).
+// To add a video: add its YouTube id, title and text there, and save its thumbnail as /public/images/videos/<id>.jpg.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import VideoGrid from '../../components/VideoGrid.astro';
+import Cta from '../../components/Cta.astro';
+import site from '../../data/site.json';
+const title = 'Videos | SOMAYAJI Group';
+const description = 'Films, product videos and stories from SOMAYAJI Group: SOMAYAJI Films, brand films by SOMAYAJI Creatives, OrangeSUITE product videos and moments from our journey.';
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero crumb="Media" eyebrow="Videos" title="Stories worth" line2="watching."
+  sub="Films by SOMAYAJI Films, brand films and animation by SOMAYAJI Creatives, product videos and moments from our journey."
+  buttons={[{ label: 'Visit our YouTube channel ↗', href: site.social.youtube }]} />
+<section class="s-white">
+  <div class="wrap">
+    <VideoGrid />
+    <p class="micro x-mt24">Videos open on YouTube in a new tab.</p>
+  </div>
+</section>
+<Cta title="Want a film for" em="your brand?" text="SOMAYAJI Creatives makes brand films, corporate stories and animation, from script to screen."
+  buttons={[{ label: 'Talk to us', href: '/contact/#branding' }, { label: 'Branding services', href: '/services/branding/' }]} />
+</div>
+</Base>

@@ -3,8 +3,8 @@
   "name": "SOMAYAJI Group",
   "legalName": "[PLACEHOLDER: legal entity name, e.g. SOMAYAJI Group Pvt. Ltd.]",
   "tagline": "One group. Every link of transformation.",
-  "description": "SOMAYAJI Group is a banking and financial services group. Four specialist companies deliver technology platforms, services, branding and consulting for financial institutions.",
-  "footerBrief": "SOMAYAJI Group: four specialist companies that build, connect, advise and brand, and a foundation that gives back. Founded in Bengaluru in 2013.",
+  "description": "SOMAYAJI Group is a banking and financial services group. Four specialist companies deliver technology platforms, services, regulatory and legal technology, and branding for financial institutions.",
+  "footerBrief": "SOMAYAJI Group: four specialist companies that build, connect, govern and brand, and a foundation that gives back. Founded in Bengaluru in 2013.",
   "cin": "[PLACEHOLDER: CIN]",
   "contact": {
     "email": "cbt@somayaji-group.com",
@@ -18,7 +18,7 @@
   },
   "social": {
     "linkedin": "",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/@somayajigroup9834"
   },
   "certifications": [
     {
@@ -92,7 +92,7 @@
     {
       "label": "Companies",
       "title": "Four companies. One foundation.",
-      "text": "Advise, build, connect and brand: each company is one link of the SOMAYAJI loop.",
+      "text": "Build, connect, govern and brand: each company is one link of the SOMAYAJI loop.",
       "button": {
         "label": "Compare our companies",
         "href": "/about/companies/"
@@ -112,8 +112,8 @@
         },
         {
           "label": "SOMAYAJI RegTECH",
-          "desc": "Consulting and regulatory advisory",
-          "href": "/services/consulting/"
+          "desc": "Regulatory and legal technology",
+          "href": "/services/regtech/"
         },
         {
           "label": "SOMAYAJI Creatives",
@@ -180,6 +180,11 @@
           "href": "/services/branding/"
         },
         {
+          "label": "Regulatory & legal technology",
+          "desc": "Compliance, legal and governance on OrangeLEGAL",
+          "href": "/services/regtech/"
+        },
+        {
           "label": "Consulting",
           "desc": "Regulation and transformation advice",
           "href": "/services/consulting/"
@@ -200,6 +205,11 @@
           "label": "Blogs",
           "desc": "Insights for financial institutions",
           "href": "/media/blogs/"
+        },
+        {
+          "label": "Videos",
+          "desc": "Films, product videos and our story",
+          "href": "/media/videos/"
         },
         {
           "label": "e-Brochure",
@@ -240,7 +250,7 @@
     "heroEyebrow": "SOMAYAJI Group · Bengaluru · Since 2013",
     "heroTitle": "Technology, brands and advice",
     "heroTitleLine2": "built for long-term impact.",
-    "heroText": "SOMAYAJI Group is a family of specialist companies. We build banking technology, craft brands, advise leaders and give back through the SOMAYAJI Foundation. One group, one standard of care.",
+    "heroText": "SOMAYAJI Group is a family of specialist companies. We build banking technology, strengthen compliance and governance, craft brands and give back through the SOMAYAJI Foundation. One group, one standard of care.",
     "trust": [
       {
         "value": "2013",
@@ -261,7 +271,7 @@
     ]
   },
   "about": {
-    "vision": "To be a globally respected financial services group, uniting technology, advisory and creative excellence in one ecosystem.",
+    "vision": "To be a globally respected financial services group, uniting technology, governance and creative excellence in one ecosystem.",
     "mission": "To build platforms, brands and advice that help institutions transform with confidence.",
     "values": [
       {

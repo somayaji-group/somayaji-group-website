@@ -36,7 +36,7 @@
       },
       {
         "to": "regtech",
-        "text": "Works with RegTECH so technology follows a sound, compliant plan."
+        "text": "Works with RegTECH so legal and compliance work runs on the same platform."
       }
     ],
     "delivers": [
@@ -100,57 +100,57 @@
     "slug": "regtech",
     "name": "SOMAYAJI RegTECH",
     "legalName": "SOMAYAJI RegTECH",
-    "role": "Consulting & regulatory advisory",
-    "step": "Advise",
-    "tagline": "Clarity before change.",
-    "summary": "Consulting and regulatory advisory for banks, NBFCs and financial institutions: where you stand, what regulators expect, and the roadmap to get there.",
+    "role": "Regulatory & legal technology",
+    "step": "Govern",
+    "tagline": "The backbone of a compliant institution.",
+    "summary": "Regulatory and legal technology for banks, NBFCs and financial institutions. With OrangeLEGAL, every case, contract, policy, approval and compliance obligation is managed on one secure, auditable platform.",
     "intro": [
-      "SOMAYAJI RegTECH is the advisory arm of the group. It helps boards and leadership teams of banks, co-operative banks, NBFCs and other financial institutions make sound decisions about regulation, risk, technology and growth.",
-      "Rather than recommending a product, RegTECH studies how an institution really works, compares it with what regulators and the market expect, and builds a clear, prioritised roadmap. Because the group also builds technology and brands, that roadmap can be carried through to working systems and visible change."
+      "SOMAYAJI RegTECH is the regulatory technology company of the group. It gives financial institutions the systems they need to manage legal work, compliance and governance with confidence, instead of through files, spreadsheets and email chains.",
+      "At its heart is OrangeLEGAL, working with OrangeECM for documents and OrangeEOFFICE for approvals. Together they give legal, compliance and audit teams one place to track every case, contract, policy and regulatory obligation, so the institution stays transparent, accountable and ready for inspection."
     ],
     "offerings": [
       {
-        "title": "Regulatory advisory",
-        "text": "Readiness for new directions and norms, gap assessments, and support in preparing for inspections and audits."
+        "title": "OrangeLEGAL",
+        "text": "Legal case and litigation management: case registration, hearings, documents, status and reporting, with legal and operations teams working from the same record."
       },
       {
-        "title": "Policy and documentation",
-        "text": "Clear, practical policies for credit, KYC and AML, IT and information security, outsourcing and grievance redressal."
+        "title": "Compliance tracking",
+        "text": "Every regulatory obligation, circular and deadline tracked, with owners, evidence and reporting support, so nothing is missed."
       },
       {
-        "title": "Risk and governance",
-        "text": "Risk frameworks, internal controls and board reporting that give leadership a true picture."
+        "title": "Contracts and agreements",
+        "text": "Contract and vendor agreement records, renewals and obligations in one secure repository."
       },
       {
-        "title": "Digital transformation strategy",
-        "text": "Technology roadmaps, requirement studies, RFP preparation, vendor evaluation and programme governance."
+        "title": "Policy governance and approvals",
+        "text": "Policies, notes and approvals routed digitally through multi-level workflows, with a full audit trail."
       },
       {
-        "title": "Process and operating model",
-        "text": "Leaner processes, clearer roles and better controls across branches and head office."
+        "title": "Audit and regulatory documentation",
+        "text": "Audit observations, inspection records and regulatory filings organised, versioned and ready to share."
       },
       {
-        "title": "Training and capacity building",
-        "text": "Workshops for boards, management and staff on regulation, risk and digital change."
+        "title": "Secure document governance",
+        "text": "A central repository with classification, version control and controlled sharing for legal and compliance records."
       }
     ],
     "links": [
       {
         "to": "fintech",
-        "text": "Its roadmaps are turned into working platforms by FinTECH."
+        "text": "Built on OrangeSUITE, so legal and compliance work sits on the same platform as operations and lending."
       },
       {
-        "to": "creatives",
-        "text": "Helps the institution explain the change to its people and customers."
+        "to": "techserv",
+        "text": "Keeps partner, lender and marketplace agreements organised and compliant."
       }
     ],
     "delivers": [
-      "Regulatory advisory",
-      "Transformation strategy",
-      "Risk and governance"
+      "OrangeLEGAL",
+      "Compliance management",
+      "Governance workflows"
     ],
     "url": "",
-    "page": "/services/consulting/"
+    "page": "/services/regtech/"
   },
   {
     "slug": "creatives",
@@ -189,7 +189,7 @@
       },
       {
         "to": "regtech",
-        "text": "Communicates transformation so people understand and accept it."
+        "text": "Turns policies and compliance changes into communication people understand."
       }
     ],
     "delivers": [
