@@ -3,7 +3,7 @@
 // Videos are listed in src/data/videos.json:
 //   "home": true   shows the video on the home page
 //   "big": ["home"] or ["media"]   shows it in a large tile on that page
-// Thumbnails are in /public/images/videos/<video id>.jpg.
+// Thumbnails are in /public/images/videos/<video id>.jpg, or set "thumb" to use another picture.
 import videos from '../data/videos.json';
 interface Props { page: 'home' | 'media'; }
 const { page } = Astro.props;
@@ -17,7 +17,7 @@ const watch = (id: string) => `https://www.youtube.com/watch?v=${id}`;
     {big.map((v) => (
       <article class="vid vid-wide">
         <a class="vid-thumb" href={watch(v.id)} rel="noopener" target="_blank" aria-label={`Watch ${v.title} on YouTube (opens in a new tab)`}>
-          <img src={`/images/videos/${v.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
+          <img src={v.thumb || `/images/videos/${v.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
           <span class="vid-play" aria-hidden="true"></span>
           <span class="vid-tag">{v.tag}</span>
         </a>
@@ -33,7 +33,7 @@ const watch = (id: string) => `https://www.youtube.com/watch?v=${id}`;
   {(page === 'home' ? list : rest).map((v) => (
     <article class={page === 'home' && v.big?.includes('home') ? 'vid vid-big' : 'vid'}>
       <a class="vid-thumb" href={watch(v.id)} rel="noopener" target="_blank" aria-label={`Watch ${v.title} on YouTube (opens in a new tab)`}>
-        <img src={`/images/videos/${v.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
+        <img src={v.thumb || `/images/videos/${v.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
         <span class="vid-play" aria-hidden="true"></span>
         <span class="vid-tag">{v.tag}</span>
       </a>

@@ -239,3 +239,18 @@
 .gx-anthem-lede{margin-top:16px;color:rgba(255,255,255,.82);font-size:17px;line-height:1.6}
 .gx-loop strong{white-space:nowrap}
 @media (max-width:600px){.gx-anthem-cap{display:none}.gx-anthem-film .vid-play{width:72px;height:72px;margin:-36px 0 0 -36px}.gx-anthem-film .vid-play::before{left:29px;top:22px;border-width:14px 0 14px 22px}}
+/* Brand film and anthem: light background */
+.gx-anthem{background:radial-gradient(60% 80% at 95% 0%,rgba(253,135,27,.22),transparent 60%),radial-gradient(50% 70% at 0% 100%,rgba(253,135,27,.14),transparent 60%),#fbf3e8;color:var(--ink)}
+.gx-anthem-film{box-shadow:0 30px 60px rgba(120,60,10,.22)}
+.gx-anthem-film::after{background:linear-gradient(180deg,transparent 62%,rgba(0,0,0,.55))}
+.gx-anthem-lede{color:#4a4239}
+.gx-anthem-sub{color:#c45a0a}
+.gx-lyrics{color:#2a2420}
+.gx-lyrics-end{color:#c45a0a}
+/* Recognition with videos (home) */
+.gx-awards-2{grid-template-columns:repeat(2,1fr)}
+.gx-award-vid{position:relative;display:block}
+.gx-award-vid img{height:300px}
+.gx-award-watch{margin-top:12px}
+.gx-award-watch a{color:#b84a06;font-weight:700;text-decoration:none}
+@media (max-width:600px){.gx-awards-2{grid-template-columns:1fr}.gx-award-vid img{height:220px}}

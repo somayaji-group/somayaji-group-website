@@ -1,7 +1,7 @@
 [
   {
     "id": "g7C2v5ZBYaI",
-    "title": "Safar Kamiyabi Ka, Episode 7",
+    "title": "\"Safar Kamiyabi Ka\", Episode 7",
     "tag": "Interview",
     "text": "Our MD shares his journey, the group's initiatives and his vision, in the series by News World India and CSR Journal.",
     "home": false,
@@ -11,13 +11,14 @@
   },
   {
     "id": "VWo6agMSU9c",
-    "title": "Recognised for innovation in IT",
+    "title": "\"Innovative Entrepreneurship in IT\" award",
     "tag": "Award",
-    "text": "Our MD speaks to the media after receiving the \"Innovative Entrepreneurship in IT\" award.",
+    "text": "Presented to our Managing Director, Krishna Somayaji, by the Hon. Chief Minister of Maharashtra, Shri Devendra Fadnavis. Watch him speak to the media about the award.",
     "home": false,
     "big": [
       "media"
-    ]
+    ],
+    "thumb": "/images/videos/cm-award.jpg"
   },
   {
     "id": "3Znd2F7KKz0",

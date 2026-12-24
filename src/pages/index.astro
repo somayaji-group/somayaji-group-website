@@ -73,13 +73,13 @@ const serve = [
 <section class="gx-sec gx-anthem" aria-labelledby="anthem-title">
   <div class="wrap gx-anthem-grid">
     <a class="gx-anthem-film rv" href="https://www.youtube.com/watch?v=4o8qg3IZwh0" rel="noopener" target="_blank" aria-label="Watch Incarnate the Future, our brand film, on YouTube (opens in a new tab)">
-      <img src="/images/videos/4o8qg3IZwh0.jpg" alt="" loading="lazy" width="640" height="360" />
+      <img src="/images/videos/incarnate-the-future-bright.jpg" alt="" loading="lazy" width="640" height="360" />
       <span class="vid-play" aria-hidden="true"></span>
       <span class="gx-anthem-cap"><b>Incarnate the Future</b> Our brand film by SOMAYAJI Creatives</span>
     </a>
     <div class="gx-anthem-text rv">
-      <p class="gx-kicker light">The SOMAYAJI brand</p>
-      <h2 id="anthem-title" class="gx-h2 light">Incarnate <em>the future.</em></h2>
+      <p class="gx-kicker">The SOMAYAJI brand</p>
+      <h2 id="anthem-title" class="gx-h2">Incarnate <em>the future.</em></h2>
       <p class="gx-anthem-lede">SOMAYAJI is more than a company name. It is a promise of trust, built over three decades of work with banks and financial institutions. Our brand stands for long relationships, honest work and ideas that make institutions stronger for the next generation.</p>
       <p class="gx-anthem-lede">"Incarnate the future" is how we work: we do not wait for the future, we help our clients build it. Our anthem says it in our own words.</p>
       <p class="gx-anthem-sub">The SOMAYAJI Anthem</p>
@@ -91,7 +91,7 @@ const serve = [
       </blockquote>
       <div class="gx-ctas">
         <a class="gx-btn" href="https://soundcloud.com/krishna-somayaji/somayaji-anthem" rel="noopener" target="_blank">♪ Listen to the anthem</a>
-        <a class="gx-btn ghost light" href="https://www.youtube.com/watch?v=4o8qg3IZwh0" rel="noopener" target="_blank">Watch the brand film ↗</a>
+        <a class="gx-btn ghost" href="https://www.youtube.com/watch?v=4o8qg3IZwh0" rel="noopener" target="_blank">Watch the brand film ↗</a>
       </div>
     </div>
   </div>
@@ -178,8 +178,16 @@ const serve = [
       <div><p class="gx-kicker rv">Achievements and recognition</p><h2 id="rec-title" class="gx-h2 rv">Recognised by leaders, <em>industry and media.</em></h2></div>
       <a class="gx-btn ghost rv" href="/media/news-events/">News and events</a>
     </div>
-    <div class="gx-awards">
-      {site.about.recognition.map((r: any) => <article class="rv">{r.image && <img class={r.imageFit === 'contain' ? 'fit' : undefined} src={r.image} alt={r.imageAlt || ''} loading="lazy" />}<div><h3>{r.title}</h3><p>{r.text}</p></div></article>)}
+    <div class="gx-awards gx-awards-2">
+      {site.about.recognition.filter((r: any) => r.video).map((r: any) => (
+        <article class="rv">
+          <a class="gx-award-vid" href={r.video} rel="noopener" target="_blank" aria-label={`Watch the video: ${r.title} (opens YouTube in a new tab)`}>
+            <img src={r.image} alt={r.imageAlt || ''} loading="lazy" />
+            <span class="vid-play" aria-hidden="true"></span>
+          </a>
+          <div><h3>{r.title}</h3><p>{r.text}</p><p class="gx-award-watch"><a href={r.video} rel="noopener" target="_blank">Watch the video ↗</a></p></div>
+        </article>
+      ))}
     </div>
     <div class="gx-certs rv">
       {site.certifications.map((c) => <div><strong>{c.name}</strong><span>{c.text}</span></div>)}
