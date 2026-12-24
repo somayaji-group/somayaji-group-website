@@ -1,14 +1,98 @@
 [
-  { "id": "3Znd2F7KKz0", "title": "Sunehara – The Golden", "tag": "SOMAYAJI Films", "text": "A musical short film featuring Sunidhi Chauhan and Krishna Somayaji. Watched more than 49,000 times.", "featured": true, "home": true },
-  { "id": "4o8qg3IZwh0", "title": "Incarnate the Future", "tag": "Brand film", "text": "Our brand film by SOMAYAJI Creatives: the identity and vision of the SOMAYAJI Group." },
-  { "id": "kgZhmqgcuek", "title": "Jhonka Hawa Ka", "tag": "Music video", "text": "A musical short by SOMAYAJI Creatives, sung by Sunidhi Chauhan, promoting national interests.", "home": true },
-  { "id": "g7C2v5ZBYaI", "title": "Safar Kamiyabi Ka, Episode 7", "tag": "Interview", "text": "Our MD shares his journey, the group's initiatives and his vision, in the series by News World India and CSR Journal.", "home": true },
-  { "id": "VWo6agMSU9c", "title": "Recognised for innovation in IT", "tag": "Award", "text": "Our MD speaks to the media after receiving the \"Innovative Entrepreneurship in IT\" award.", "home": true },
-  { "id": "WrzwgoTwVog", "title": "Zee Business at the IEA Awards, Thailand", "tag": "Interview", "text": "Krishna Somayaji on the company's journey, where SOMAYAJI Creatives was the gifting partner.", "home": true },
-  { "id": "Cmc8QSwg1HM", "title": "Sunidhi Chauhan on Jhonka Hawa Ka", "tag": "Behind the music", "text": "The singer on recording the song with SOMAYAJI Creatives.", "home": true },
-  { "id": "u_o9LjQensg", "title": "The making of Sunehara", "tag": "Behind the scenes", "text": "How the Sunehara song came together, from the studio to the screen." },
-  { "id": "p9UiX-aFi64", "title": "Your friend since 1907", "tag": "Brand film", "text": "A film by SOMAYAJI Creatives for a co-operative bank with more than a century of service." },
-  { "id": "lujurhj7exA", "title": "OrangeDESK, explained", "tag": "Product", "text": "A short presentation of OrangeDESK, the helpdesk and grievance platform in OrangeSUITE. Also in Hindi.", "alt": "uhSr2Xo15VU", "altLabel": "Watch in Hindi" },
-  { "id": "aMQVWILcUTI", "title": "The SOMAYAJI Group inauguration", "tag": "Our story", "text": "Moments from the day the SOMAYAJI Group was inaugurated." },
-  { "id": "WqQK_ApQI-U", "title": "Bindi and Tilak: symbols of unity", "tag": "Animation", "text": "An animated film by SOMAYAJI Creatives for International Bindi and Tilak Day." }
+  {
+    "id": "g7C2v5ZBYaI",
+    "title": "Safar Kamiyabi Ka, Episode 7",
+    "tag": "Interview",
+    "text": "Our MD shares his journey, the group's initiatives and his vision, in the series by News World India and CSR Journal.",
+    "home": false,
+    "big": [
+      "media"
+    ]
+  },
+  {
+    "id": "VWo6agMSU9c",
+    "title": "Recognised for innovation in IT",
+    "tag": "Award",
+    "text": "Our MD speaks to the media after receiving the \"Innovative Entrepreneurship in IT\" award.",
+    "home": false,
+    "big": [
+      "media"
+    ]
+  },
+  {
+    "id": "3Znd2F7KKz0",
+    "title": "Sunehara – The Golden",
+    "tag": "SOMAYAJI Films",
+    "text": "A musical short film featuring Sunidhi Chauhan and Krishna Somayaji. Watched more than 49,000 times.",
+    "home": true,
+    "big": [
+      "home"
+    ]
+  },
+  {
+    "id": "4o8qg3IZwh0",
+    "title": "Incarnate the Future",
+    "tag": "Brand film",
+    "text": "Our brand film by SOMAYAJI Creatives: the identity and vision of the SOMAYAJI Group.",
+    "home": false,
+    "big": []
+  },
+  {
+    "id": "kgZhmqgcuek",
+    "title": "Jhonka Hawa Ka",
+    "tag": "Music video",
+    "text": "A musical short by SOMAYAJI Creatives, sung by Sunidhi Chauhan, promoting national interests.",
+    "home": true,
+    "big": []
+  },
+  {
+    "id": "WrzwgoTwVog",
+    "title": "Zee Business at the IEA Awards, Thailand",
+    "tag": "Interview",
+    "text": "Krishna Somayaji on the company's journey, where SOMAYAJI Creatives was the gifting partner.",
+    "home": false,
+    "big": []
+  },
+  {
+    "id": "Cmc8QSwg1HM",
+    "title": "Sunidhi Chauhan on Jhonka Hawa Ka",
+    "tag": "Behind the music",
+    "text": "The singer on recording the song with SOMAYAJI Creatives.",
+    "home": true,
+    "big": []
+  },
+  {
+    "id": "u_o9LjQensg",
+    "title": "The making of Sunehara",
+    "tag": "Behind the scenes",
+    "text": "How the Sunehara song came together, from the studio to the screen.",
+    "home": false,
+    "big": []
+  },
+  {
+    "id": "p9UiX-aFi64",
+    "title": "Your friend since 1907",
+    "tag": "Brand film",
+    "text": "A film by SOMAYAJI Creatives for a co-operative bank with more than a century of service.",
+    "home": false,
+    "big": []
+  },
+  {
+    "id": "lujurhj7exA",
+    "title": "OrangeDESK, explained",
+    "tag": "Product",
+    "text": "A short presentation of OrangeDESK, the helpdesk and grievance platform in OrangeSUITE. Also in Hindi.",
+    "alt": "uhSr2Xo15VU",
+    "altLabel": "Watch in Hindi",
+    "home": false,
+    "big": []
+  },
+  {
+    "id": "aMQVWILcUTI",
+    "title": "The SOMAYAJI Group inauguration",
+    "tag": "Our story",
+    "text": "Moments from the day the SOMAYAJI Group was inaugurated.",
+    "home": false,
+    "big": []
+  }
 ]

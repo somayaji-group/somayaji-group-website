@@ -1323,3 +1323,11 @@ main .nums div+div{border-left-color:#e7ddd0}
 @media (max-width:900px){.vids{grid-template-columns:1fr 1fr}.vid-big{grid-column:1/-1;grid-row:auto}}
 @media (max-width:600px){.vids{grid-template-columns:1fr}}
 .vid-big .vid-thumb{aspect-ratio:auto;flex:1;min-height:300px}
+.vids-pair{grid-template-columns:1fr 1fr}
+.vid-wide .vid-body h3{font-size:28px}
+.news-vid{margin:-36px -36px 24px;border-radius:28px 28px 0 0}
+.news-watch{margin-top:auto;padding-top:16px}
+.news-watch a{color:#b84a06;font-weight:700;text-decoration:none}
+.news-more{margin-top:32px;text-align:center}
+@media (max-width:600px){.vids-pair{grid-template-columns:1fr}}
+.news:has(.news-vid){margin-top:48px}
