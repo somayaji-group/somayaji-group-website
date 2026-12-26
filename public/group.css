@@ -302,3 +302,18 @@
 .tg-core-t{font:800 13px var(--sans);fill:#fff;letter-spacing:.12em}
 .gx-co-links p{font-size:15.5px}
 .gx-cos{grid-auto-rows:1fr}
+/* Companies graphic in motion: the Foundation ring turns slowly, the four companies
+   gently draw together and apart, and the SOMAYAJI Group centre glows.
+   Switched off for visitors who ask for reduced motion (see styles.css). */
+.tg-ring{transform-box:view-box;transform-origin:300px 300px;animation:tg-spin 60s linear infinite}
+.tg-c{transform-box:view-box;animation:tg-breathe 6s ease-in-out infinite}
+.tg-c:nth-of-type(2){transform-origin:300px 300px;--dx:-6px;--dy:-6px}
+.tg-c:nth-of-type(3){transform-origin:300px 300px;--dx:6px;--dy:-6px;animation-delay:-1.5s}
+.tg-c:nth-of-type(4){transform-origin:300px 300px;--dx:6px;--dy:6px;animation-delay:-3s}
+.tg-c:nth-of-type(5){transform-origin:300px 300px;--dx:-6px;--dy:6px;animation-delay:-4.5s}
+.tg-core{transform-box:view-box;transform-origin:300px 300px;animation:tg-pulse 3s ease-in-out infinite}
+.tg-p{animation:tg-fade 6s ease-in-out infinite}
+@keyframes tg-spin{to{rotate:360deg}}
+@keyframes tg-breathe{0%,100%{translate:0 0;fill-opacity:.13}50%{translate:var(--dx) var(--dy);fill-opacity:.2}}
+@keyframes tg-pulse{0%,100%{scale:1;filter:drop-shadow(0 0 0 rgba(253,135,27,0))}50%{scale:1.08;filter:drop-shadow(0 0 12px rgba(253,135,27,.55))}}
+@keyframes tg-fade{0%,100%{opacity:1}50%{opacity:.65}}
