@@ -68,9 +68,29 @@
           "href": "/about/"
         },
         {
-          "label": "Leadership",
+          "label": "Purpose, vision and values",
+          "desc": "Why we exist and what we stand for",
+          "href": "/about/#purpose"
+        },
+        {
+          "label": "Why SOMAYAJI",
+          "desc": "Built for long-term impact",
+          "href": "/about/#why"
+        },
+        {
+          "label": "Governance & leadership",
           "desc": "Led by domain experts",
           "href": "/about/leadership/"
+        },
+        {
+          "label": "Our ecosystem",
+          "desc": "Platforms, consulting, branding and CSR",
+          "href": "/about/ecosystem/"
+        },
+        {
+          "label": "Brand SOMAYAJI",
+          "desc": "Our brand story, film and anthem",
+          "href": "/about/brand/"
         },
         {
           "label": "Our companies",
@@ -141,13 +161,6 @@
           "brand": true,
           "desc": "Runs the institution",
           "href": "https://www.somayaji-fintech.com/platform/orangeone/",
-          "external": true
-        },
-        {
-          "label": "OrangeCREDOS",
-          "brand": true,
-          "desc": "Powers lending, end to end",
-          "href": "https://www.somayaji-fintech.com/platform/orangecredos/",
           "external": true
         },
         {

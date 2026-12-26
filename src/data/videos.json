@@ -31,11 +31,11 @@
     ]
   },
   {
-    "id": "4o8qg3IZwh0",
-    "title": "Incarnate the Future",
-    "tag": "Brand film",
-    "text": "Our brand film by SOMAYAJI Creatives: the identity and vision of the SOMAYAJI Group.",
-    "home": false,
+    "id": "WrzwgoTwVog",
+    "title": "Zee Business at the IEA Awards, Thailand",
+    "tag": "Interview",
+    "text": "Krishna Somayaji on the company's journey, where SOMAYAJI Creatives was the gifting partner.",
+    "home": true,
     "big": []
   },
   {
@@ -47,19 +47,11 @@
     "big": []
   },
   {
-    "id": "WrzwgoTwVog",
-    "title": "Zee Business at the IEA Awards, Thailand",
-    "tag": "Interview",
-    "text": "Krishna Somayaji on the company's journey, where SOMAYAJI Creatives was the gifting partner.",
-    "home": false,
-    "big": []
-  },
-  {
     "id": "Cmc8QSwg1HM",
     "title": "Sunidhi Chauhan on Jhonka Hawa Ka",
     "tag": "Behind the music",
     "text": "The singer on recording the song with SOMAYAJI Creatives.",
-    "home": true,
+    "home": false,
     "big": []
   },
   {
@@ -71,10 +63,18 @@
     "big": []
   },
   {
-    "id": "p9UiX-aFi64",
-    "title": "Your friend since 1907",
+    "id": "4o8qg3IZwh0",
+    "title": "Incarnate the Future",
     "tag": "Brand film",
-    "text": "A film by SOMAYAJI Creatives for a co-operative bank with more than a century of service.",
+    "text": "Our brand film by SOMAYAJI Creatives: the identity and vision of the SOMAYAJI Group.",
+    "home": false,
+    "big": []
+  },
+  {
+    "id": "aMQVWILcUTI",
+    "title": "The SOMAYAJI Group inauguration",
+    "tag": "Our story",
+    "text": "Moments from the day the SOMAYAJI Group was inaugurated.",
     "home": false,
     "big": []
   },
@@ -89,10 +89,10 @@
     "big": []
   },
   {
-    "id": "aMQVWILcUTI",
-    "title": "The SOMAYAJI Group inauguration",
-    "tag": "Our story",
-    "text": "Moments from the day the SOMAYAJI Group was inaugurated.",
+    "id": "p9UiX-aFi64",
+    "title": "Your friend since 1907",
+    "tag": "Brand film",
+    "text": "A film by SOMAYAJI Creatives for a co-operative bank with more than a century of service.",
     "home": false,
     "big": []
   }
