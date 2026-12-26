@@ -3,7 +3,7 @@
 // Posters are in /public/images/concerts/. Replace or add posters there when real concerts are announced.
 import Base from '../layouts/Base.astro';
 const title = 'SOMAYAJI Concerts | Coming soon | SOMAYAJI Group';
-const description = 'SOMAYAJI Concerts: a celebration of Indian classical music and dance. Coming soon.';
+const description = 'SOMAYAJI Concerts: our initiative to celebrate, preserve and share India\'s classical music and dance, bringing masters and young talent to one stage. Coming soon.';
 const posters = [
   ['kathak', 'Kathak: the spin of a story'],
   ['tabla', 'Tabla: the heartbeat of a raag'],
@@ -19,8 +19,13 @@ const posters = [
     <div class="concerts-head">
       <p class="hero-eyebrow">SOMAYAJI Concerts</p>
       <h1>Music. Dance. <em>Heritage.</em></h1>
-      <p class="sub">A celebration of India's classical music and dance, from the SOMAYAJI family. Our culture is part of who we are, and we look forward to sharing it with you.</p>
+      <p class="sub">SOMAYAJI Concerts is our initiative to celebrate, preserve and share India's classical music and dance. We will bring great masters and young talent to one stage, so that more people can experience this living heritage, and more young artists can find their audience.</p>
       <p class="concerts-soon">Coming soon</p>
+    </div>
+    <div class="concerts-pillars">
+      <div><h2>Preserve</h2><p>Keep India's classical traditions alive for the next generation, from Hindustani and Carnatic music to Bharatanatyam, Kathak and Odissi.</p></div>
+      <div><h2>Promote</h2><p>Give established masters and young, upcoming artists a stage worthy of their art.</p></div>
+      <div><h2>Share</h2><p>Bring classical performances closer to new audiences, in Bengaluru and beyond.</p></div>
     </div>
     <div class="concerts-wall">
       {posters.map(([f, alt]) => <img src={`/images/concerts/${f}.svg`} alt={`Poster: ${alt}`} width="600" height="800" loading="lazy" />)}
