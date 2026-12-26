@@ -16,10 +16,10 @@ const showCin = !site.cin.includes('PLACEHOLDER');
         <p class="foot-brief">{site.footerBrief}</p>
         <div class="foot-certs">{site.certifications.map((x) => <span>{x.name}</span>)}</div>
       </div>
-      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/leadership/">Leadership</a></li><li><a href="/about/brand/">Brand SOMAYAJI</a></li><li><a href="/about/foundation/">Foundation (CSR)</a></li><li><a href="/about/career/">Career</a></li></ul></div>
-      <div><h4>Solutions</h4><ul><li><a href="/solutions/">OrangeSUITE</a></li><li><a href="https://www.somayaji-fintech.com/platform/orangeone/" rel="noopener">OrangeONE ↗</a></li><li><a href="https://www.somayaji-techserv.com/" rel="noopener">OrangeFINNEX ↗</a></li></ul></div>
-      <div><h4>Services</h4><ul><li><a href="/services/digital-lending/">Digital lending</a></li><li><a href="/services/digital-marketplace/">Digital marketplace</a></li><li><a href="/services/branding/">Branding</a></li><li><a href="/services/regtech/">Regulatory &amp; legal tech</a></li><li><a href="/services/consulting/">Consulting</a></li></ul></div>
-      <div><h4>Ecosystem</h4><ul><li><a href="/ecosystem/">Our ecosystem</a></li>
+      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/leadership/">Leadership</a></li><li><a href="/about/foundation/">Foundation (CSR)</a></li><li><a href="/about/career/">Career</a></li><li><a href="/brand/">Brand SOMAYAJI</a></li><li><a href="/concerts/">SOMAYAJI Concerts</a></li></ul></div>
+      <div><h4>Ecosystem</h4><ul><li><a href="/ecosystem/">OrangeSUITE</a></li><li><a href="https://www.somayaji-fintech.com/platform/orangeone/" rel="noopener">OrangeONE ↗</a></li><li><a href="https://www.somayaji-fintech.com/platform/orangecredos/" rel="noopener">OrangeCREDOS ↗</a></li><li><a href="https://www.somayaji-techserv.com/" rel="noopener">OrangeFINNEX ↗</a></li><li><a href="/services/regtech/">OrangeLEGAL</a></li><li><a href="/services/consulting/">OrangeSAGE</a></li><li><a href="/services/branding/">OrangeTRANSFORM</a></li><li><a href="/about/foundation/">OrangeIMPACT</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="/services/digital-lending/">Digital lending</a></li><li><a href="/services/digital-marketplace/">Digital marketplace</a></li><li><a href="/services/regtech/">Regulatory &amp; legal tech</a></li><li><a href="/services/consulting/">Consulting</a></li><li><a href="/services/branding/">Branding</a></li></ul></div>
+      <div><h4>Our companies</h4><ul><li><a href="/companies/">All companies</a></li>
         {companies.map((g) => <li><a href={g.page} rel={g.url ? 'noopener' : undefined}>{g.name}{g.url && ' ↗'}</a></li>)}
         <li><a href="/about/foundation/">SOMAYAJI Foundation</a></li>
       </ul></div>

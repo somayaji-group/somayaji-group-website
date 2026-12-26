@@ -29,16 +29,6 @@
         "text": "100+ ready integrations for KYC, bureau, bank statements, payments and core systems."
       }
     ],
-    "links": [
-      {
-        "to": "techserv",
-        "text": "Takes institutions to new borrowers through the OrangeFINNEX marketplace."
-      },
-      {
-        "to": "regtech",
-        "text": "Works with RegTECH so legal and compliance work runs on the same platform."
-      }
-    ],
     "delivers": [
       "OrangeSUITE",
       "OrangeONE",
@@ -75,16 +65,6 @@
       {
         "title": "Point-of-sale credit",
         "text": "Finance options for merchants and dealers to offer their customers at checkout."
-      }
-    ],
-    "links": [
-      {
-        "to": "fintech",
-        "text": "Uses the group's lending technology and integrations."
-      },
-      {
-        "to": "creatives",
-        "text": "Builds trust in the marketplace with clear communication."
       }
     ],
     "delivers": [
@@ -134,16 +114,6 @@
         "text": "A central repository with classification, version control and controlled sharing for legal and compliance records."
       }
     ],
-    "links": [
-      {
-        "to": "fintech",
-        "text": "Built on OrangeSUITE, so legal and compliance work sits on the same platform as operations and lending."
-      },
-      {
-        "to": "techserv",
-        "text": "Keeps partner, lender and marketplace agreements organised and compliant."
-      }
-    ],
     "delivers": [
       "OrangeLEGAL",
       "Compliance management",
@@ -180,16 +150,6 @@
       {
         "title": "SOMAYAJI Films",
         "text": "Commercial films, brand films and corporate stories, from script to screen."
-      }
-    ],
-    "links": [
-      {
-        "to": "fintech",
-        "text": "Brands and launches the group's platforms."
-      },
-      {
-        "to": "regtech",
-        "text": "Turns policies and compliance changes into communication people understand."
       }
     ],
     "delivers": [

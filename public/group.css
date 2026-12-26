@@ -269,3 +269,58 @@
 .gx-ctas{flex-wrap:wrap}
 .gx-found-one img{max-width:460px;justify-self:end}
 .gx-found-one .gx-btn{margin-top:26px}
+/* Home: "Our ecosystem" introduction */
+.gx-suite{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.gx-suite a{display:flex;flex-direction:column;gap:6px;padding:24px 24px 22px;border-radius:20px;background:#fff;border:1px solid #eadfce;text-decoration:none;color:#141210;transition:border-color .2s,translate .3s,box-shadow .3s}
+.gx-suite a:hover{border-color:#fd871b;translate:0 -3px;box-shadow:0 16px 36px rgba(20,18,16,.08)}
+.gx-suite strong{font-size:22px;font-weight:600}.gx-suite strong b{font-weight:800;color:#c85f08}
+.gx-suite span{color:#5c5248;font-size:15px}
+.gx-suite a:first-child{background:#141210;border-color:#141210;color:#fff}
+.gx-suite a:first-child span{color:#d9cfc4}.gx-suite a:first-child strong b{color:#fd871b}
+@media (max-width:1000px){.gx-suite{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.gx-suite{grid-template-columns:1fr}}
+/* Home: one video (Sunidhi Chauhan) */
+.gx-onevid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:56px;align-items:center}
+.gx-onevid .gx-btn{margin-top:28px}
+.gx-onevid-thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#141210;box-shadow:0 30px 60px rgba(20,18,16,.18)}
+.gx-onevid-thumb img{width:100%;height:100%;object-fit:cover;transition:scale .6s}
+.gx-onevid-thumb:hover img{scale:1.04}
+.gx-onevid-thumb .vid-play{width:92px;height:92px;margin:-46px 0 0 -46px}
+@media (max-width:900px){.gx-onevid{grid-template-columns:1fr;gap:32px}}
+.gx-head2+.gx-certs{margin-top:44px}
+/* Home, companies: how the four companies work together (src/components/Together.astro) */
+.gx-together{margin:40px auto 0;max-width:620px}
+.tg{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}
+.tg-ring{fill:none;stroke:#fd871b;stroke-width:2;stroke-dasharray:3 9;opacity:.7}
+.tg-ring-pill{fill:#fff;stroke:#fd871b;stroke-width:1.5}
+.tg-ring-t{font:700 15px var(--sans);fill:#c45a0a;letter-spacing:.02em}
+.tg-ring-b{font:italic 16px var(--serif);fill:#7a6e62}
+.tg-c{fill:#fd871b;fill-opacity:.13;stroke:none}
+.tg-n{font:400 30px var(--serif);fill:#141210}
+.tg-p{font:700 13px var(--sans);fill:#8a3f06;letter-spacing:.01em}
+.tg-core{fill:#fd871b}
+.tg-core-t{font:800 13px var(--sans);fill:#fff;letter-spacing:.12em}
+.gx-co-links p{font-size:15.5px}
+.gx-cos{grid-auto-rows:1fr}
+/* Companies graphic in motion: the Foundation ring turns slowly, the four companies
+   gently draw together and apart, and the SOMAYAJI Group centre glows.
+   Switched off for visitors who ask for reduced motion (see styles.css). */
+.tg-ring{transform-box:view-box;transform-origin:300px 300px;animation:tg-spin 60s linear infinite}
+.tg-c{transform-box:view-box;animation:tg-breathe 6s ease-in-out infinite}
+.tg-c:nth-of-type(2){transform-origin:300px 300px;--dx:-6px;--dy:-6px}
+.tg-c:nth-of-type(3){transform-origin:300px 300px;--dx:6px;--dy:-6px;animation-delay:-1.5s}
+.tg-c:nth-of-type(4){transform-origin:300px 300px;--dx:6px;--dy:6px;animation-delay:-3s}
+.tg-c:nth-of-type(5){transform-origin:300px 300px;--dx:-6px;--dy:6px;animation-delay:-4.5s}
+.tg-core{transform-box:view-box;transform-origin:300px 300px;animation:tg-pulse 3s ease-in-out infinite}
+.tg-p{animation:tg-fade 6s ease-in-out infinite}
+@keyframes tg-spin{to{rotate:360deg}}
+@keyframes tg-breathe{0%,100%{translate:0 0;fill-opacity:.13}50%{translate:var(--dx) var(--dy);fill-opacity:.2}}
+@keyframes tg-pulse{0%,100%{scale:1;filter:drop-shadow(0 0 0 rgba(253,135,27,0))}50%{scale:1.08;filter:drop-shadow(0 0 12px rgba(253,135,27,.55))}}
+@keyframes tg-fade{0%,100%{opacity:1}50%{opacity:.65}}
+/* Companies graphic: motion. The resting state is the finished picture, so with reduced motion nothing moves. */
+.tg{overflow:visible}
+.tg-spin{fill:none;stroke:#fd871b;stroke-width:2;stroke-dasharray:7 9;stroke-linecap:round;stroke-opacity:.75;transform-box:fill-box;transform-origin:center}
+.tg-cw{animation:tg-cw 60s linear infinite}
+.tg-ccw{animation:tg-ccw 60s linear infinite}
+@keyframes tg-cw{to{rotate:360deg}}
+@keyframes tg-ccw{to{rotate:-360deg}}
