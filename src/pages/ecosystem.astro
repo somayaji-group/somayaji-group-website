@@ -1,0 +1,109 @@
+---
+// Ecosystem (main menu). The group's companies, and its platforms, consulting, branding and CSR, on one page.
+// Company names, descriptions and links come from src/data/companies.json.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Ecosystem from '../components/Ecosystem.astro';
+import Cta from '../components/Cta.astro';
+import companies from '../data/companies.json';
+const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
+const title = 'Our Ecosystem and Companies | SOMAYAJI Group';
+const description = 'The SOMAYAJI ecosystem: four companies (FinTECH, TechSERV, RegTECH and Creatives) and the SOMAYAJI Foundation, with technology platforms (OrangeSUITE, OrangeONE, OrangeFINNEX, OrangeLEGAL), consulting (OrangeSAGE), branding (OrangeTRANSFORM) and CSR (OrangeIMPACT), working as one framework for financial institutions.';
+const verticals = [
+  { h: 'Technology platforms', who: 'SOMAYAJI FinTECH, TechSERV and RegTECH', items: [
+    ['OrangeSUITE', 'The modular technology framework for banks and financial institutions: digital lending, workflow automation, documents and governance on one platform.', '/solutions/'],
+    ['OrangeONE', 'The platform that runs the institution, from operations to people and helpdesk.', 'https://www.somayaji-fintech.com/platform/orangeone/'],
+    ['OrangeFINNEX', 'A digital credit marketplace that connects institutions, partners and borrowers, with structured onboarding and lending journeys.', 'https://www.somayaji-techserv.com/'],
+    ['OrangeLEGAL', 'Regulatory and legal technology: legal cases, compliance, contracts and governance under control.', '/services/regtech/'],
+  ] },
+  { h: 'Consulting', who: 'SOMAYAJI Group leadership', items: [
+    ['OrangeSAGE', 'Strategic advisory, transformation consulting and modernisation frameworks that align governance, technology, operations and growth.', '/services/consulting/'],
+  ] },
+  { h: 'Branding', who: 'SOMAYAJI Creatives', items: [
+    ['OrangeTRANSFORM', 'Institutional branding and strategic communication: brand strategy, corporate storytelling, leadership communication and films.', '/services/branding/'],
+  ] },
+  { h: 'CSR', who: 'SOMAYAJI Foundation', items: [
+    ['OrangeIMPACT', 'Social impact initiatives in health and education for underprivileged children and young people.', '/about/foundation/'],
+  ] },
+];
+const ext = (u: string) => u.startsWith('http');
+---
+<Base fullTitle={title} description={description}>
+<link rel="stylesheet" href={`/group.css?v=${v}`} />
+<div class="lt">
+<PageHero eyebrow="Our ecosystem" title="One ecosystem." line2="Everything an institution needs."
+  sub="Four specialist companies and a foundation. Technology platforms, consulting, branding and social impact, brought together in one institutional framework."
+  buttons={[{ label: 'Talk to us', href: '/contact/' }, { label: 'Our companies', href: '#companies' }]} />
+
+<section class="s-white">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">The Orange ecosystem</p>
+        <h2 class="h2">Not separate products. One connected system.</h2>
+        <p class="body">A financial institution does not change through one product. It changes when its technology, its reach, its compliance and its reputation move forward together.</p>
+        <p class="body">That is why everything we offer belongs to one ecosystem. The platforms run the institution and open new markets. Regulatory technology keeps it compliant. Consulting sets the direction. Branding tells its story. And through the Foundation, the value we create is shared with society.</p>
+      </div>
+      <div class="gx eco-wrap"><Ecosystem /></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="companies">
+  <div class="wrap">
+    <p class="kicker">Our companies</p>
+    <h2 class="h2">Four companies. One foundation.</h2>
+    <p class="lede">Each company is one link of the SOMAYAJI loop: FinTECH builds, TechSERV connects, RegTECH governs and Creatives tells the story. The SOMAYAJI Foundation gives back.</p>
+    <div class="x-mt24"></div>
+    <div class="cos">
+      {companies.map((c, i) => (
+        <article class={i === 0 ? 'cobig org' : 'cobig'}>
+          <p class="n">{String(i + 1).padStart(2, '0')} · {c.role}</p>
+          <h2>{c.name}</h2>
+          {c.legalName !== c.name && <p class="legal">{c.legalName}</p>}
+          <p class="sum">{c.summary}</p>
+          <ul class="chips">{c.delivers.map((d) => <li>{d}</li>)}</ul>
+          <p class="x-mt24"><a class="btn btn-orange" href={c.page} rel={c.url ? 'noopener' : undefined}>{c.url ? `Visit the ${c.name.replace('SOMAYAJI ', '')} website ↗` : `See what ${c.name.replace('SOMAYAJI ', '')} does →`}</a></p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="together">
+  <div class="wrap">
+    <p class="kicker">How we work together</p>
+    <h2 class="h2">One conversation. The whole group behind it.</h2>
+    <p class="lede">Start with any company in the group. If your institution needs more, we bring in the right team, so you deal with one group, not four suppliers.</p>
+    <div class="mtab">
+      <div class="mrow h"><div>If you need</div><div>What we do</div><div>Who delivers it</div></div>
+      <div class="mrow"><div>To run operations on one platform</div><div><b>OrangeONE</b>: workflow, approvals, HR, finance, legal, helpdesk and analytics.</div><div class="mod"><a class="mod-btn" href="https://www.somayaji-fintech.com/" rel="noopener">SOMAYAJI FinTECH ↗</a></div></div>
+      <div class="mrow"><div>To take lending fully digital</div><div><b>OrangeCREDOS</b> and our digital lending service, from lead to recovery.</div><div class="mod"><a class="mod-btn" href="https://www.somayaji-fintech.com/" rel="noopener">SOMAYAJI FinTECH ↗</a></div></div>
+      <div class="mrow"><div>To reach new borrowers</div><div><b>OrangeFINNEX</b>, the multi-lender credit marketplace.</div><div class="mod"><a class="mod-btn" href="https://www.somayaji-techserv.com/" rel="noopener">SOMAYAJI TechSERV ↗</a></div></div>
+      <div class="mrow"><div>Legal work and compliance under control</div><div><b>OrangeLEGAL</b>: legal cases, compliance tracking, contracts, policy approvals and audit records.</div><div class="mod"><a class="mod-btn" href="/services/regtech/">SOMAYAJI RegTECH →</a></div></div>
+      <div class="mrow"><div>A brand people trust</div><div>Brand strategy, communication and cinematic storytelling.</div><div class="mod"><a class="mod-btn" href="/services/branding/">SOMAYAJI Creatives →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="verticals">
+  <div class="wrap">
+    <p class="kicker">Core verticals</p>
+    <h2 class="h2">Four verticals. One framework.</h2>
+    {verticals.map((g) => (
+      <div class="eco-v">
+        <div class="eco-v-head"><h3>{g.h}</h3><p>Delivered by {g.who}</p></div>
+        <div class={`lc ${g.items.length > 1 ? 'c2-4' : 'c1'}`}>
+          {g.items.map(([n, t, u]) => (
+            <a class="bar" href={u} rel={ext(u) ? 'noopener' : undefined}><h3>{n}{ext(u) && ' ↗'}</h3><p>{t}</p></a>
+          ))}
+        </div>
+      </div>
+    ))}
+    <p class="micro x-mt24">OrangeFINNEX is a technology platform only. It does not lend money or take credit decisions. Lending decisions, underwriting, capital and collections stay with the participating regulated institutions.</p>
+  </div>
+</section>
+
+<Cta />
+</div>
+</Base>

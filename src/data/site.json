@@ -64,13 +64,8 @@
       "links": [
         {
           "label": "Who we are",
-          "desc": "Our story, vision and values",
+          "desc": "Our story, purpose, vision and values",
           "href": "/about/"
-        },
-        {
-          "label": "Purpose, vision and values",
-          "desc": "Why we exist and what we stand for",
-          "href": "/about/#purpose"
         },
         {
           "label": "Why SOMAYAJI",
@@ -83,19 +78,9 @@
           "href": "/about/leadership/"
         },
         {
-          "label": "Our ecosystem",
-          "desc": "Platforms, consulting, branding and CSR",
-          "href": "/about/ecosystem/"
-        },
-        {
           "label": "Brand SOMAYAJI",
           "desc": "Our brand story, film and anthem",
           "href": "/about/brand/"
-        },
-        {
-          "label": "Our companies",
-          "desc": "How our four companies connect",
-          "href": "/about/companies/"
         },
         {
           "label": "SOMAYAJI Foundation",
@@ -110,14 +95,19 @@
       ]
     },
     {
-      "label": "Companies",
-      "title": "Four companies. One foundation.",
-      "text": "Build, connect, govern and brand: each company is one link of the SOMAYAJI loop.",
+      "label": "Ecosystem",
+      "title": "One ecosystem. Four companies.",
+      "text": "Technology platforms, consulting, branding and CSR, delivered by four specialist companies and the SOMAYAJI Foundation.",
       "button": {
-        "label": "Compare our companies",
-        "href": "/about/companies/"
+        "label": "Explore our ecosystem",
+        "href": "/ecosystem/"
       },
       "links": [
+        {
+          "label": "Our ecosystem",
+          "desc": "Our companies, platforms, consulting, branding and CSR",
+          "href": "/ecosystem/"
+        },
         {
           "label": "SOMAYAJI FinTECH",
           "desc": "Technology and solutions",
