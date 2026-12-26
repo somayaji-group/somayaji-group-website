@@ -5,6 +5,8 @@ import Base from '../layouts/Base.astro';
 import FormHidden from '../components/FormHidden.astro';
 import Ecosystem from '../components/Ecosystem.astro';
 import VideoGrid from '../components/VideoGrid.astro';
+import BrandAnthem from '../components/BrandAnthem.astro';
+import Pallavi from '../components/Pallavi.astro';
 import site from '../data/site.json';
 import companies from '../data/companies.json';
 import leadership from '../data/leadership.json';
@@ -69,33 +71,8 @@ const serve = [
   </div>
 </section>
 
-<!-- BRAND FILM AND ANTHEM -->
-<section class="gx-sec gx-anthem" aria-labelledby="anthem-title">
-  <div class="wrap gx-anthem-grid">
-    <a class="gx-anthem-film rv" href="https://www.youtube.com/watch?v=4o8qg3IZwh0" rel="noopener" target="_blank" aria-label="Watch Incarnate the Future, our brand film, on YouTube (opens in a new tab)">
-      <img src="/images/videos/incarnate-the-future-bright.jpg" alt="" loading="lazy" width="640" height="360" />
-      <span class="vid-play" aria-hidden="true"></span>
-      <span class="gx-anthem-cap"><b>Incarnate the Future</b> Our brand film by SOMAYAJI Creatives</span>
-    </a>
-    <div class="gx-anthem-text rv">
-      <p class="gx-kicker">The SOMAYAJI brand</p>
-      <h2 id="anthem-title" class="gx-h2">Incarnate <em>the future.</em></h2>
-      <p class="gx-anthem-lede">SOMAYAJI is more than a company name. It is a promise of trust, built over three decades of work with banks and financial institutions. Our brand stands for long relationships, honest work and ideas that make institutions stronger for the next generation.</p>
-      <p class="gx-anthem-lede">"Incarnate the future" is how we work: we do not wait for the future, we help our clients build it. Our anthem says it in our own words.</p>
-      <p class="gx-anthem-sub">The SOMAYAJI Anthem</p>
-      <blockquote class="gx-lyrics">
-        <p>Dreams are meant to be real,<br />a name that lives for generations.</p>
-        <p>Let's build relations that stand the test of time,<br />satisfaction is the journey, not the destination.</p>
-        <p>A new game awaits us, 'cause we have a new world to build.</p>
-        <p class="gx-lyrics-end">Incarnate the future, join hands with SOMAYAJI!</p>
-      </blockquote>
-      <div class="gx-ctas">
-        <a class="gx-btn" href="https://soundcloud.com/krishna-somayaji/somayaji-anthem" rel="noopener" target="_blank">♪ Listen to the anthem</a>
-        <a class="gx-btn ghost" href="https://www.youtube.com/watch?v=4o8qg3IZwh0" rel="noopener" target="_blank">Watch the brand film ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- BRAND FILM AND ANTHEM (src/components/BrandAnthem.astro) -->
+<BrandAnthem link />
 
 <!-- THE LOOP -->
 <section class="gx-sec gx-sand" id="loop" aria-labelledby="loop-title">
@@ -132,7 +109,7 @@ const serve = [
   <div class="wrap">
     <div class="gx-head2">
       <div><p class="gx-kicker rv">Our companies</p><h2 id="co-title" class="gx-h2 rv">Four companies. <em>One foundation.</em> No silos.</h2></div>
-      <a class="gx-btn ghost rv" href="/about/companies/">Compare our companies</a>
+      <a class="gx-btn ghost rv" href="/ecosystem/">Explore our ecosystem</a>
     </div>
     <div class="gx-cos">
       {companies.map((c, i) => (
@@ -237,22 +214,14 @@ const serve = [
 
 <!-- FOUNDATION -->
 <section class="gx-sec gx-found" aria-labelledby="found-title">
-  <div class="wrap gx-found-grid">
+  <div class="wrap gx-found-one">
     <div>
       <p class="gx-kicker rv">Corporate social responsibility</p>
       <h2 id="found-title" class="gx-h2 rv">Responsible <em>by choice.</em></h2>
-      <p class="gx-lede rv">The SOMAYAJI Foundation is the philanthropic arm of the group. It carries forward a family tradition of giving, with a clear focus: health and education for underprivileged children and young people.</p>
+      <p class="gx-lede rv">The SOMAYAJI Foundation is the philanthropic arm of the group, with a focus on health and education for underprivileged children and young people.</p>
       <a class="gx-btn rv" href="/about/foundation/">About the Foundation</a>
     </div>
-    <ul class="gx-found-list">
-      <li class="rv"><b>Health initiatives</b><span>Access to care for children and families who need it most.</span></li>
-      <li class="rv"><b>Educational outreach</b><span>Learning support that keeps children in school.</span></li>
-      <li class="rv"><b>Empowerment workshops</b><span>Skills and confidence for young people.</span></li>
-      <li class="rv"><b>Legacy scholarships</b><span>Help for deserving students to continue their studies.</span></li>
-    </ul>
-    <div class="gx-found-pics">
-      {[1, 2, 3, 4].map((n) => <img class="rv" src={`/images/foundation/foundation-${n}.jpg`} alt={n === 1 ? 'Children at a SOMAYAJI Foundation outreach visit' : ''} loading="lazy" width="338" height="196" />)}
-    </div>
+    <img class="rv" src="/images/foundation/foundation-1.jpg" alt="Children at a SOMAYAJI Foundation outreach visit" loading="lazy" width="338" height="196" />
   </div>
 </section>
 
@@ -270,6 +239,9 @@ const serve = [
     </div>
   </div>
 </section>
+
+<!-- PALLAVI (src/components/Pallavi.astro) -->
+<Pallavi />
 
 <!-- CTA -->
 <section class="gx-sec gx-cta" id="cta" aria-labelledby="cta-title">

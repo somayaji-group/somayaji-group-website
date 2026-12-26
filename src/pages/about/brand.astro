@@ -1,0 +1,58 @@
+---
+// About > Brand SOMAYAJI. The brand story, brand philosophy, the brand film and anthem, and Pallavi.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import BrandAnthem from '../../components/BrandAnthem.astro';
+import Pallavi from '../../components/Pallavi.astro';
+import Cta from '../../components/Cta.astro';
+const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
+const title = 'Brand SOMAYAJI | SOMAYAJI Group';
+const description = 'The SOMAYAJI brand story: why one brand stands behind many companies, our brand philosophy, the brand film "Incarnate the Future" and the SOMAYAJI Anthem.';
+const pillars = [
+  ['One name, one promise', 'Every company carries the SOMAYAJI name. Whether a client works with FinTECH, TechSERV, RegTECH or Creatives, they get the same standard of work and the same values.'],
+  ['Specialists, connected', 'Each company is a specialist in one part of what institutions need. Together they cover the whole journey, so no client has to join the pieces alone.'],
+  ['Built for generations', 'We do not chase short-term gains. We build relationships, systems and a name meant to last for generations.'],
+  ['Incarnate the future', 'We do not wait for the future to arrive. We help our clients build it, one decision and one institution at a time.'],
+];
+---
+<Base fullTitle={title} description={description}>
+<link rel="stylesheet" href={`/group.css?v=${v}`} />
+<div class="lt">
+<PageHero crumb="About" crumbHref="/about/" eyebrow="Brand SOMAYAJI" title="One name." line2="Many strengths."
+  sub="The story of the SOMAYAJI brand: why one name stands behind every company in the group, and what it promises."
+  buttons={[{ label: 'Watch the brand film', href: '#anthem' }, { label: 'Our ecosystem', href: '/ecosystem/' }]} />
+
+<section class="s-white" id="story">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Our brand story</p>
+        <h2 class="h2">Why one brand, and many companies.</h2>
+      </div>
+      <div>
+        <p class="body">SOMAYAJI began with one belief: financial institutions are the backbone of the communities they serve, and they deserve partners who think for the long term. Krishna Somayaji founded the group in Bengaluru in 2013, after three decades in banking, technology and management.</p>
+        <p class="body">As our clients' needs grew, so did we. Banks and NBFCs needed modern platforms, then new ways to reach borrowers, then technology to stay compliant, then a brand that earns trust. Instead of asking them to find a different partner for each need, we built a specialist company for each one, and kept them under one name.</p>
+        <p class="body">That is why SOMAYAJI is one brand with many companies. Each company is free to be the best in its field. The name they share is the promise that holds them together: the same values, the same care and the same commitment to the institution's future.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="philosophy">
+  <div class="wrap">
+    <p class="kicker">Brand philosophy</p>
+    <h2 class="h2">What the SOMAYAJI name stands for.</h2>
+    <div class="lc c2-4">
+      {pillars.map(([h, t]) => <div class="bar"><h3>{h}</h3><p>{t}</p></div>)}
+    </div>
+    <p class="lede x-mt24">SOMAYAJI represents a legacy of discipline, clarity and intellectual rigour. It is not just a brand. It is a commitment to continuity, responsibility and value creation across generations.</p>
+  </div>
+</section>
+
+<div class="gx"><BrandAnthem /></div>
+
+<div class="gx"><Pallavi /></div>
+
+<Cta />
+</div>
+</Base>

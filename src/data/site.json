@@ -64,18 +64,23 @@
       "links": [
         {
           "label": "Who we are",
-          "desc": "Our story, vision and values",
+          "desc": "Our story, purpose, vision and values",
           "href": "/about/"
         },
         {
-          "label": "Leadership",
+          "label": "Why SOMAYAJI",
+          "desc": "Built for long-term impact",
+          "href": "/about/#why"
+        },
+        {
+          "label": "Governance & leadership",
           "desc": "Led by domain experts",
           "href": "/about/leadership/"
         },
         {
-          "label": "Our companies",
-          "desc": "How our four companies connect",
-          "href": "/about/companies/"
+          "label": "Brand SOMAYAJI",
+          "desc": "Our brand story, film and anthem",
+          "href": "/about/brand/"
         },
         {
           "label": "SOMAYAJI Foundation",
@@ -90,14 +95,19 @@
       ]
     },
     {
-      "label": "Companies",
-      "title": "Four companies. One foundation.",
-      "text": "Build, connect, govern and brand: each company is one link of the SOMAYAJI loop.",
+      "label": "Ecosystem",
+      "title": "One ecosystem. Four companies.",
+      "text": "Technology platforms, consulting, branding and CSR, delivered by four specialist companies and the SOMAYAJI Foundation.",
       "button": {
-        "label": "Compare our companies",
-        "href": "/about/companies/"
+        "label": "Explore our ecosystem",
+        "href": "/ecosystem/"
       },
       "links": [
+        {
+          "label": "Our ecosystem",
+          "desc": "Our companies, platforms, consulting, branding and CSR",
+          "href": "/ecosystem/"
+        },
         {
           "label": "SOMAYAJI FinTECH",
           "desc": "Technology and solutions",
@@ -141,13 +151,6 @@
           "brand": true,
           "desc": "Runs the institution",
           "href": "https://www.somayaji-fintech.com/platform/orangeone/",
-          "external": true
-        },
-        {
-          "label": "OrangeCREDOS",
-          "brand": true,
-          "desc": "Powers lending, end to end",
-          "href": "https://www.somayaji-fintech.com/platform/orangecredos/",
           "external": true
         },
         {
