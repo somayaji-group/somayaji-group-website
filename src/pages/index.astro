@@ -122,18 +122,7 @@ const suite = [
       <div><p class="gx-kicker rv">Our companies</p><h2 id="co-title" class="gx-h2 rv">Four companies. <em>One foundation.</em> No silos.</h2></div>
       <a class="gx-btn ghost rv" href="/companies/">Meet our companies</a>
     </div>
-    <div class="gx-together">
-      <div class="rv"><Together /></div>
-      <div class="gx-together-txt">
-        <p class="gx-lede rv">No SOMAYAJI company works alone, and none of them is complete without the others. Each one brings a strength the rest rely on.</p>
-        <ul class="gx-together-list">
-          <li class="rv"><b>Technology at the core.</b> FinTECH and TechSERV are both technology companies: FinTECH builds the platforms and TechSERV takes them to the market.</li>
-          <li class="rv"><b>Legal care for everyone.</b> Every company needs legal and regulatory support, so RegTECH works with all of them.</li>
-          <li class="rv"><b>One voice for the group.</b> Creatives tells the story of every company, and of the SOMAYAJI Foundation.</li>
-          <li class="rv"><b>Giving back together.</b> Every company supports the Foundation, so the value we create is shared with society.</li>
-        </ul>
-      </div>
-    </div>
+    <div class="gx-together rv"><Together /></div>
     <div class="gx-cos">
       {companies.map((c, i) => (
         <article class="gx-co rv">
@@ -141,10 +130,6 @@ const suite = [
           <h3>{c.name}</h3>
           <p class="gx-co-tag">{c.tagline}</p>
           <p>{c.summary}</p>
-          <div class="gx-co-links">
-            <span class="gx-co-lbl">Works with the whole group</span>
-            <p>{c.together}</p>
-          </div>
           <div class="gx-co-go">
             {c.url
               ? <a class="gx-btn sm" href={c.url} rel="noopener">Visit the website ↗</a>

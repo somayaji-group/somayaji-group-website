@@ -35,8 +35,7 @@
       "OrangeCREDOS"
     ],
     "url": "https://www.somayaji-fintech.com/",
-    "page": "https://www.somayaji-fintech.com/",
-    "together": "Builds the technology the whole group stands on. Its OrangeSUITE platforms power TechSERV's marketplace, carry RegTECH's compliance work and give Creatives' campaigns a digital home."
+    "page": "https://www.somayaji-fintech.com/"
   },
   {
     "slug": "techserv",
@@ -75,8 +74,7 @@
     ],
     "url": "https://www.somayaji-techserv.com/",
     "page": "https://www.somayaji-techserv.com/",
-    "disclaimer": "OrangeFINNEX is a technology platform only. It does not lend money or take credit decisions. Lending decisions, underwriting, capital and collections stay with the participating regulated institutions.",
-    "together": "Takes the group's technology to the market. It runs OrangeFINNEX on FinTECH's platforms, works with RegTECH so every partner stays compliant, and with Creatives so the marketplace earns trust."
+    "disclaimer": "OrangeFINNEX is a technology platform only. It does not lend money or take credit decisions. Lending decisions, underwriting, capital and collections stay with the participating regulated institutions."
   },
   {
     "slug": "regtech",
@@ -122,8 +120,7 @@
       "Governance workflows"
     ],
     "url": "",
-    "page": "/services/regtech/",
-    "together": "Every company needs legal and regulatory care, so RegTECH works with all of them: compliance inside FinTECH's platforms, agreements for TechSERV's partners, and contracts and rights for Creatives."
+    "page": "/services/regtech/"
   },
   {
     "slug": "creatives",
@@ -161,7 +158,6 @@
       "SOMAYAJI Films"
     ],
     "url": "",
-    "page": "/services/branding/",
-    "together": "Tells the story of the whole group. It builds the brands of FinTECH, TechSERV and RegTECH and of their clients, explains compliance in plain words, and tells the story of the SOMAYAJI Foundation."
+    "page": "/services/branding/"
   }
 ]
