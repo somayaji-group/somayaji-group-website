@@ -1,0 +1,30 @@
+---
+// SOMAYAJI Concerts (menu link after "Get in touch"). Coming soon: a collage of posters for now.
+// Posters are in /public/images/concerts/. Replace or add posters there when real concerts are announced.
+import Base from '../layouts/Base.astro';
+const title = 'SOMAYAJI Concerts | Coming soon | SOMAYAJI Group';
+const description = 'SOMAYAJI Concerts: a celebration of Indian classical music and dance. Coming soon.';
+const posters = [
+  ['kathak', 'Kathak: the spin of a story'],
+  ['tabla', 'Tabla: the heartbeat of a raag'],
+  ['veena', 'Carnatic: strings of the veena'],
+  ['bharatanatyam', 'Bharatanatyam: the language of rhythm'],
+  ['ghungroo', 'Odissi: the music of anklets'],
+  ['diya', 'Hindustani: a raag at dusk'],
+];
+---
+<Base fullTitle={title} description={description}>
+<section class="concerts">
+  <div class="wrap">
+    <div class="concerts-head">
+      <p class="hero-eyebrow">SOMAYAJI Concerts</p>
+      <h1>Music. Dance. <em>Heritage.</em></h1>
+      <p class="sub">A celebration of India's classical music and dance, from the SOMAYAJI family. Our culture is part of who we are, and we look forward to sharing it with you.</p>
+      <p class="concerts-soon">Coming soon</p>
+    </div>
+    <div class="concerts-wall">
+      {posters.map(([f, alt]) => <img src={`/images/concerts/${f}.svg`} alt={`Poster: ${alt}`} width="600" height="800" loading="lazy" />)}
+    </div>
+  </div>
+</section>
+</Base>
