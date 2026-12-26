@@ -295,7 +295,7 @@
 .tg-ring-pill{fill:#fff;stroke:#fd871b;stroke-width:1.5}
 .tg-ring-t{font:700 15px var(--sans);fill:#c45a0a;letter-spacing:.02em}
 .tg-ring-b{font:italic 16px var(--serif);fill:#7a6e62}
-.tg-c{fill:#fd871b;fill-opacity:.13;stroke:#fd871b;stroke-width:1.5;stroke-opacity:.6}
+.tg-c{fill:#fd871b;fill-opacity:.13;stroke:none}
 .tg-n{font:400 30px var(--serif);fill:#141210}
 .tg-p{font:700 13px var(--sans);fill:#8a3f06;letter-spacing:.01em}
 .tg-core{fill:#fd871b}
@@ -317,3 +317,25 @@
 @keyframes tg-breathe{0%,100%{translate:0 0;fill-opacity:.13}50%{translate:var(--dx) var(--dy);fill-opacity:.2}}
 @keyframes tg-pulse{0%,100%{scale:1;filter:drop-shadow(0 0 0 rgba(253,135,27,0))}50%{scale:1.08;filter:drop-shadow(0 0 12px rgba(253,135,27,.55))}}
 @keyframes tg-fade{0%,100%{opacity:1}50%{opacity:.65}}
+/* Companies graphic: motion. The resting state is the finished picture, so with reduced motion nothing moves. */
+.tg{overflow:visible}
+#companies{overflow-x:clip}
+.tg-spin{fill:none;stroke:#fd871b;stroke-width:2;stroke-dasharray:7 9;stroke-linecap:round;stroke-opacity:.75;transform-box:fill-box;transform-origin:center}
+.tg-cw{animation:tg-cw 26s linear infinite}
+.tg-ccw{animation:tg-ccw 26s linear infinite}
+@keyframes tg-cw{to{rotate:360deg}}
+@keyframes tg-ccw{to{rotate:-360deg}}
+@keyframes tg-in-l{from{translate:-900px 0;opacity:0}60%{opacity:1}to{translate:0 0;opacity:1}}
+@keyframes tg-in-r{from{translate:900px 0;opacity:0}60%{opacity:1}to{translate:0 0;opacity:1}}
+@keyframes tg-fade{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+.tg-after{transform-box:view-box;transform-origin:50% 50%}
+.tg-l{animation:tg-in-l 1.4s cubic-bezier(.2,.7,.2,1) both}
+.tg-r{animation:tg-in-r 1.4s cubic-bezier(.2,.7,.2,1) both}
+.tg-after{animation:tg-fade .8s 1.2s ease-out both}
+/* Where the browser supports it, the companies fly in as the visitor scrolls to the section */
+@supports (animation-timeline:view()){
+  .tg{view-timeline:--tg block}
+  .tg-l{animation:tg-in-l linear both;animation-timeline:--tg;animation-range:entry 0% cover 45%}
+  .tg-r{animation:tg-in-r linear both;animation-timeline:--tg;animation-range:entry 0% cover 45%}
+  .tg-after{animation:tg-fade linear both;animation-timeline:--tg;animation-range:cover 38% cover 52%}
+}

@@ -1,12 +1,14 @@
 ---
 // Home page, "Four companies. One foundation. No silos.": how the four companies overlap and support each other.
 // Four overlapping circles: where two meet is what they do together; in the centre all four meet.
-// The SOMAYAJI Foundation is the ring around them all. Colours and text styles are in /group.css (.tg-*).
+// The SOMAYAJI Foundation is the ring around them all. Colours, text styles and motion are in /group.css (.tg-*):
+// two companies fly in from the left and two from the right as the section scrolls into view, then their
+// dotted outlines turn, clockwise and anticlockwise in turn. No script is used.
 const cos = [
-  { n: 'FinTECH', x: 230, y: 230, lx: 168, ly: 176 },
-  { n: 'TechSERV', x: 370, y: 230, lx: 432, ly: 176 },
-  { n: 'RegTECH', x: 370, y: 370, lx: 432, ly: 432 },
-  { n: 'Creatives', x: 230, y: 370, lx: 168, ly: 432 },
+  { n: 'FinTECH', x: 230, y: 230, lx: 168, ly: 176, from: 'l', spin: 'cw' },
+  { n: 'TechSERV', x: 370, y: 230, lx: 432, ly: 176, from: 'r', spin: 'ccw' },
+  { n: 'RegTECH', x: 370, y: 370, lx: 432, ly: 432, from: 'r', spin: 'cw' },
+  { n: 'Creatives', x: 230, y: 370, lx: 168, ly: 432, from: 'l', spin: 'ccw' },
 ];
 const pairs = [
   { x: 300, y: 128, t: ['Digital', 'lending'] },
@@ -21,13 +23,20 @@ const pairs = [
   <circle class="tg-ring" cx="300" cy="300" r="290" />
   <rect class="tg-ring-pill" x="196" y="-6" width="208" height="34" rx="17" />
   <text class="tg-ring-t" x="300" y="16" text-anchor="middle">SOMAYAJI Foundation</text>
-  {cos.map((c) => <circle class="tg-c" cx={c.x} cy={c.y} r="138" />)}
-  {cos.map((c) => <text class="tg-n" x={c.lx} y={c.ly} text-anchor="middle">{c.n}</text>)}
-  {pairs.map((p) => (
-    <text class="tg-p" x={p.x} y={p.y} text-anchor="middle"><tspan x={p.x}>{p.t[0]}</tspan><tspan x={p.x} dy="17">{p.t[1]}</tspan></text>
+  {cos.map((c) => (
+    <g class={`tg-fly tg-${c.from}`}>
+      <circle class="tg-c" cx={c.x} cy={c.y} r="138" />
+      <circle class={`tg-spin tg-${c.spin}`} cx={c.x} cy={c.y} r="138" />
+      <text class="tg-n" x={c.lx} y={c.ly} text-anchor="middle">{c.n}</text>
+    </g>
   ))}
-  <circle class="tg-core" cx="300" cy="300" r="48" />
-  <text class="tg-core-t" x="300" y="297" text-anchor="middle">SOMAYAJI</text>
-  <text class="tg-core-t" x="300" y="315" text-anchor="middle">GROUP</text>
+  <g class="tg-after">
+    {pairs.map((p) => (
+      <text class="tg-p" x={p.x} y={p.y} text-anchor="middle"><tspan x={p.x}>{p.t[0]}</tspan><tspan x={p.x} dy="17">{p.t[1]}</tspan></text>
+    ))}
+    <circle class="tg-core" cx="300" cy="300" r="48" />
+    <text class="tg-core-t" x="300" y="297" text-anchor="middle">SOMAYAJI</text>
+    <text class="tg-core-t" x="300" y="315" text-anchor="middle">GROUP</text>
+  </g>
   <text class="tg-ring-b" x="300" y="604" text-anchor="middle">Supported by every company</text>
 </svg>
