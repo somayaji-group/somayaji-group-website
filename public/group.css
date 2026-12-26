@@ -319,23 +319,8 @@
 @keyframes tg-fade{0%,100%{opacity:1}50%{opacity:.65}}
 /* Companies graphic: motion. The resting state is the finished picture, so with reduced motion nothing moves. */
 .tg{overflow:visible}
-#companies{overflow-x:clip}
 .tg-spin{fill:none;stroke:#fd871b;stroke-width:2;stroke-dasharray:7 9;stroke-linecap:round;stroke-opacity:.75;transform-box:fill-box;transform-origin:center}
-.tg-cw{animation:tg-cw 26s linear infinite}
-.tg-ccw{animation:tg-ccw 26s linear infinite}
+.tg-cw{animation:tg-cw 60s linear infinite}
+.tg-ccw{animation:tg-ccw 60s linear infinite}
 @keyframes tg-cw{to{rotate:360deg}}
 @keyframes tg-ccw{to{rotate:-360deg}}
-@keyframes tg-in-l{from{translate:-900px 0;opacity:0}60%{opacity:1}to{translate:0 0;opacity:1}}
-@keyframes tg-in-r{from{translate:900px 0;opacity:0}60%{opacity:1}to{translate:0 0;opacity:1}}
-@keyframes tg-fade{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
-.tg-after{transform-box:view-box;transform-origin:50% 50%}
-.tg-l{animation:tg-in-l 1.4s cubic-bezier(.2,.7,.2,1) both}
-.tg-r{animation:tg-in-r 1.4s cubic-bezier(.2,.7,.2,1) both}
-.tg-after{animation:tg-fade .8s 1.2s ease-out both}
-/* Where the browser supports it, the companies fly in as the visitor scrolls to the section */
-@supports (animation-timeline:view()){
-  .tg{view-timeline:--tg block}
-  .tg-l{animation:tg-in-l linear both;animation-timeline:--tg;animation-range:entry 0% cover 45%}
-  .tg-r{animation:tg-in-r linear both;animation-timeline:--tg;animation-range:entry 0% cover 45%}
-  .tg-after{animation:tg-fade linear both;animation-timeline:--tg;animation-range:cover 38% cover 52%}
-}
