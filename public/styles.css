@@ -1347,3 +1347,44 @@ main .nums div+div{border-left-color:#e7ddd0}
 .eco-v a.bar h3{color:#141210}
 .eco-v a.bar:hover{border-color:#fd871b}
 .eco-intro .h2{margin-bottom:28px}
+/* ===== Header: "SOMAYAJI Concerts" link after "Get in touch" ===== */
+.head-acts{display:flex;align-items:center;gap:10px}
+.head-concerts{white-space:nowrap;font-weight:700;font-size:15px;color:#141210;text-decoration:none;padding:11px 18px;border-radius:999px;border:1.5px solid #fd871b;transition:background .2s,color .2s}
+.head-concerts:hover,.head-concerts[aria-current]{background:#fd871b;color:#fff}
+@media (max-width:1280px){.head-concerts{padding:9px 14px;font-size:14px}.head-acts .head-cta{padding:10px 16px}}
+@media (max-width:1080px){.head-acts{gap:6px}.head-concerts{padding:7px 12px;font-size:13px}}
+@media (max-width:420px){.head-concerts{padding:6px 9px;font-size:12px}}
+/* ===== Ecosystem page: OrangeSUITE graphic ===== */
+.suite{width:100%;max-width:600px;justify-self:center;height:auto}
+.suite-ring{fill:none;stroke:#e7c9a5;stroke-width:2;stroke-dasharray:4 8}
+.suite-spoke{stroke:#f0d2ae;stroke-width:2}
+.suite-core{fill:#fd871b}
+.suite-core-t{font:600 27px var(--display);fill:#fff}.suite-core-t .b{font-weight:800}
+.suite-core-s{font:italic 17px var(--serif);fill:#fff;opacity:.9}
+.suite-node{fill:#fff;stroke:#fd871b;stroke-width:1.5}
+.suite-node-t{font:600 17px var(--display);fill:#141210}.suite-node-t .b{font-weight:800;fill:#c85f08}
+.eco-by{margin-top:14px!important;font-size:13px!important;font-weight:700;color:#b5540a!important;letter-spacing:.02em}
+/* ===== SOMAYAJI Concerts page ===== */
+.concerts{background:radial-gradient(60% 60% at 85% 0%,rgba(253,135,27,.18),transparent 70%),#fbf8f3;color:#141210;padding:72px 0 96px}
+.concerts-head{max-width:760px}
+.concerts .hero-eyebrow{color:#6b5f53}
+.concerts h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,84px);line-height:1.02;color:#141210}
+.concerts h1 em{color:#fd871b}
+.concerts .sub{font-size:19px;color:#3d362f;margin-top:22px;max-width:56ch}
+.concerts-soon{display:inline-block;margin-top:28px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;font-size:14px;color:#fff;background:#141210;border-radius:999px;padding:12px 24px}
+.concerts-wall{margin-top:56px;display:grid;grid-template-columns:repeat(6,1fr);gap:20px;align-items:start}
+.concerts-wall img{width:100%;height:auto;border-radius:6px;box-shadow:0 24px 50px rgba(20,18,16,.18)}
+.concerts-wall img:nth-child(odd){rotate:-2deg}.concerts-wall img:nth-child(even){rotate:2deg;margin-top:44px}
+@media (max-width:1000px){.concerts-wall{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.concerts-wall{grid-template-columns:repeat(2,1fr);gap:14px}.concerts-wall img:nth-child(even){margin-top:24px}}
+/* Header with seven menu items plus "Get in touch" and "SOMAYAJI Concerts": labels stay on one line;
+   on narrower desktops the menu moves to its own row under the logo. */
+@media (min-width:1081px){.nav-btn{white-space:nowrap;padding:10px 12px;font-size:14.5px}}
+@media (min-width:1081px) and (max-width:1600px){
+  .head-row{flex-wrap:wrap;height:auto;row-gap:0;column-gap:16px;padding-top:12px}
+  .nav{order:3;flex:0 0 100%;height:auto;justify-content:center;padding:6px 0 10px}
+  .mega{top:100%}
+}
+@media (max-width:1080px){.nav-btn{white-space:nowrap}}
+@media (max-width:560px){.hc-full{display:none}.head-acts{gap:6px}}
+@media (max-width:560px){.logo img{height:28px;width:auto}.head-acts .head-cta{padding:7px 12px;font-size:12.5px;min-height:32px}.head-concerts{padding:6px 10px;font-size:12.5px}.head-row{column-gap:8px}}

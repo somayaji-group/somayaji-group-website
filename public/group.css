@@ -269,3 +269,22 @@
 .gx-ctas{flex-wrap:wrap}
 .gx-found-one img{max-width:460px;justify-self:end}
 .gx-found-one .gx-btn{margin-top:26px}
+/* Home: "Our ecosystem" introduction */
+.gx-suite{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.gx-suite a{display:flex;flex-direction:column;gap:6px;padding:24px 24px 22px;border-radius:20px;background:#fff;border:1px solid #eadfce;text-decoration:none;color:#141210;transition:border-color .2s,translate .3s,box-shadow .3s}
+.gx-suite a:hover{border-color:#fd871b;translate:0 -3px;box-shadow:0 16px 36px rgba(20,18,16,.08)}
+.gx-suite strong{font-size:22px;font-weight:600}.gx-suite strong b{font-weight:800;color:#c85f08}
+.gx-suite span{color:#5c5248;font-size:15px}
+.gx-suite a:first-child{background:#141210;border-color:#141210;color:#fff}
+.gx-suite a:first-child span{color:#d9cfc4}.gx-suite a:first-child strong b{color:#fd871b}
+@media (max-width:1000px){.gx-suite{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.gx-suite{grid-template-columns:1fr}}
+/* Home: one video (Sunidhi Chauhan) */
+.gx-onevid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:56px;align-items:center}
+.gx-onevid .gx-btn{margin-top:28px}
+.gx-onevid-thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#141210;box-shadow:0 30px 60px rgba(20,18,16,.18)}
+.gx-onevid-thumb img{width:100%;height:100%;object-fit:cover;transition:scale .6s}
+.gx-onevid-thumb:hover img{scale:1.04}
+.gx-onevid-thumb .vid-play{width:92px;height:92px;margin:-46px 0 0 -46px}
+@media (max-width:900px){.gx-onevid{grid-template-columns:1fr;gap:32px}}
+.gx-head2+.gx-certs{margin-top:44px}

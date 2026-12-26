@@ -1,0 +1,51 @@
+---
+// Our companies (main menu). Company names, descriptions and links come from src/data/companies.json.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import companies from '../data/companies.json';
+const title = 'Our Companies | SOMAYAJI Group';
+const description = 'SOMAYAJI FinTECH, TechSERV, RegTECH and Creatives: four specialist companies that build, connect, govern and brand, as one group.';
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<PageHero eyebrow="Our companies" title="Four companies." line2="One foundation."
+  sub="Each company is one link of the SOMAYAJI loop: FinTECH builds, TechSERV connects, RegTECH keeps institutions compliant and Creatives tells the story. The SOMAYAJI Foundation gives back."
+  buttons={[{ label: 'Talk to us', href: '/contact/' }, { label: 'Our ecosystem', href: '/ecosystem/' }]} />
+
+<section class="s-white" id="companies">
+  <div class="wrap">
+    <div class="cos">
+      {companies.map((c, i) => (
+        <article class={i === 0 ? 'cobig org' : 'cobig'}>
+          <p class="n">{String(i + 1).padStart(2, '0')} · {c.role}</p>
+          <h2>{c.name}</h2>
+          {c.legalName !== c.name && <p class="legal">{c.legalName}</p>}
+          <p class="sum">{c.summary}</p>
+          <ul class="chips">{c.delivers.map((d) => <li>{d}</li>)}</ul>
+          <p class="x-mt24"><a class="btn btn-orange" href={c.page} rel={c.url ? 'noopener' : undefined}>{c.url ? `Visit the ${c.name.replace('SOMAYAJI ', '')} website ↗` : `See what ${c.name.replace('SOMAYAJI ', '')} does →`}</a></p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="together">
+  <div class="wrap">
+    <p class="kicker">How we work together</p>
+    <h2 class="h2">One conversation. The whole group behind it.</h2>
+    <p class="lede">Start with any company in the group. If your institution needs more, we bring in the right team, so you deal with one group, not four suppliers.</p>
+    <div class="mtab">
+      <div class="mrow h"><div>If you need</div><div>What we do</div><div>Who delivers it</div></div>
+      <div class="mrow"><div>To run operations on one platform</div><div><b>OrangeONE</b>: workflow, approvals, HR, finance, legal, helpdesk and analytics.</div><div class="mod"><a class="mod-btn" href="https://www.somayaji-fintech.com/" rel="noopener">SOMAYAJI FinTECH ↗</a></div></div>
+      <div class="mrow"><div>To take lending fully digital</div><div><b>OrangeCREDOS</b> and our digital lending service, from lead to recovery.</div><div class="mod"><a class="mod-btn" href="https://www.somayaji-fintech.com/" rel="noopener">SOMAYAJI FinTECH ↗</a></div></div>
+      <div class="mrow"><div>To reach new borrowers</div><div><b>OrangeFINNEX</b>, the multi-lender credit marketplace.</div><div class="mod"><a class="mod-btn" href="https://www.somayaji-techserv.com/" rel="noopener">SOMAYAJI TechSERV ↗</a></div></div>
+      <div class="mrow"><div>Legal work and compliance under control</div><div><b>OrangeLEGAL</b>: legal cases, compliance tracking, contracts, policy approvals and audit records.</div><div class="mod"><a class="mod-btn" href="/services/regtech/">SOMAYAJI RegTECH →</a></div></div>
+      <div class="mrow"><div>A brand people trust</div><div>Brand strategy, communication and cinematic storytelling.</div><div class="mod"><a class="mod-btn" href="/services/branding/">SOMAYAJI Creatives →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<Cta />
+</div>
+</Base>

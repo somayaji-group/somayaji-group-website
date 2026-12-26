@@ -25,17 +25,15 @@
     "title": "Sunehara – The Golden",
     "tag": "SOMAYAJI Films",
     "text": "A musical short film featuring Sunidhi Chauhan and Krishna Somayaji. Watched more than 49,000 times.",
-    "home": true,
-    "big": [
-      "home"
-    ]
+    "home": false,
+    "big": []
   },
   {
     "id": "WrzwgoTwVog",
     "title": "Zee Business at the IEA Awards, Thailand",
     "tag": "Interview",
     "text": "Krishna Somayaji on the company's journey, where SOMAYAJI Creatives was the gifting partner.",
-    "home": true,
+    "home": false,
     "big": []
   },
   {
@@ -43,6 +41,14 @@
     "title": "Jhonka Hawa Ka",
     "tag": "Music video",
     "text": "A musical short by SOMAYAJI Creatives, sung by Sunidhi Chauhan, promoting national interests.",
+    "home": false,
+    "big": []
+  },
+  {
+    "id": "Cmc8QSwg1HM",
+    "title": "Sunidhi Chauhan's bytes",
+    "tag": "Sunidhi Chauhan",
+    "text": "The singer on recording with SOMAYAJI Creatives.",
     "home": true,
     "big": []
   },

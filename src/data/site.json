@@ -60,27 +60,17 @@
     {
       "label": "About",
       "title": "One group. Every link of transformation.",
-      "text": "Four specialist companies and a foundation, working as one system.",
+      "text": "Who we are, what we stand for, and the people who lead us.",
       "links": [
         {
           "label": "Who we are",
-          "desc": "Our story, purpose, vision and values",
+          "desc": "Our story, purpose, vision, mission and values",
           "href": "/about/"
-        },
-        {
-          "label": "Why SOMAYAJI",
-          "desc": "Built for long-term impact",
-          "href": "/about/#why"
         },
         {
           "label": "Governance & leadership",
           "desc": "Led by domain experts",
           "href": "/about/leadership/"
-        },
-        {
-          "label": "Brand SOMAYAJI",
-          "desc": "Our brand story, film and anthem",
-          "href": "/about/brand/"
         },
         {
           "label": "SOMAYAJI Foundation",
@@ -95,18 +85,18 @@
       ]
     },
     {
-      "label": "Ecosystem",
-      "title": "One ecosystem. Four companies.",
-      "text": "Technology platforms, consulting, branding and CSR, delivered by four specialist companies and the SOMAYAJI Foundation.",
+      "label": "Our companies",
+      "title": "Four companies. One foundation.",
+      "text": "FinTECH builds, TechSERV connects, RegTECH keeps institutions compliant and Creatives tells the story. The SOMAYAJI Foundation gives back.",
       "button": {
-        "label": "Explore our ecosystem",
-        "href": "/ecosystem/"
+        "label": "Meet our companies",
+        "href": "/companies/"
       },
       "links": [
         {
-          "label": "Our ecosystem",
-          "desc": "Our companies, platforms, consulting, branding and CSR",
-          "href": "/ecosystem/"
+          "label": "Our companies",
+          "desc": "How our four companies connect",
+          "href": "/companies/"
         },
         {
           "label": "SOMAYAJI FinTECH",
@@ -133,18 +123,19 @@
       ]
     },
     {
-      "label": "Solutions",
-      "title": "Three solutions. One foundation.",
-      "text": "OrangeSUITE runs your institution, digitises your lending and connects you to the credit market.",
+      "label": "Ecosystem",
+      "title": "OrangeSUITE. One ecosystem.",
+      "text": "Every solution and service of our companies, in one institutional framework.",
       "button": {
-        "label": "Request a demo",
-        "href": "/contact/"
+        "label": "Explore our ecosystem",
+        "href": "/ecosystem/"
       },
       "links": [
         {
-          "label": "Overview",
-          "desc": "How OrangeSUITE fits together",
-          "href": "/solutions/"
+          "label": "OrangeSUITE",
+          "brand": true,
+          "desc": "The whole ecosystem",
+          "href": "/ecosystem/"
         },
         {
           "label": "OrangeONE",
@@ -154,43 +145,83 @@
           "external": true
         },
         {
+          "label": "OrangeCREDOS",
+          "brand": true,
+          "desc": "Runs lending",
+          "href": "https://www.somayaji-fintech.com/platform/orangecredos/",
+          "external": true
+        },
+        {
           "label": "OrangeFINNEX",
           "brand": true,
-          "external": true,
           "desc": "Connects the credit marketplace",
-          "href": "https://www.somayaji-techserv.com/"
+          "href": "https://www.somayaji-techserv.com/",
+          "external": true
+        },
+        {
+          "label": "OrangeLEGAL",
+          "brand": true,
+          "desc": "Regulatory and legal technology",
+          "href": "/services/regtech/"
+        },
+        {
+          "label": "OrangeSAGE",
+          "brand": true,
+          "desc": "Consulting and transformation",
+          "href": "/services/consulting/"
+        },
+        {
+          "label": "OrangeTRANSFORM",
+          "brand": true,
+          "desc": "Institutional branding",
+          "href": "/services/branding/"
+        },
+        {
+          "label": "OrangeIMPACT",
+          "brand": true,
+          "desc": "Social impact (CSR)",
+          "href": "/about/foundation/"
+        },
+        {
+          "label": "Services",
+          "desc": "Digital lending, marketplace and more",
+          "href": "/ecosystem/#services"
         }
       ]
     },
     {
-      "label": "Services",
-      "title": "Specialist teams across the group.",
-      "text": "We help you lend, grow, communicate and comply.",
+      "label": "Brand SOMAYAJI",
+      "title": "One name. Many strengths.",
+      "text": "Our brand story, our culture and what the SOMAYAJI name stands for.",
+      "button": {
+        "label": "Read our brand story",
+        "href": "/brand/"
+      },
       "links": [
         {
-          "label": "Digital lending",
-          "desc": "Launch and scale digital loans",
-          "href": "/services/digital-lending/"
+          "label": "Our brand story",
+          "desc": "Why one brand, many companies",
+          "href": "/brand/"
         },
         {
-          "label": "Digital marketplace",
-          "desc": "Credit through partners and merchants",
-          "href": "/services/digital-marketplace/"
+          "label": "Why SOMAYAJI",
+          "desc": "A name that stands for continuity",
+          "href": "/brand/#why"
         },
         {
-          "label": "Branding",
-          "desc": "An institutional brand that earns trust",
-          "href": "/services/branding/"
+          "label": "Brand philosophy",
+          "desc": "What the SOMAYAJI name stands for",
+          "href": "/brand/#philosophy"
         },
         {
-          "label": "Regulatory & legal technology",
-          "desc": "Compliance, legal and governance on OrangeLEGAL",
-          "href": "/services/regtech/"
+          "label": "Film and anthem",
+          "desc": "Incarnate the Future",
+          "href": "/brand/#anthem"
         },
         {
-          "label": "Consulting",
-          "desc": "Regulation and transformation advice",
-          "href": "/services/consulting/"
+          "label": "Meet Pallavi",
+          "desc": "Our brand ambassador",
+          "href": "/brand/#pallavi"
         }
       ]
     },

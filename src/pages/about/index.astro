@@ -4,7 +4,6 @@ import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
 import Cta from '../../components/Cta.astro';
 import site from '../../data/site.json';
-import companies from '../../data/companies.json';
 const a = site.about;
 const title = 'About SOMAYAJI Group | Banking & Financial Services Group';
 const description = 'SOMAYAJI Group is a banking and financial services group. Four specialist companies deliver technology platforms, services, regulatory and legal technology, and branding for financial institutions.';
@@ -13,7 +12,7 @@ const description = 'SOMAYAJI Group is a banking and financial services group. F
 <div class="lt">
 <PageHero eyebrow="Who we are" title="Built for" line2="long-term impact."
   sub="Shaping future-ready financial institutions through technology, strategy and innovation."
-  buttons={[{ label: 'Talk to us', href: '/contact/' }, { label: 'Meet our leadership', href: '/about/leadership/' }, { label: 'Our ecosystem', href: '/ecosystem/' }]} />
+  buttons={[{ label: 'Talk to us', href: '/contact/' }, { label: 'Meet our leadership', href: '/about/leadership/' }, { label: 'Our companies', href: '/companies/' }]} />
 
 <section class="s-grad x-c35888">
   <div class="wrap">
@@ -53,22 +52,6 @@ const description = 'SOMAYAJI Group is a banking and financial services group. F
   </div>
 </section>
 
-<section class="s-white" id="why">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <p class="kicker">Why SOMAYAJI</p>
-        <h2 class="h2">A name that stands for continuity.</h2>
-      </div>
-      <div>
-        <p class="body">SOMAYAJI represents a legacy of discipline, clarity and intellectual rigour. In an era of fast-moving start-ups and fleeting brands, SOMAYAJI stands for stability, governance and structured innovation, especially in banking and financial services.</p>
-        <p class="body">We do not build products alone. We build systems, frameworks and enduring enterprise architecture. SOMAYAJI is not just a brand. It is a commitment to continuity, responsibility and value creation across generations.</p>
-        <p class="x-mt24"><a class="btn btn-orange" href="/about/brand/">Read our brand story</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="s-grey" id="purpose">
   <div class="wrap">
     <p class="kicker">Purpose, vision and mission</p>
@@ -99,22 +82,6 @@ const description = 'SOMAYAJI Group is a banking and financial services group. F
       {a.recognition.map((r) => <div><h3>{r.title}</h3><p>{r.text}</p></div>)}
     </div>
     <p class="x-47c857"><a class="btn btn-white" href="/media/news-events/">See news &amp; events</a></p>
-  </div>
-</section>
-
-<section class="s-grey" id="companies">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <p class="kicker">Our companies</p>
-        <h2 class="h2">Four companies. One purpose.</h2>
-        <p class="lede">Each company focuses on one area of what financial institutions need, and shares the same values.</p>
-        <p class="x-47c857"><a class="btn btn-black" href="/ecosystem/#companies">Meet our companies</a></p>
-      </div>
-      <div class="lc x-c7a9f9">
-        {companies.map((c) => <div class="bar"><p class="sm x-64ec0c">{c.role}</p><h3>{c.name}</h3><p>{c.summary}</p></div>)}
-      </div>
-    </div>
   </div>
 </section>
 

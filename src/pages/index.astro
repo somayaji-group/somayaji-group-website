@@ -4,12 +4,13 @@
 import Base from '../layouts/Base.astro';
 import FormHidden from '../components/FormHidden.astro';
 import Ecosystem from '../components/Ecosystem.astro';
-import VideoGrid from '../components/VideoGrid.astro';
+import videos from '../data/videos.json';
 import BrandAnthem from '../components/BrandAnthem.astro';
 import Pallavi from '../components/Pallavi.astro';
 import site from '../data/site.json';
 import companies from '../data/companies.json';
 import leadership from '../data/leadership.json';
+const homeVid = (videos as any[]).find((x) => x.home);
 const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
 const bySlug = Object.fromEntries(companies.map((c) => [c.slug, c]));
 const lead = leadership[0] as any;
@@ -29,6 +30,16 @@ const serve = [
   ['NBFCs', 'Lending platforms, collections, regulatory readiness and reach.'],
   ['Other financial institutions', 'Operations, documents, helpdesk and people systems on one platform.'],
   ['Fintechs and lenders', 'White-label platforms, integrations and the OrangeFINNEX network.'],
+];
+const suite = [
+  ['SUITE', 'The whole ecosystem', '/ecosystem/'],
+  ['ONE', 'Runs the institution', 'https://www.somayaji-fintech.com/platform/orangeone/'],
+  ['CREDOS', 'Runs lending', 'https://www.somayaji-fintech.com/platform/orangecredos/'],
+  ['FINNEX', 'Connects the credit market', 'https://www.somayaji-techserv.com/'],
+  ['LEGAL', 'Regulatory and legal technology', '/services/regtech/'],
+  ['SAGE', 'Consulting and transformation', '/services/consulting/'],
+  ['TRANSFORM', 'Institutional branding', '/services/branding/'],
+  ['IMPACT', 'Social impact (CSR)', '/about/foundation/'],
 ];
 // Photos from the SOMAYAJI corporate brochure, shown under the group introduction.
 ---
@@ -109,7 +120,7 @@ const serve = [
   <div class="wrap">
     <div class="gx-head2">
       <div><p class="gx-kicker rv">Our companies</p><h2 id="co-title" class="gx-h2 rv">Four companies. <em>One foundation.</em> No silos.</h2></div>
-      <a class="gx-btn ghost rv" href="/ecosystem/">Explore our ecosystem</a>
+      <a class="gx-btn ghost rv" href="/companies/">Meet our companies</a>
     </div>
     <div class="gx-cos">
       {companies.map((c, i) => (
@@ -128,6 +139,24 @@ const serve = [
               : <a class="gx-btn sm" href={c.page}>See what {c.name.replace('SOMAYAJI ', '')} does →</a>}
           </div>
         </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- OUR ECOSYSTEM (full page: src/pages/ecosystem.astro) -->
+<section class="gx-sec gx-ivory" id="ecosystem" aria-labelledby="eco-title">
+  <div class="wrap">
+    <div class="gx-head2">
+      <div><p class="gx-kicker rv">Our ecosystem</p><h2 id="eco-title" class="gx-h2 rv">OrangeSUITE. <em>One ecosystem.</em></h2></div>
+      <a class="gx-btn rv" href="/ecosystem/">Explore our ecosystem</a>
+    </div>
+    <p class="gx-lede rv">The group does not sell solutions on its own. Our companies do, and together their solutions and services form one ecosystem, OrangeSUITE: technology platforms, regulatory and legal technology, consulting, branding and social impact.</p>
+    <div class="gx-suite">
+      {suite.map(([n, t, u]) => (
+        <a class="rv" href={u} rel={u.startsWith('http') ? 'noopener' : undefined}>
+          <strong>Orange<b>{n}</b></strong><span>{t}</span>
+        </a>
       ))}
     </div>
   </div>
@@ -155,17 +184,6 @@ const serve = [
       <div><p class="gx-kicker rv">Achievements and recognition</p><h2 id="rec-title" class="gx-h2 rv">Recognised by leaders, <em>industry and media.</em></h2></div>
       <a class="gx-btn ghost rv" href="/media/news-events/">News and events</a>
     </div>
-    <div class="gx-awards gx-awards-2">
-      {site.about.recognition.filter((r: any) => r.video).map((r: any) => (
-        <article class="rv">
-          <a class="gx-award-vid" href={r.video} rel="noopener" target="_blank" aria-label={`Watch the video: ${r.title} (opens YouTube in a new tab)`}>
-            <img src={r.image} alt={r.imageAlt || ''} loading="lazy" />
-            <span class="vid-play" aria-hidden="true"></span>
-          </a>
-          <div><h3>{r.title}</h3><p>{r.text}</p><p class="gx-award-watch"><a href={r.video} rel="noopener" target="_blank">Watch the video ↗</a></p></div>
-        </article>
-      ))}
-    </div>
     <div class="gx-certs rv">
       {site.certifications.map((c) => <div><strong>{c.name}</strong><span>{c.text}</span></div>)}
       <div><strong>Startup India</strong><span>Recognised companies</span></div>
@@ -173,14 +191,21 @@ const serve = [
   </div>
 </section>
 
-<!-- VIDEOS -->
+<!-- VIDEO: Sunidhi Chauhan's bytes (the video is marked "home": true in src/data/videos.json) -->
 <section class="gx-sec gx-sand" aria-labelledby="vid-title">
-  <div class="wrap">
-    <div class="gx-head2">
-      <div><p class="gx-kicker rv">Films and media</p><h2 id="vid-title" class="gx-h2 rv">Watch the group <em>in motion.</em></h2></div>
+  <div class="wrap gx-onevid">
+    <div>
+      <p class="gx-kicker rv">Films and media</p>
+      <h2 id="vid-title" class="gx-h2 rv">Sunidhi Chauhan <em>with SOMAYAJI.</em></h2>
+      {homeVid && <p class="gx-lede rv">{homeVid.text}</p>}
       <a class="gx-btn ghost rv" href="/media/videos/">All videos</a>
     </div>
-    <div class="rv"><VideoGrid page="home" /></div>
+    {homeVid && (
+      <a class="gx-onevid-thumb rv" href={`https://www.youtube.com/watch?v=${homeVid.id}`} rel="noopener" target="_blank" aria-label={`Watch ${homeVid.title} on YouTube (opens in a new tab)`}>
+        <img src={homeVid.thumb || `/images/videos/${homeVid.id}.jpg`} alt="" loading="lazy" width="640" height="360" />
+        <span class="vid-play" aria-hidden="true"></span>
+      </a>
+    )}
   </div>
 </section>
 

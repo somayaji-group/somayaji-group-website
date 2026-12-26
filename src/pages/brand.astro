@@ -1,10 +1,10 @@
 ---
-// About > Brand SOMAYAJI. The brand story, brand philosophy, the brand film and anthem, and Pallavi.
-import Base from '../../layouts/Base.astro';
-import PageHero from '../../components/PageHero.astro';
-import BrandAnthem from '../../components/BrandAnthem.astro';
-import Pallavi from '../../components/Pallavi.astro';
-import Cta from '../../components/Cta.astro';
+// Brand SOMAYAJI (main menu). The brand story, brand philosophy, the brand film and anthem, and Pallavi.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import BrandAnthem from '../components/BrandAnthem.astro';
+import Pallavi from '../components/Pallavi.astro';
+import Cta from '../components/Cta.astro';
 const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
 const title = 'Brand SOMAYAJI | SOMAYAJI Group';
 const description = 'The SOMAYAJI brand story: why one brand stands behind many companies, our brand philosophy, the brand film "Incarnate the Future" and the SOMAYAJI Anthem.';
@@ -18,7 +18,7 @@ const pillars = [
 <Base fullTitle={title} description={description}>
 <link rel="stylesheet" href={`/group.css?v=${v}`} />
 <div class="lt">
-<PageHero crumb="About" crumbHref="/about/" eyebrow="Brand SOMAYAJI" title="One name." line2="Many strengths."
+<PageHero eyebrow="Brand SOMAYAJI" title="One name." line2="Many strengths."
   sub="The story of the SOMAYAJI brand: why one name stands behind every company in the group, and what it promises."
   buttons={[{ label: 'Watch the brand film', href: '#anthem' }, { label: 'Our ecosystem', href: '/ecosystem/' }]} />
 
@@ -38,20 +38,34 @@ const pillars = [
   </div>
 </section>
 
-<section class="s-grey" id="philosophy">
+<section class="s-grey" id="why">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Why SOMAYAJI</p>
+        <h2 class="h2">A name that stands for continuity.</h2>
+      </div>
+      <div>
+        <p class="body">SOMAYAJI represents a legacy of discipline, clarity and intellectual rigour. In an era of fast-moving start-ups and fleeting brands, SOMAYAJI stands for stability, governance and structured innovation, especially in banking and financial services.</p>
+        <p class="body">We do not build products alone. We build systems, frameworks and enduring enterprise architecture. SOMAYAJI is not just a brand. It is a commitment to continuity, responsibility and value creation across generations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-white" id="philosophy">
   <div class="wrap">
     <p class="kicker">Brand philosophy</p>
     <h2 class="h2">What the SOMAYAJI name stands for.</h2>
     <div class="lc c2-4">
       {pillars.map(([h, t]) => <div class="bar"><h3>{h}</h3><p>{t}</p></div>)}
     </div>
-    <p class="lede x-mt24">SOMAYAJI represents a legacy of discipline, clarity and intellectual rigour. It is not just a brand. It is a commitment to continuity, responsibility and value creation across generations.</p>
   </div>
 </section>
 
 <div class="gx"><BrandAnthem /></div>
 
-<div class="gx"><Pallavi /></div>
+<div class="gx" id="pallavi"><Pallavi /></div>
 
 <Cta />
 </div>
