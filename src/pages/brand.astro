@@ -19,7 +19,7 @@ const pillars = [
 <link rel="stylesheet" href={`/group.css?v=${v}`} />
 <div class="lt">
 <PageHero eyebrow="Brand SOMAYAJI" title="One name." line2="Many strengths."
-  sub="The story of the SOMAYAJI brand: why one name stands behind every company in the group, and what it promises."
+  sub="The story of the SOMAYAJI brand: why one name stands behind every company in the group, what it promises, and the culture behind it."
   buttons={[{ label: 'Watch the brand film', href: '#anthem' }, { label: 'Our ecosystem', href: '/ecosystem/' }]} />
 
 <section class="s-white" id="story">
@@ -59,6 +59,19 @@ const pillars = [
     <h2 class="h2">What the SOMAYAJI name stands for.</h2>
     <div class="lc c2-4">
       {pillars.map(([h, t]) => <div class="bar"><h3>{h}</h3><p>{t}</p></div>)}
+    </div>
+  </div>
+</section>
+
+<section class="s-grey" id="culture">
+  <div class="wrap">
+    <p class="kicker">Our culture</p>
+    <h2 class="h2">Rooted in India. Built for the world.</h2>
+    <p class="lede">SOMAYAJI is more than the companies that carry its name. It is a group with values, a culture and a commitment to society, and that is what we take to institutions in India and around the world.</p>
+    <div class="lc c3 x-mt24">
+      <a class="bar" href="/about/#values"><h3>Our values</h3><p>The principles every SOMAYAJI company works by, with every client and every partner.</p></a>
+      <a class="bar" href="/about/foundation/"><h3>SOMAYAJI Foundation</h3><p>Health and education for underprivileged children and young people, through OrangeIMPACT.</p></a>
+      <a class="bar" href="/concerts/"><h3>SOMAYAJI Concerts</h3><p>A celebration of India's classical music and dance. Coming soon.</p></a>
     </div>
   </div>
 </section>
