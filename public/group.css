@@ -324,3 +324,11 @@
 .tg-ccw{animation:tg-ccw 60s linear infinite}
 @keyframes tg-cw{to{rotate:360deg}}
 @keyframes tg-ccw{to{rotate:-360deg}}
+
+/* Home: news and events cards under the Sunidhi Chauhan video */
+.gx-news{margin-top:72px}
+.gx-news .gx-kicker{margin-bottom:24px}
+.gx-news .news-item{background:#fff}
+.gx-news .news-item.hl{background:linear-gradient(160deg,rgba(253,135,27,.22),#fff 70%)}
+.gx-news .news-item h3{font-family:var(--display);font-weight:600;font-size:26px;line-height:1.12;margin:18px 0 12px}
+.gx-news-more{margin-top:32px;text-align:center}

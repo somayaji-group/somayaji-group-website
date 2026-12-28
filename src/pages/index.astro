@@ -5,6 +5,8 @@ import Base from '../layouts/Base.astro';
 import FormHidden from '../components/FormHidden.astro';
 import Ecosystem from '../components/Ecosystem.astro';
 import videos from '../data/videos.json';
+import news from '../data/news.json';
+import NewsCards from '../components/NewsCards.astro';
 import BrandAnthem from '../components/BrandAnthem.astro';
 import Pallavi from '../components/Pallavi.astro';
 import Together from '../components/Together.astro';
@@ -203,6 +205,12 @@ const suite = [
         <span class="vid-play" aria-hidden="true"></span>
       </a>
     )}
+  </div>
+  <!-- NEWS AND EVENTS: the same cards as Media > News & events (src/data/news.json) -->
+  <div class="wrap gx-news">
+    <p class="gx-kicker rv">News and events</p>
+    <div class="rv"><NewsCards items={news} heading="h3" /></div>
+    <p class="gx-news-more rv"><a class="gx-btn ghost" href="/media/news-events/">All news and events</a></p>
   </div>
 </section>
 

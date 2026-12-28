@@ -1,0 +1,22 @@
+---
+// News and events cards, used on Media > News & events and on the home page.
+// The items come from src/data/news.json. "heading" sets the title level (h2 on the media page, h3 on the home page).
+const { items, heading = 'h2' } = Astro.props;
+const H = heading;
+---
+<div class="news">
+  {items.map((n: any, i: number) => (
+    <article class={i === 0 ? 'news-item hl' : 'news-item'}>
+      {n.video && (
+        <a class="vid-thumb news-vid" href={`https://www.youtube.com/watch?v=${n.video}`} rel="noopener" target="_blank" aria-label={`${n.watch} on YouTube (opens in a new tab)`}>
+          <img src={n.thumb || `/images/videos/${n.video}.jpg`} alt="" loading="lazy" width="640" height="360" />
+          <span class="vid-play" aria-hidden="true"></span>
+        </a>
+      )}
+      <p class="tag">{n.type}</p>
+      <H>{n.title}</H>
+      <p>{n.text}</p>
+      {n.video && <p class="news-watch"><a href={`https://www.youtube.com/watch?v=${n.video}`} rel="noopener" target="_blank">{n.watch} ↗</a></p>}
+    </article>
+  ))}
+</div>
