@@ -1131,7 +1131,7 @@ a.g-co:hover{translate:0 -4px;box-shadow:0 26px 50px rgba(0,0,0,.1);border-color
 .ldr-pic img{width:100%;height:100%;object-fit:cover}
 .ldr-feat .role{color:#fd871b;font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
 .ldr-feat h3{font-family:var(--display);font-size:clamp(34px,3.4vw,48px);font-weight:600;margin:10px 0 18px}
-.ldr-feat p.bio{color:#333;font-size:18px;line-height:1.7}
+.ldr-feat p.bio{color:#333;font-size:18px;line-height:1.7;text-align:justify;hyphens:auto}
 .ldr-feat .quote{margin-top:22px;font-family:var(--serif);font-style:italic;font-size:22px;border-left:3px solid #fd871b;padding-left:18px}
 .ldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
 .ldr{background:#fff;border:1px solid #e6e6e6;border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:14px;transition:box-shadow .25s,translate .25s}
